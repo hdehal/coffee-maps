@@ -39,8 +39,7 @@ src/
 │   ├── header.js
 │   ├── map.js
 │   ├── table.js
-│   ├── tableCount.js
-│   └── twemoji.js
+│   └── tableCount.js
 └── data/
     ├── city-centers.json
     └── roasters.json

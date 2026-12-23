@@ -1,5 +1,4 @@
 import React, { Component } from 'react';
-import Twemoji from './twemoji';
 import AppBar from '@material-ui/core/AppBar';
 import Toolbar from '@material-ui/core/Toolbar';
 import Typography from '@material-ui/core/Typography';
@@ -19,7 +18,7 @@ class Header extends Component {
                 <AppBar position="static">
                     <Toolbar>
                         <Typography variant="h6" id="logo">
-                            <Twemoji emoji="☕" /> Bay Area Coffee Roasters
+                            <span aria-hidden="true">☕</span> Bay Area Coffee Roasters
                         </Typography>
                         <TableCount rowCountProp={rowCountProp} />
                         <a href="https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters.json" target="_blank" rel="noopener noreferrer">
