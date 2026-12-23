@@ -575,6 +575,11 @@
     "City": "Walnut Creek"
   },
   {
+    "Roaster": "Tellus Coffee",
+    "URL": "https://telluscoffee.com",
+    "City": "Danville"
+  },
+  {
     "Roaster": "The Coffee Movement",
     "URL": "https://www.thecoffeemovement.com",
     "City": "San Francisco"
