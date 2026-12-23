@@ -53,7 +53,7 @@ class CoffeeTable extends Component {
           <TableHead>
             <TableRow>
               {this.props.dataHeaderProp && this.props.dataHeaderProp.map((val) => (
-                <TableCell onClick={() => this.sort(val.label)}>
+                <TableCell key={val.label} onClick={() => this.sort(val.label)}>
                   <TableSortLabel
                     // Who says UX isn't fun?
                     // https://ux.stackexchange.com/questions/37564/use-up-or-down-arrow-to-represent-sort-ascending-at-table-header
@@ -65,8 +65,12 @@ class CoffeeTable extends Component {
             </TableRow>
           </TableHead>
           <TableBody>
-            {this.state.data.map((row, index) => (
-              <TableRow onClick={e => this.newTab(e, row.URL, "_blank")} key={row.Roaster} hover>
+            {this.state.data.map((row) => (
+              <TableRow
+                onClick={e => this.newTab(e, row.URL, "_blank")}
+                key={JSON.stringify([row.Roaster, row.URL, row.City])}
+                hover
+              >
                 <TableCell component="th" scope="row">
                   <a href={row.URL} target="_blank" rel="noopener noreferrer">
                     {row.Roaster}
