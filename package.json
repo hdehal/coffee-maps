@@ -9,22 +9,20 @@
     "@testing-library/jest-dom": "^5.11.10",
     "@testing-library/react": "^11.2.6",
     "@testing-library/user-event": "^13.1.1",
-    "google-spreadsheet": "^3.0.10",
     "leaflet": "^1.6.0",
-    "leaflet-geosearch": "^3.2.2",
     "leaflet.markercluster": "^1.5.0",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
-    "react-ga": "^3.3.0",
     "react-leaflet": "^3.1.0",
     "react-leaflet-markercluster": "^3.0.0-rc1",
     "react-scripts": "4.0.3",
     "twemoji": "^13.0.2"
   },
   "scripts": {
+    "prestart": "python3 scripts/geocode_missing_cities.py",
     "start": "react-scripts start",
+    "prebuild": "python3 scripts/geocode_missing_cities.py",
     "build": "react-scripts build",
-    "deploy": "yarn run build && gh-pages -d build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -42,8 +40,5 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  },
-  "devDependencies": {
-    "gh-pages": "^3.1.0"
   }
 }

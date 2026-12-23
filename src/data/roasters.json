@@ -1,0 +1,637 @@
+[
+  {
+    "Roaster": "11th Hour Coffee",
+    "URL": "https://eleventhhourcoffee.com",
+    "City": "Santa Cruz"
+  },
+  {
+    "Roaster": "3-19",
+    "URL": "https://319coffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "A'Roma Roasters",
+    "URL": "http://aromaroasters.com",
+    "City": "Santa Rosa"
+  },
+  {
+    "Roaster": "Academic Coffee",
+    "URL": "https://www.academiccoffee.com",
+    "City": "San Jose"
+  },
+  {
+    "Roaster": "Acre Coffee",
+    "URL": "https://acrecoffee.com",
+    "City": "Petaluma"
+  },
+  {
+    "Roaster": "Addictive Coffee Roasters",
+    "URL": "https://addictivecoffee.com",
+    "City": "San Rafael"
+  },
+  {
+    "Roaster": "AKA Coffee",
+    "URL": "https://www.aka.coffee",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Alchemy Collective",
+    "URL": "http://www.alchemycollectivecafe.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Alvin's Coffees & Teas",
+    "URL": "https://www.alvinsofsf.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Andytown Coffee Roasters",
+    "URL": "https://www.andytownsf.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Artís Coffee",
+    "URL": "https://shop.artiscoffee.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Awaken Cafe and Roasting",
+    "URL": "https://www.awakencafe.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Backyard Brew",
+    "URL": "https://backyardbrewpa.com",
+    "City": "Palo Alto"
+  },
+  {
+    "Roaster": "Barebottle Brewing Co.",
+    "URL": "https://www.barebottle.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Barefoot Coffee",
+    "URL": "https://www.barefootcoffee.com",
+    "City": "Santa Clara"
+  },
+  {
+    "Roaster": "Beanery of Alameda",
+    "URL": "https://www.beaneryofalameda.com",
+    "City": "Alameda"
+  },
+  {
+    "Roaster": "Bellwether Coffee",
+    "URL": "https://www.bellwethercoffee.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Bicycle Coffee",
+    "URL": "https://www.bicyclecoffeeco.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Big Basin Cafe",
+    "URL": "http://www.bigbasin.cafe",
+    "City": "Saratoga"
+  },
+  {
+    "Roaster": "Big Mug Coffee Roaster",
+    "URL": "https://www.bigmugcoffeeroasters.com",
+    "City": "Santa Clara"
+  },
+  {
+    "Roaster": "Black Spring Coffee Company",
+    "URL": "https://blackspringcoffee.net",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Blue Bottle Coffee",
+    "URL": "https://bluebottlecoffee.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Boast Coffee Co",
+    "URL": "https://www.boastcoffee.com",
+    "City": "San Jose"
+  },
+  {
+    "Roaster": "Cafe Santana",
+    "URL": "https://cafesantanaroastingcompany.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Caffe Roma",
+    "URL": "https://www.cafferoma.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Cat & Cloud",
+    "URL": "https://catandcloud.com",
+    "City": "Santa Cruz"
+  },
+  {
+    "Roaster": "Catahoula Coffee Company",
+    "URL": "https://www.catahoulacoffee.com",
+    "City": "Richmond"
+  },
+  {
+    "Roaster": "Cento Coffee",
+    "URL": "https://centocoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Chromatic Coffee",
+    "URL": "https://www.chromaticcoffee.com",
+    "City": "San Jose"
+  },
+  {
+    "Roaster": "Coast Roast Coffee",
+    "URL": "https://coastroast.com",
+    "City": "Livermore"
+  },
+  {
+    "Roaster": "Coffee & Water Lab",
+    "URL": "https://www.coffeeandwaterlab.com",
+    "City": "San Jose"
+  },
+  {
+    "Roaster": "Coffee Manufactory",
+    "URL": "https://www.coffeemanufactory.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Connoisseur Coffee Company",
+    "URL": "http://www.connoisseurcoffeeco.com",
+    "City": "Redwood City"
+  },
+  {
+    "Roaster": "Contraband Coffee",
+    "URL": "http://www.contrabandcoffeebar.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "CoRo",
+    "URL": "https://www.corocoffee.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Counter Culture Coffee",
+    "URL": "https://counterculturecoffee.com",
+    "City": "Emeryville"
+  },
+  {
+    "Roaster": "Craftsman Coffee",
+    "URL": "https://crftsmncoffee.com",
+    "City": "Pacifica"
+  },
+  {
+    "Roaster": "Cumaica",
+    "URL": "https://www.cumaica.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Dana Street Roasting Company",
+    "URL": "http://www.danastreetroasting.com",
+    "City": "Mountain View"
+  },
+  {
+    "Roaster": "Delta Coffee Roasters",
+    "URL": "https://deltacoffeeroasters.com",
+    "City": "Brentwood"
+  },
+  {
+    "Roaster": "Devout Coffee",
+    "URL": "https://www.devoutcoffee.com",
+    "City": "Fremont"
+  },
+  {
+    "Roaster": "Eco Delight",
+    "URL": "https://www.ecodelightcoffee.com",
+    "City": "Petaluma"
+  },
+  {
+    "Roaster": "Emerald Hills Cafe & Roastery",
+    "URL": "https://www.emeraldhillscafe.com",
+    "City": "Redwood City"
+  },
+  {
+    "Roaster": "Equator Coffees",
+    "URL": "https://www.equatorcoffees.com",
+    "City": "San Rafael"
+  },
+  {
+    "Roaster": "Estas Manos Coffee Roasters",
+    "URL": "https://www.estasmanoscoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Farley's",
+    "URL": "https://farleyscoffee.square.site",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Fifth Street Coffee Roasting Co.",
+    "URL": "https://fifthstreetcoffeeroasting.com",
+    "City": "Gilroy"
+  },
+  {
+    "Roaster": "Flywheel Coffee Roasters",
+    "URL": "https://flywheelcoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Foggy Hills Coffee Co",
+    "URL": "https://foggyhillscoffee.com",
+    "City": "Kensington"
+  },
+  {
+    "Roaster": "Golden Hour Coffee Moto",
+    "URL": "https://goldenhourcoffeemoto.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Graffeo",
+    "URL": "https://www.graffeo.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Grand Coffee",
+    "URL": "https://www.grandcoffeesf.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Hedge Coffee",
+    "URL": "https://www.hedge.coffee/",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Henry's House of Coffee",
+    "URL": "https://henryshouseofcoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Higher Land Coffee",
+    "URL": "https://higherlandcoffee.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Highwire Coffee Roasters",
+    "URL": "https://www.highwirecoffee.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Hive The Place to Bee",
+    "URL": "https://www.hivecoffeeroasters.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Ikon Roastery",
+    "URL": "https://www.ikoncoffee.com",
+    "City": "South San Francisco"
+  },
+  {
+    "Roaster": "IMPCT Coffee",
+    "URL": "https://impct.co",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "It’s A Grind",
+    "URL": "https://iagsanleandro.com",
+    "City": "San Leandro"
+  },
+  {
+    "Roaster": "Josuma Coffee Company",
+    "URL": "https://josuma.com",
+    "City": "Menlo Park"
+  },
+  {
+    "Roaster": "Kaveri Coffee Works",
+    "URL": "https://kavericoffee.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Keystone",
+    "URL": "https://www.keystonecoffee.com",
+    "City": "San Jose"
+  },
+  {
+    "Roaster": "Lady Falcon Coffee Club",
+    "URL": "https://www.ladyfalconcoffeeclub.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Linea Caffe",
+    "URL": "https://lineacaffe.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Los Gatos Coffee Roasting Company",
+    "URL": "http://lgcrc.com",
+    "City": "Los Gatos"
+  },
+  {
+    "Roaster": "Marin Coffee Roasters",
+    "URL": "https://marincoffeeroasters.co",
+    "City": "Novato"
+  },
+  {
+    "Roaster": "Matchbook Coffee Project",
+    "URL": "https://matchbookcoffeeproject.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "McLaughlin Coffee Roasting Company",
+    "URL": "https://www.mclaughlincoffee.com",
+    "City": "Emeryville"
+  },
+  {
+    "Roaster": "Mission Coffee Roasting",
+    "URL": "https://www.missioncoffeeroasting.com",
+    "City": "Fremont"
+  },
+  {
+    "Roaster": "Modern Coffee",
+    "URL": "http://moderncoffeeoakland.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Moonwake Coffee Roasters",
+    "URL": "https://www.moonwakecoffeeroasters.com",
+    "City": "San Jose"
+  },
+  {
+    "Roaster": "Moschetti",
+    "URL": "https://www.moschetti.com",
+    "City": "Vallejo"
+  },
+  {
+    "Roaster": "Mother Tongue Coffee",
+    "URL": "https://mothertonguecoffee.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Motivāt Coffee Roasters",
+    "URL": "https://www.motivatcoffee.com",
+    "City": "Newark"
+  },
+  {
+    "Roaster": "Mountain Grounds",
+    "URL": "https://www.mtngrounds.com",
+    "City": "Martinez"
+  },
+  {
+    "Roaster": "Mr. Espresso",
+    "URL": "https://www.mrespresso.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "MY Coffee Roastery",
+    "URL": "https://www.mycoffeeroastery.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Napa Valley Coffee Roasting Co",
+    "URL": "https://napavalleycoffee.com",
+    "City": "Napa"
+  },
+  {
+    "Roaster": "Nirvana Soul",
+    "URL": "https://www.nirvanasoulcoffee.com",
+    "City": "San Jose"
+  },
+  {
+    "Roaster": "Noe Valley Coffee",
+    "URL": "https://noevalleycoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Nomadic Coffee",
+    "URL": "https://www.nomadiccoffee.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Ohm Coffee Roasters",
+    "URL": "https://www.ohmcoffee.com",
+    "City": "Napa"
+  },
+  {
+    "Roaster": "Orbit Coffee & Doughnuts",
+    "URL": "https://www.orbit.coffee",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Pacific Bay Coffee Co",
+    "URL": "https://www.pacificbaycoffee.com",
+    "City": "Walnut Creek"
+  },
+  {
+    "Roaster": "Paper Moon Coffee Co",
+    "URL": "https://papermoon.cafe",
+    "City": "Santa Clara"
+  },
+  {
+    "Roaster": "Peerless Coffee",
+    "URL": "https://www.peerlesscoffee.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Pentacle Coffee",
+    "URL": "https://www.pentaclecoffeecompany.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Petaluma Coffee & Tea",
+    "URL": "https://www.petalumacoffee.com",
+    "City": "Petaluma"
+  },
+  {
+    "Roaster": "Philz Coffee",
+    "URL": "https://www.philzcoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Progeny Coffee",
+    "URL": "https://www.progenycoffee.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Proyecto Diaz Coffee",
+    "URL": "https://www.proyectodiazcoffee.com",
+    "City": "San Leandro"
+  },
+  {
+    "Roaster": "Red Bay Coffee",
+    "URL": "https://www.redbaycoffee.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Red Planet Roastery",
+    "URL": "https://redplanetroastery.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Red Whale Coffee",
+    "URL": "https://www.redwhalecoffee.com",
+    "City": "San Rafael"
+  },
+  {
+    "Roaster": "Réveille Coffee Co",
+    "URL": "https://www.reveillecoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Rhetoric Coffee",
+    "URL": "https://rhetoriccoffee.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Ritual Coffee Roasters",
+    "URL": "https://www.ritualroasters.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "RoastCo",
+    "URL": "https://www.roastco.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Saint Frank Coffee",
+    "URL": "https://www.saintfrankcoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Santa Cruz Coffee Roasting Co",
+    "URL": "https://www.santacruzcoffee.com",
+    "City": "Santa Cruz"
+  },
+  {
+    "Roaster": "Scarlet City",
+    "URL": "https://www.scarletcityroasting.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Sextant Coffee",
+    "URL": "https://sextantcoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Sightglass Coffee",
+    "URL": "https://sightglasscoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Signal Coffee Roasters",
+    "URL": "https://www.signalroasters.com",
+    "City": "Alameda"
+  },
+  {
+    "Roaster": "Slojoy Coffee",
+    "URL": "https://www.slojoy.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Snow White Coffee",
+    "URL": "http://www.snowwhitecoffee.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Soul Grind",
+    "URL": "https://www.soulgrindcoffee.com",
+    "City": "Pacifica"
+  },
+  {
+    "Roaster": "Soul Work Coffee",
+    "URL": "https://www.soulworkcoffee.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "Souvenir Coffee",
+    "URL": "https://www.souvenir-coffee.com",
+    "City": "Berkeley"
+  },
+  {
+    "Roaster": "States Coffee & Mercantile",
+    "URL": "http://www.statescoffee.com",
+    "City": "Martinez"
+  },
+  {
+    "Roaster": "Sunset Roasters",
+    "URL": "https://www.sunsetroasters.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Sweet Maria's",
+    "URL": "https://www.sweetmarias.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Taylor Lane Organic Coffee",
+    "URL": "https://www.taylorlane.com",
+    "City": "Sebastopol"
+  },
+  {
+    "Roaster": "Tellus Coffee",
+    "URL": "https://telluscoffee.com",
+    "City": "Walnut Creek"
+  },
+  {
+    "Roaster": "Tellus Coffee",
+    "URL": "https://telluscoffee.com",
+    "City": "Danville"
+  },
+  {
+    "Roaster": "The Coffee Movement",
+    "URL": "https://www.thecoffeemovement.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Tico Coffee Roasters",
+    "URL": "https://www.ticoroasters.com",
+    "City": "Campbell"
+  },
+  {
+    "Roaster": "Timeless Coffee",
+    "URL": "https://timelesscoffee.com",
+    "City": "Oakland"
+  },
+  {
+    "Roaster": "Unleashed Coffee",
+    "URL": "https://unleashedcoffee.com",
+    "City": "San Rafael"
+  },
+  {
+    "Roaster": "Verve Coffee Roasters",
+    "URL": "https://www.vervecoffee.com",
+    "City": "Santa Cruz"
+  },
+  {
+    "Roaster": "Voltaire Coffee",
+    "URL": "https://www.voltairecoffeeroasters.com",
+    "City": "San Jose"
+  },
+  {
+    "Roaster": "Voyager Craft Coffee",
+    "URL": "https://www.voyagercraftcoffeeorders.com",
+    "City": "San Jose"
+  },
+  {
+    "Roaster": "Wrecking Ball",
+    "URL": "https://www.wreckingballcoffee.com",
+    "City": "San Francisco"
+  },
+  {
+    "Roaster": "Zocalo Coffee",
+    "URL": "https://www.zocalocoffee.com",
+    "City": "San Leandro"
+  },
+  {
+    "Roaster": "Zolo Coffee",
+    "URL": "https://zolocoffee.com",
+    "City": "Danville"
+  },
+  {
+    "Roaster": "ZombieRunner Coffee",
+    "URL": "https://www.zombierunner.com",
+    "City": "Palo Alto"
+  }
+]

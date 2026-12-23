@@ -4,7 +4,7 @@ import L from 'leaflet';
 import "leaflet/dist/leaflet.css";
 import MarkerClusterGroup from 'react-leaflet-markercluster';
 import "react-leaflet-markercluster/dist/styles.min.css";
-import coffeeBean from '../images/bean.svg'
+import coffeeBean from '../images/bean.svg';
 
 // Leaflet custom marker
 const myIcon = new L.Icon({
@@ -40,7 +40,7 @@ class CoffeeMap extends Component {
                     center={[37.69, -122.5]}
                     attributionControl={false}>
                     <TileLayer url="https://tiles.stadiamaps.com/tiles/outdoors/{z}/{x}/{y}{r}.png"
-                        attribution="&copy; <a href='https://stadiamaps.com/' target='_blank'>Stadia Maps</a> | &copy; <a href='http://openstreetmap.org' target='_blank'>OpenStreetMap</a> contributors"
+                        attribution="&copy; <a href='https://stadiamaps.com/' target='_blank'>Stadia Maps</a> | &copy; <a href='https://www.openstreetmap.org/copyright' target='_blank'>OpenStreetMap</a> contributors | Geocoding: <a href='https://nominatim.openstreetmap.org/' target='_blank'>Nominatim</a>"
                     />
 
                     <AttributionControl
@@ -53,8 +53,12 @@ class CoffeeMap extends Component {
                         showCoverageOnHover={false}
                         maxClusterRadius={35}
                     >
-                        {this.props.dataMapsProp.filter(x => { return x.Coordinates; }).map((dataItem, k) => {
-                            let { City, mapCoords, Roaster, URL } = dataItem;
+                        {this.props.dataMapsProp.map((dataItem, k) => {
+                            let { City, Roaster, URL } = dataItem;
+                            let mapCoords = this.props.cityCentersProp[City];
+                            if (!mapCoords) {
+                                throw new Error(`No map center is cached for ${City}`);
+                            }
                             return (
                                 <Marker
                                     eventHandlers={{

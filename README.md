@@ -11,7 +11,11 @@ The term *third wave coffee* was originally coined by Trish Rothgeb (of Wrecking
 See also: [LA Times](https://www.latimes.com/food/story/2019-10-04/third-wave-coffee-trish-rothgeb) and [Wikipedia](https://en.wikipedia.org/wiki/Third_wave_of_coffee#Use_of_the_term)
 
 ## Add a Roaster to the List!
-If you see a coffee roaster missing from the list, feel free to contribute by adding to the Google Sheet (please request access), which will automatically update the map: [https://docs.google.com/spreadsheets/d/1u7jiqY1qM0jYWugn1dFiW3plQrvWysJqm8xXhO35zuU/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1u7jiqY1qM0jYWugn1dFiW3plQrvWysJqm8xXhO35zuU/edit?usp=sharing)
+If you see a coffee roaster missing from the list, [edit the roaster data](https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters.json) and submit a pull request. Each entry has a `Roaster`, `URL`, and `City` field.
+
+Add a roaster's city in California to the JSON; contributors do not need to enter coordinates. Before starting or building, a script looks for uncached cities and geocodes only those with [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org/). Their centers are saved in `src/data/city-centers.json`, so normal builds and site visits make no geocoding requests. GitHub Actions updates this cache after a new city is merged.
+
+The geocoding script sends requests one at a time, at least 1.1 seconds apart, identifies the app with a User-Agent, and caches each successful result. This follows the [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/); if a city cannot be resolved, the build fails instead of deploying a map with missing markers.
 
 ## Or Get Started as a Developer:
 If you would like to roll your own maps for your region or city, please feel free to clone or fork the code!
@@ -21,58 +25,28 @@ If you would like to roll your own maps for your region or city, please feel fre
 git clone https://github.com/hdehal/coffee-maps.git
 ```
 
-2. Create a "Service Account Key": https://cloud.google.com/iam/docs/creating-managing-service-account-keys#creating_service_account_keys
-
-3. Enable API access to Google Sheets: https://developers.google.com/sheets/api/quickstart/js#step_1_turn_on_the
-
-4. Share your Google Sheet with your "Service Account Key" address (that you created above) as write/edit
-
-5. Create an API key for Bing Maps (for geocoding/nominatim -- not using Google here since their service requires a credit card on file): https://www.bingmapsportal.com
-
-6. Create a ".env" file in your root (coffee-maps) folder with:
-```
-REACT_APP_BING_MAPS_API_KEY=<YOUR-API-KEY-HERE>
-REACT_APP_GOOGLE_SERVICE_ACCOUNT_EMAIL=<YOUR-API-KEY-HERE>
-REACT_APP_GOOGLE_PRIVATE_KEY=<YOUR-API-KEY-HERE>
-```
-
-7. Install and run:
+2. Install and run:
 ```
 yarn install
 yarn start
 ```
+Python 3 is required for city geocoding. The script makes no network requests when every city is already cached.
 
 ### General File Structure:
 ```
 src/
-└── components/
-    ├── header.js
-    ├── map.js
-    ├── table.js
-    ├── tableCount.js
-    └── twemoji.js
+├── components/
+│   ├── header.js
+│   ├── map.js
+│   ├── table.js
+│   ├── tableCount.js
+│   └── twemoji.js
+└── data/
+    ├── city-centers.json
+    └── roasters.json
+scripts/
+└── geocode_missing_cities.py
 ```
 
-### How to Deploy on GitHub Pages using Yarn and gh-pages:
-Assuming you have an existing working GitHub repository, and your local code is checked-in.
-
-1. Run `yarn add -D gh-pages` to install gh-pages as a dev dependency
-
-2. Edit your `package.json` and add the following:
-If it's a GitHub repo:
-```
-"homepage": "https://<your_github_username>.github.io/<your_repo_name>",
-```
-AND add your build and deploy scripts -- this will deploy your `build` folder to a new branch it will automatically create for you called `gh-pages`:
-```
-"scripts": {
-    "deploy": "yarn run build && gh-pages -d build",
-}
-```
-3. Commit your changes to your normal repo
-
-4. Create your username.github.io repo at https://pages.github.com (skip the other steps as gh-pages will take care of them)
-
-5. Run `yarn deploy` -- it will prompt you for your Github username/password and automatically create and push your build files to a new branch `gh-pages` on your remote origin.
-
-6. You should shortly see your changes on https://your_github_username.github.io/your_repo_name
+### Deploy
+The `Build and deploy to GitHub Pages` workflow builds and publishes the app when changes are pushed to `master`. In repository settings, configure **Pages → Build and deployment → Source** to **GitHub Actions**. The workflow needs permission to write contents, and the default branch must allow the Actions bot to commit newly geocoded city centers.

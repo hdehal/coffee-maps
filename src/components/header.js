@@ -22,7 +22,7 @@ class Header extends Component {
                             <Twemoji emoji="☕" /> Bay Area Coffee Roasters
                         </Typography>
                         <TableCount rowCountProp={rowCountProp} />
-                        <a href="https://docs.google.com/spreadsheets/d/1u7jiqY1qM0jYWugn1dFiW3plQrvWysJqm8xXhO35zuU/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+                        <a href="https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters.json" target="_blank" rel="noopener noreferrer">
                             <Button
                                 variant="contained"
                                 size="small">

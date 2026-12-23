@@ -1,0 +1,72 @@
+name: Build and deploy to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 16.20.2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Activate Yarn
+        run: |
+          corepack enable
+          corepack prepare yarn@1.22.22 --activate
+
+      - run: yarn install --frozen-lockfile
+
+      - uses: actions/configure-pages@v5
+
+      - name: Geocode new cities
+        id: geocode
+        run: python3 scripts/geocode_missing_cities.py
+
+      - name: Commit city-center cache
+        if: always() && steps.geocode.outcome != 'skipped'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/city-centers.json
+          if git diff --cached --quiet; then
+            echo "City-center cache is unchanged."
+          else
+            git commit -m "chore: cache geocoded city centers"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - run: python3 -m unittest scripts.test_geocode_missing_cities
+
+      - run: yarn test --watchAll=false --runInBand
+
+      - run: yarn build
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./build
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
