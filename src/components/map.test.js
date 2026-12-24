@@ -75,7 +75,7 @@ afterEach(() => {
   jest.restoreAllMocks();
 });
 
-test('keeps the tooltip open for two seconds after mouseout and while it is hovered', () => {
+test('keeps the tooltip open for 1.2 seconds after mouseout and while it is hovered', () => {
   jest.useFakeTimers();
   renderMap();
 
@@ -85,14 +85,15 @@ test('keeps the tooltip open for two seconds after mouseout and while it is hove
   expect(screen.getByTestId('tooltip').getAttribute('data-interactive')).toBe('false');
 
   fireEvent.mouseLeave(screen.getByTestId('marker'));
-  act(() => jest.advanceTimersByTime(1500));
+  act(() => jest.advanceTimersByTime(1199));
+  expect(screen.getByTestId('tooltip')).toBeTruthy();
   const tooltipContent = screen.getByText('Brewed?').closest('.roaster-tooltip-content');
   fireEvent.mouseEnter(tooltipContent);
   act(() => jest.advanceTimersByTime(3000));
   expect(screen.getByTestId('tooltip')).toBeTruthy();
 
   fireEvent.mouseLeave(tooltipContent);
-  act(() => jest.advanceTimersByTime(1999));
+  act(() => jest.advanceTimersByTime(1199));
   expect(screen.getByTestId('tooltip')).toBeTruthy();
   act(() => jest.advanceTimersByTime(1));
   expect(screen.queryByTestId('tooltip')).toBeNull();
