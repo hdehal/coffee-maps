@@ -40,20 +40,20 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
-      - name: Geocode new cities
+      - name: Geocode missing map coordinates
         id: geocode
         run: python3 scripts/geocode_missing_cities.py
 
-      - name: Commit city-center cache
+      - name: Commit generated map coordinates
         if: always() && steps.geocode.outcome != 'skipped'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/city-centers.json
+          git add src/data/city-centers.json src/data/roasters-pnw.json
           if git diff --cached --quiet; then
-            echo "City-center cache is unchanged."
+            echo "Generated map coordinates are unchanged."
           else
-            git commit -m "chore: cache geocoded city centers"
+            git commit -m "chore: cache geocoded map coordinates"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 

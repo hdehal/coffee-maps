@@ -16,6 +16,7 @@ class Header extends Component {
         const currentRegion = REGIONS[regionProp];
         const otherRegionKey = regionProp === 'bayarea' ? 'pnw' : 'bayarea';
         const otherRegion = REGIONS[otherRegionKey];
+        const editDataUrl = `https://github.com/hdehal/coffee-maps/edit/master/src/data/${currentRegion.dataFile}`;
 
         return (
             <div id="header">
@@ -37,7 +38,7 @@ class Header extends Component {
                             )
                         </Typography>
                         <TableCount rowCountProp={rowCountProp} />
-                        <a href="https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters.json" target="_blank" rel="noopener noreferrer">
+                        <a href={editDataUrl} target="_blank" rel="noopener noreferrer">
                             <Button
                                 variant="contained"
                                 size="small">

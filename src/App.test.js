@@ -60,6 +60,8 @@ test('PNW view filters the table but keeps both datasets on the map', () => {
   const heading = screen.getByRole('heading', { name: /Coffee Roasters/ });
   expect(within(heading).getByRole('link', { name: 'View Bay Area' }).getAttribute('href'))
     .toBe('?region=bayarea');
+  expect(screen.getByRole('link', { name: 'Add Roaster' }).getAttribute('href'))
+    .toBe('https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters-pnw.json');
   expect(screen.getAllByText('Seattle, WA').length).toBeGreaterThan(0);
   expect(screen.queryByText('Walnut Creek, CA')).toBeNull();
   expect(screen.getByText(`TOTAL IN REGION: ${pnwRoasters.length}`)).toBeTruthy();
@@ -79,6 +81,8 @@ test('Bay Area view is the default and does not show PNW table rows', () => {
   const heading = screen.getByRole('heading', { name: /Coffee Roasters/ });
   expect(within(heading).getByRole('link', { name: 'View PNW' }).getAttribute('href'))
     .toBe('?region=pnw');
+  expect(screen.getByRole('link', { name: 'Add Roaster' }).getAttribute('href'))
+    .toBe('https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters-bayarea.json');
   expect(screen.getAllByText('Walnut Creek, CA').length).toBeGreaterThan(0);
   expect(screen.queryByText('Seattle, WA')).toBeNull();
   expect(screen.getByText(`TOTAL IN REGION: ${bayAreaRoasters.length}`)).toBeTruthy();
