@@ -320,8 +320,8 @@
     "City": "Portland",
     "State": "Oregon",
     "Street": "4229 SE Woodstock Blvd",
-    "lat": null,
-    "lng": null
+    "lat": 45.4795186,
+    "lng": -122.6189184
   },
   {
     "Roaster": "He Brews Coffee Roasters",
@@ -365,8 +365,8 @@
     "City": "Washougal",
     "State": "Washington",
     "Street": null,
-    "lat": null,
-    "lng": null
+    "lat": 45.5819594,
+    "lng": -122.3479921
   },
   {
     "Roaster": "Junior's Roasted Coffee",
