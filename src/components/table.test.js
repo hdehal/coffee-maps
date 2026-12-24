@@ -30,6 +30,8 @@ test('sorting keeps separate locations for roasters with the same name', () => {
     />
   );
 
+  expect(screen.getByText('City').closest('.CitySortLabel')).toBeTruthy();
+
   fireEvent.click(screen.getByText('Roaster'));
   fireEvent.click(screen.getByText('Roaster'));
   fireEvent.click(screen.getByText('City'));

@@ -180,6 +180,69 @@
     "lng": -122.6358
   },
   {
+    "Roaster": "Proud Mary Coffee",
+    "URL": "https://proudmarycoffee.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "2012 NE Alberta St",
+    "lat": 45.5593,
+    "lng": -122.6447
+  },
+  {
+    "Roaster": "Junior's Roasted Coffee",
+    "URL": "https://juniorsroastedcoffee.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "2393 NE Fremont St Ste B",
+    "lat": 45.5484,
+    "lng": -122.6407
+  },
+  {
+    "Roaster": "Either/Or",
+    "URL": "https://eitherorpdx.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "4003 N Williams Ave",
+    "lat": 45.5521,
+    "lng": -122.6669
+  },
+  {
+    "Roaster": "Never Coffee",
+    "URL": "https://nevercoffeelab.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "4243 SE Belmont St Unit 200",
+    "lat": 45.5166,
+    "lng": -122.6186
+  },
+  {
+    "Roaster": "Case Study Coffee Roasters",
+    "URL": "https://www.casestudycoffee.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "5347 NE Sandy Blvd",
+    "lat": 45.5378,
+    "lng": -122.6080
+  },
+  {
+    "Roaster": "Marigold Coffee",
+    "URL": "https://marigoldcoffee.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "1105 SE Main St",
+    "lat": 45.5139,
+    "lng": -122.6544
+  },
+  {
+    "Roaster": "Kirva Coffee Roasters",
+    "URL": "https://kirvacoffee.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": null,
+    "lat": 45.5202471,
+    "lng": -122.674194
+  },
+  {
     "Roaster": "Harder Day Coffee",
     "URL": "https://harderdaycoffee.com",
     "City": "Lake Oswego",
@@ -216,24 +279,6 @@
     "lng": -122.8058
   },
   {
-    "Roaster": "AVA Roasteria",
-    "URL": "https://avaroasteria.com",
-    "City": "Tigard",
-    "State": "Oregon",
-    "Street": "12539 SW Main St",
-    "lat": 45.4295,
-    "lng": -122.7752
-  },
-  {
-    "Roaster": "AVA Roasteria",
-    "URL": "https://avaroasteria.com",
-    "City": "Hillsboro",
-    "State": "Oregon",
-    "Street": "936 NE Orenco Station Loop",
-    "lat": 45.5322,
-    "lng": -122.9154
-  },
-  {
     "Roaster": "Brickhaus Coffee",
     "URL": "https://brickhauscoffee.com",
     "City": "Beaverton",
@@ -241,6 +286,24 @@
     "Street": "12600 SW Crescent St",
     "lat": 45.4871,
     "lng": -122.8065
+  },
+  {
+    "Roaster": "Mutts Coffee Roasters",
+    "URL": "https://muttscoffee.com",
+    "City": "Beaverton",
+    "State": "Oregon",
+    "Street": "4925 SW Angel Ave #100",
+    "lat": 45.4844,
+    "lng": -122.8087
+  },
+  {
+    "Roaster": "Blind Coffee Roasters",
+    "URL": "https://blindcoffeeroasters.com",
+    "City": "Hillsboro",
+    "State": "Oregon",
+    "Street": "2038 NE Aloclek Dr Ste 219",
+    "lat": 45.5359,
+    "lng": -122.8824
   },
   {
     "Roaster": "BJ's Coffee Co.",
@@ -288,15 +351,6 @@
     "lng": -122.6761
   },
   {
-    "Roaster": "Kafiex Roasters - Gastro Cafe",
-    "URL": "https://kafiex.com",
-    "City": "Vancouver",
-    "State": "Washington",
-    "Street": "100 Parkway Pl",
-    "lat": 45.6219,
-    "lng": -122.6776
-  },
-  {
     "Roaster": "Compass Coffee Roasting",
     "URL": "https://compasscoffeeroasting.com",
     "City": "Vancouver",
@@ -304,24 +358,6 @@
     "Street": "817 Washington St",
     "lat": 45.6278,
     "lng": -122.6732
-  },
-  {
-    "Roaster": "Compass Coffee Roasting",
-    "URL": "https://compasscoffeeroasting.com",
-    "City": "Vancouver",
-    "State": "Washington",
-    "Street": "8013 NE St Johns Rd",
-    "lat": 45.6798,
-    "lng": -122.6331
-  },
-  {
-    "Roaster": "Compass Coffee Roasting",
-    "URL": "https://compasscoffeeroasting.com",
-    "City": "Vancouver",
-    "State": "Washington",
-    "Street": "19171 SE Mill Plain Blvd #106",
-    "lat": 45.6054,
-    "lng": -122.4754
   },
   {
     "Roaster": "9 Bar Espresso",
@@ -340,33 +376,6 @@
     "Street": "6709 NE 63rd St #101",
     "lat": 45.6673,
     "lng": -122.6025
-  },
-  {
-    "Roaster": "Brewed Awakenings Coffee Roasters",
-    "URL": "https://brewedawakenings.us",
-    "City": "Vancouver",
-    "State": "Washington",
-    "Street": "6500 NE 117th Ave",
-    "lat": 45.6688,
-    "lng": -122.5532
-  },
-  {
-    "Roaster": "Brewed Awakenings Coffee Roasters",
-    "URL": "https://brewedawakenings.us",
-    "City": "Vancouver",
-    "State": "Washington",
-    "Street": "1010 NE 78th St",
-    "lat": 45.6788,
-    "lng": -122.6606
-  },
-  {
-    "Roaster": "Brewed Awakenings Coffee Roasters",
-    "URL": "https://brewedawakenings.us",
-    "City": "Vancouver",
-    "State": "Washington",
-    "Street": "16318 SE 12th St",
-    "lat": 45.6134,
-    "lng": -122.5046
   },
   {
     "Roaster": "Gold Cup Coffee House",
@@ -414,15 +423,6 @@
     "lng": -122.4017
   },
   {
-    "Roaster": "Compass Coffee Roasting",
-    "URL": "https://compasscoffeeroasting.com",
-    "City": "Washougal",
-    "State": "Washington",
-    "Street": "1700 Main St Ste 130",
-    "lat": 45.5818,
-    "lng": -122.3533
-  },
-  {
     "Roaster": "Columbia River Coffee Co",
     "URL": "http://columbiarivercoffee.com",
     "City": "Battle Ground",
@@ -439,24 +439,6 @@
     "Street": "33111 NE 236th St",
     "lat": 45.7925,
     "lng": -122.3887
-  },
-  {
-    "Roaster": "Brewed Awakenings Coffee Roasters",
-    "URL": "https://brewedawakenings.us",
-    "City": "Ridgefield",
-    "State": "Washington",
-    "Street": "4814 S Settler Dr",
-    "lat": 45.8055,
-    "lng": -122.6848
-  },
-  {
-    "Roaster": "Brewed Awakenings Coffee Roasters",
-    "URL": "https://brewedawakenings.us",
-    "City": "Ridgefield",
-    "State": "Washington",
-    "Street": "301 S 47th Ave",
-    "lat": 45.8141,
-    "lng": -122.6934
   },
   {
     "Roaster": "Keebler Coffee Roasters",
@@ -567,24 +549,6 @@
     "lng": -122.3348
   },
   {
-    "Roaster": "Olympia Coffee Roasting",
-    "URL": "https://olympiacoffee.com",
-    "City": "Seattle",
-    "State": "Washington",
-    "Street": "4824 Rainier Ave S",
-    "lat": 47.5586,
-    "lng": -122.2852
-  },
-  {
-    "Roaster": "Olympia Coffee Roasting",
-    "URL": "https://olympiacoffee.com",
-    "City": "Seattle",
-    "State": "Washington",
-    "Street": "3840 California Ave SW",
-    "lat": 47.5687,
-    "lng": -122.3866
-  },
-  {
     "Roaster": "Broadcast Coffee",
     "URL": "https://broadcastcoffeeroasters.com",
     "City": "Seattle",
@@ -592,15 +556,6 @@
     "Street": "1918 E Yesler Way",
     "lat": 47.6019,
     "lng": -122.3067
-  },
-  {
-    "Roaster": "Broadcast Coffee",
-    "URL": "https://broadcastcoffeeroasters.com",
-    "City": "Seattle",
-    "State": "Washington",
-    "Street": "2524 S Jackson St #104",
-    "lat": 47.5994,
-    "lng": -122.2990
   },
   {
     "Roaster": "Elm Coffee Roasters",
@@ -619,42 +574,6 @@
     "Street": "1005 E Pike St",
     "lat": 47.6140,
     "lng": -122.3190
-  },
-  {
-    "Roaster": "Caffe Vita",
-    "URL": "https://caffevita.com",
-    "City": "Seattle",
-    "State": "Washington",
-    "Street": "5028 Wilson Ave S",
-    "lat": 47.5568,
-    "lng": -122.2706
-  },
-  {
-    "Roaster": "Caffe Vita",
-    "URL": "https://caffevita.com",
-    "City": "Seattle",
-    "State": "Washington",
-    "Street": "506 2nd Ave",
-    "lat": 47.6018,
-    "lng": -122.3319
-  },
-  {
-    "Roaster": "Caffe Vita",
-    "URL": "https://caffevita.com",
-    "City": "Seattle",
-    "State": "Washington",
-    "Street": "4301 Fremont Ave N",
-    "lat": 47.6591,
-    "lng": -122.3499
-  },
-  {
-    "Roaster": "Caffe Vita",
-    "URL": "https://caffevita.com",
-    "City": "Seattle",
-    "State": "Washington",
-    "Street": "472 1st Ave N",
-    "lat": 47.6231,
-    "lng": -122.3554
   },
   {
     "Roaster": "Hello Em Việt Coffee & Roastery",
@@ -700,6 +619,114 @@
     "Street": "204 S Mead St",
     "lat": 47.5582,
     "lng": -122.3318
+  },
+  {
+    "Roaster": "Caffe Umbria",
+    "URL": "https://caffeumbria.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "320 Occidental Ave S",
+    "lat": 47.5999,
+    "lng": -122.3332
+  },
+  {
+    "Roaster": "Caffe Ladro",
+    "URL": "https://caffeladro.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "600 Queen Anne Ave N",
+    "lat": 47.6248,
+    "lng": -122.3568
+  },
+  {
+    "Roaster": "Fonté Coffee Roaster",
+    "URL": "https://fontecoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "1321 1st Ave",
+    "lat": 47.6074,
+    "lng": -122.3396
+  },
+  {
+    "Roaster": "QED Coffee",
+    "URL": "https://qedcoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "1418 31st Ave S",
+    "lat": 47.5898,
+    "lng": -122.2925
+  },
+  {
+    "Roaster": "Storyville Coffee",
+    "URL": "https://storyville.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "94 Pike St Top floor Suite 34",
+    "lat": 47.6089,
+    "lng": -122.3404
+  },
+  {
+    "Roaster": "Conduit Coffee Company",
+    "URL": "https://conduitcoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "2000 Airport Way S #2",
+    "lat": 47.5847,
+    "lng": -122.3218
+  },
+  {
+    "Roaster": "Caffé D'arte",
+    "URL": "https://caffedarte.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "99 Yesler Way",
+    "lat": 47.6016,
+    "lng": -122.3341
+  },
+  {
+    "Roaster": "Stamp Act Coffee",
+    "URL": "https://stampactcoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "1147 NW 53rd St",
+    "lat": 47.6673,
+    "lng": -122.3712
+  },
+  {
+    "Roaster": "gloom coffee",
+    "URL": "https://gloom.coffee",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "240 2nd Ave Ext S #103",
+    "lat": 47.6001,
+    "lng": -122.3311
+  },
+  {
+    "Roaster": "Onda Origins Cafe & Roastery",
+    "URL": "https://ondaorigins.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "5600 Rainier Ave S",
+    "lat": 47.5526,
+    "lng": -122.2797
+  },
+  {
+    "Roaster": "Street Bean Coffee Roasters",
+    "URL": "https://streetbean.org",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "2711 3rd Ave",
+    "lat": 47.6174,
+    "lng": -122.3496
+  },
+  {
+    "Roaster": "Fundamental Coffee Company",
+    "URL": "https://funcoffeeco.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "208 S Mead St",
+    "lat": 47.5582,
+    "lng": -122.3320
   },
   {
     "Roaster": "Caffe Lusso Roastery",

@@ -59,6 +59,7 @@ class CoffeeTable extends Component {
                   <TableSortLabel
                     // Who says UX isn't fun?
                     // https://ux.stackexchange.com/questions/37564/use-up-or-down-arrow-to-represent-sort-ascending-at-table-header
+                    className={val.label === 'City' ? 'CitySortLabel' : undefined}
                     direction={this.state.order === "desc" ? "asc" : "desc"}>
                     {val.label}
                   </TableSortLabel>

@@ -98,6 +98,12 @@ p {
   text-align: right;
 }
 
+#CoffeeTable .CitySortLabel .MuiTableSortLabel-icon {
+  order: -1;
+  margin-left: 0;
+  margin-right: 4px;
+}
+
 /* Map Layout Styling */
 
 #map {
