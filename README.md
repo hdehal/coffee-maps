@@ -25,6 +25,8 @@ Geocoding requests are sent one at a time, at least 2.5 seconds apart, with an i
 
 The `?region=bayarea` and `?region=pnw` links select the initial map view and table region. The map keeps markers from both datasets loaded. Panning or zooming until markers from only one region are visible updates the table, count, heading, and URL to that region; if both regions (or neither) are visible, the current selection stays active.
 
+Use the **Brewed?** checkbox in a roaster's map tooltip to mark it as tried. This preference is stored only in this browser's local storage and is not synced across devices.
+
 ## Analytics
 This site uses Google Analytics 4 to measure page views. A page view is recorded on page load and when the selected region changes; roaster clicks are not tracked. See [Google's privacy policy](https://policies.google.com/privacy) for information about how Google handles collected data.
 

@@ -149,6 +149,43 @@ p {
   font-weight: bold;
 }
 
+.leaflet-tooltip.roaster-tooltip {
+  pointer-events: auto;
+}
+
+.leaflet-tooltip .roaster-tooltip-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.leaflet-pane.leaflet-tooltip-pane .roaster-location {
+  font-weight: normal;
+  white-space: nowrap;
+}
+
+.leaflet-tooltip .brewed-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  margin: 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.leaflet-tooltip .brewed-checkbox span {
+  display: inline;
+}
+
+.leaflet-tooltip .brewed-checkbox input {
+  margin: 0;
+}
+
+.brewed-checkbox span {
+  font-weight: normal !important;
+}
+
 .leaflet-container .leaflet-control-attribution {
   opacity: 0.75;
 }

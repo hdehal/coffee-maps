@@ -1,20 +1,162 @@
-import React, { Component, useEffect, useRef } from 'react';
+import React, { Component, useEffect, useRef, useState } from 'react';
 import { MapContainer, Marker, TileLayer, Tooltip, AttributionControl, useMap } from "react-leaflet";
 import L from 'leaflet';
 import "leaflet/dist/leaflet.css";
 import MarkerClusterGroup from 'react-leaflet-markercluster';
 import "react-leaflet-markercluster/dist/styles.min.css";
 import coffeeBean from '../images/bean.svg';
+import checkedCoffeeBean from '../images/bean_check.svg';
 import { getRegionForVisibleRoasters, getStateAbbreviation } from '../regionConfig';
 import { getRoasterCoordinates, getRoasterKey } from '../roasterUtils';
+import {
+    getBrewedRoasterKey,
+    loadBrewedRoasterKeys,
+    saveBrewedRoasterKeys,
+} from '../brewedRoasters';
 
-// Leaflet custom marker
-const myIcon = new L.Icon({
-    // Coffee bean attribution -- Thanks! https://commons.wikimedia.org/wiki/File:Coffee_bean_symbol.svg
-    iconUrl: coffeeBean,
-    iconSize: new L.Point(25, 25),
-    className: 'leaflet-bean-icon',
-});
+function createBeanIcon(iconUrl) {
+    return new L.Icon({
+        iconUrl,
+        iconSize: new L.Point(36, 36),
+        className: 'leaflet-bean-icon',
+    });
+}
+
+const myIcon = createBeanIcon(coffeeBean);
+const brewedIcon = createBeanIcon(checkedCoffeeBean);
+const TOOLTIP_CLOSE_DELAY_MS = 1200;
+
+function RoasterMarkers({ roasters, cityCenters }) {
+    const [brewedRoasterKeys, setBrewedRoasterKeys] = useState(loadBrewedRoasterKeys);
+    const [activeTooltipKey, setActiveTooltipKey] = useState(null);
+    const tooltipCloseTimer = useRef(null);
+    const tooltipContentRef = useRef(null);
+
+    const cancelTooltipClose = () => {
+        if (tooltipCloseTimer.current !== null) {
+            window.clearTimeout(tooltipCloseTimer.current);
+            tooltipCloseTimer.current = null;
+        }
+    };
+
+    const scheduleTooltipClose = () => {
+        cancelTooltipClose();
+        tooltipCloseTimer.current = window.setTimeout(() => {
+            setActiveTooltipKey(null);
+            tooltipCloseTimer.current = null;
+        }, TOOLTIP_CLOSE_DELAY_MS);
+    };
+
+    const closeTooltip = () => {
+        cancelTooltipClose();
+        setActiveTooltipKey(null);
+    };
+
+    useEffect(() => () => cancelTooltipClose(), []);
+
+    useEffect(() => {
+        if (tooltipContentRef.current) {
+            L.DomEvent.disableClickPropagation(tooltipContentRef.current);
+        }
+    }, [activeTooltipKey]);
+
+    const toggleBrewed = (key, event) => {
+        event.stopPropagation();
+        const nextKeys = new Set(brewedRoasterKeys);
+        if (nextKeys.has(key)) {
+            nextKeys.delete(key);
+        } else {
+            nextKeys.add(key);
+        }
+        setBrewedRoasterKeys(nextKeys);
+        saveBrewedRoasterKeys(nextKeys);
+        closeTooltip();
+    };
+
+    return (
+        <MarkerClusterGroup
+            spiderfyDistanceMultiplier={1}
+            showCoverageOnHover={false}
+            maxClusterRadius={35}
+        >
+            {roasters.map((roaster) => {
+                const { City, State, Roaster, URL } = roaster;
+                const brewedKey = getBrewedRoasterKey(roaster);
+                const isBrewed = brewedRoasterKeys.has(brewedKey);
+                const position = getRoasterCoordinates(roaster, cityCenters);
+                const eventHandlers = {
+                    mouseover: () => {
+                        cancelTooltipClose();
+                        setActiveTooltipKey(brewedKey);
+                    },
+                    mouseout: scheduleTooltipClose,
+                    focus: () => {
+                        cancelTooltipClose();
+                        setActiveTooltipKey(brewedKey);
+                    },
+                    blur: scheduleTooltipClose,
+                };
+                if (URL) {
+                    eventHandlers.click = () => {
+                        window.open(URL, '_blank', 'noopener,noreferrer');
+                    };
+                }
+
+                return (
+                    <Marker
+                        eventHandlers={eventHandlers}
+                        icon={isBrewed ? brewedIcon : myIcon}
+                        key={getRoasterKey(roaster)}
+                        position={position}
+                    >
+                        {activeTooltipKey === brewedKey && (
+                            <Tooltip
+                                className="roaster-tooltip"
+                                direction="auto"
+                                offset={[15, 0]}
+                                opacity={1}
+                                permanent
+                            >
+                                <div
+                                    className="roaster-tooltip-content"
+                                    ref={tooltipContentRef}
+                                    onClick={(event) => event.stopPropagation()}
+                                    onFocus={cancelTooltipClose}
+                                    onBlur={(event) => {
+                                        if (!event.currentTarget.contains(event.relatedTarget)) {
+                                            scheduleTooltipClose();
+                                        }
+                                    }}
+                                    onMouseEnter={cancelTooltipClose}
+                                    onMouseLeave={scheduleTooltipClose}
+                                >
+                                    <span className="roaster-tooltip-name">
+                                        {URL
+                                            ? <a href={URL} target="_blank" rel="noopener noreferrer">{Roaster}</a>
+                                            : Roaster}
+                                    </span>
+                                    <div className="roaster-tooltip-details">
+                                        <span className="roaster-location">
+                                            {City}, {getStateAbbreviation(State)}
+                                        </span>
+                                        <label className="brewed-checkbox">
+                                            <span>Brewed?</span>
+                                            <input
+                                                type="checkbox"
+                                                checked={isBrewed}
+                                                onChange={(event) => toggleBrewed(brewedKey, event)}
+                                            />
+                                        </label>
+                                    </div>
+                                </div>
+                            </Tooltip>
+                        )}
+                    </Marker>
+                );
+            })}
+        </MarkerClusterGroup>
+    );
+}
 
 function RegionViewport({
     allRoasters,
@@ -92,37 +234,10 @@ class CoffeeMap extends Component {
                         prefix={false}
                     />
 
-                    <MarkerClusterGroup
-                        spiderfyDistanceMultiplier={1}
-                        showCoverageOnHover={false}
-                        maxClusterRadius={35}
-                    >
-                        {allRoastersProp.map((dataItem) => {
-                            const { City, State, Roaster, URL } = dataItem;
-                            const position = getRoasterCoordinates(dataItem, cityCentersProp);
-                            return (
-                                <Marker
-                                    eventHandlers={URL ? {
-                                        click: () => { window.open(URL, '_blank', 'noopener,noreferrer'); }
-                                    } : undefined}
-                                    icon={myIcon}
-                                    key={getRoasterKey(dataItem)}
-                                    position={position}
-                                >
-                                    <Tooltip
-                                        direction="auto"
-                                        offset={[15, 0]}
-                                        opacity={1}>
-                                        <span>
-                                            {URL
-                                                ? <a href={URL} target="_blank" rel="noopener noreferrer">{Roaster}</a>
-                                                : Roaster}
-                                        </span>
-                                        <span>{City}, {getStateAbbreviation(State)}</span>
-                                    </Tooltip>
-                                </Marker>);
-                        })}
-                    </MarkerClusterGroup>
+                    <RoasterMarkers
+                        roasters={allRoastersProp}
+                        cityCenters={cityCentersProp}
+                    />
                 </MapContainer>
             </div>
         );
