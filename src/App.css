@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
 body {
   background-color: #eef1f5;
 }
@@ -46,15 +47,26 @@ a:visited {
   padding: 0px;
 }
 
-body, h1, h2, h3, h4, p {
+body,
+h1,
+h2,
+h3,
+h4,
+p {
   font-family: 'Roboto', sans-serif;
 }
 
 /* Table Styling */
 
 #CoffeeTable {
-  cursor: pointer;
   display: flex;
+}
+
+#header #RegionSwitch {
+  color: inherit;
+  font-size: inherit !important;
+  text-decoration: underline;
+  white-space: nowrap;
 }
 
 .flexLoading {
@@ -166,7 +178,9 @@ body, h1, h2, h3, h4, p {
   background-color: #dbccbd !important;
 }
 
-.marker-cluster-small:hover, .marker-cluster-medium:hover, .marker-cluster-large:hover {
+.marker-cluster-small:hover,
+.marker-cluster-medium:hover,
+.marker-cluster-large:hover {
   box-shadow: inset 0 0 0 25px #381c00 !important;
 }
 
@@ -190,27 +204,35 @@ body, h1, h2, h3, h4, p {
   #header .emoji {
     height: 2em;
   }
+
   #header h6 {
     font-size: 0.9em;
   }
+
   .MuiPaper-rounded {
     border-radius: 4px !important;
   }
+
   .MuiButton-containedSizeSmall {
     font-size: 0.7125rem !important;
   }
+
   #header .TableCount {
     display: none;
   }
+
   #header #RoasterButtonMobile {
     display: none;
   }
+
   #CoffeeMap {
     height: 42vh;
   }
+
   #CoffeeTable {
     height: 58vh;
   }
+
   .leaflet-container {
     height: 42vh !important;
     overflow: hidden !important;
@@ -223,6 +245,7 @@ body, h1, h2, h3, h4, p {
   0% {
     opacity: 0;
   }
+
   100% {
     opacity: 1;
   }
@@ -232,6 +255,7 @@ body, h1, h2, h3, h4, p {
   0% {
     opacity: 0;
   }
+
   100% {
     opacity: 1;
   }
@@ -241,6 +265,7 @@ body, h1, h2, h3, h4, p {
   0% {
     opacity: 0;
   }
+
   100% {
     opacity: 1;
   }
@@ -250,6 +275,7 @@ body, h1, h2, h3, h4, p {
   0% {
     opacity: 0;
   }
+
   100% {
     opacity: 1;
   }
@@ -259,6 +285,7 @@ body, h1, h2, h3, h4, p {
   0% {
     opacity: 0;
   }
+
   100% {
     opacity: 1;
   }

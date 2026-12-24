@@ -11,11 +11,15 @@ The term *third wave coffee* was originally coined by Trish Rothgeb (of Wrecking
 See also: [LA Times](https://www.latimes.com/food/story/2019-10-04/third-wave-coffee-trish-rothgeb) and [Wikipedia](https://en.wikipedia.org/wiki/Third_wave_of_coffee#Use_of_the_term)
 
 ## Add a Roaster to the List!
-If you see a coffee roaster missing from the list, [edit the roaster data](https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters.json) and submit a pull request. Each entry has `Roaster`, `URL`, and `City` fields. `Street` is a verified street address when available; use `null` when the official site does not provide one or lists multiple possible locations.
+The map has separate datasets: [Bay Area roasters](https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters-bayarea.json) and [PNW roasters](https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters-pnw.json). Add an entry to the appropriate file and submit a pull request.
 
-Add a roaster's city in California to the JSON; contributors do not need to enter coordinates. Before starting or building, a script looks for uncached cities and geocodes only those with [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org/). Their centers are saved in `src/data/city-centers.json`, so normal builds and site visits make no geocoding requests. GitHub Actions updates this cache after a new city is merged.
+Each entry has `Roaster`, `URL`, `City`, and `State` fields. Use the full state name (`California`, `Oregon`, or `Washington`). `URL` may be `null` if no official website is known. `Street` is a verified street address when available; use `null` when the official site does not provide one or lists multiple possible locations.
 
-The geocoding script sends requests one at a time, at least 1.1 seconds apart, identifies the app with a User-Agent, and caches each successful result. This follows the [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/); if a city cannot be resolved, the build fails instead of deploying a map with missing markers.
+Bay Area entries use a cached city center for map placement, so contributors do not need to enter coordinates. The build script geocodes only uncached city/state pairs with [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org/); their centers use `State|City` keys in `src/data/city-centers.json`. Requests are sent one at a time, at least 1.1 seconds apart, with an identifying User-Agent, following the [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/). Normal builds and site visits make no geocoding requests when all centers are cached. GitHub Actions updates the cache after a new city is merged; unresolved cities fail the build rather than deploy without markers.
+
+PNW entries use per-location `lat` and `lng` coordinates. Include both for each new PNW location so its marker can be placed accurately without geocoding every shop.
+
+The `?region=bayarea` and `?region=pnw` links select which region the table displays and which area the map zooms to. The map keeps markers from both datasets loaded; markers outside the selected view are off-screen.
 
 ## Or Get Started as a Developer:
 If you would like to roll your own maps for your region or city, please feel free to clone or fork the code!
@@ -42,7 +46,8 @@ src/
 │   └── tableCount.js
 └── data/
     ├── city-centers.json
-    └── roasters.json
+    ├── roasters-bayarea.json
+    └── roasters-pnw.json
 scripts/
 └── geocode_missing_cities.py
 ```

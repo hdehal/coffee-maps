@@ -7,6 +7,8 @@ import TableHead from '@material-ui/core/TableHead';
 import TableRow from '@material-ui/core/TableRow';
 import TableSortLabel from '@material-ui/core/TableSortLabel';
 import Paper from '@material-ui/core/Paper';
+import { getStateAbbreviation } from '../regionConfig';
+import { getRoasterKey } from '../roasterUtils';
 
 class CoffeeTable extends Component {
 
@@ -18,7 +20,7 @@ class CoffeeTable extends Component {
   // Prevent onClick event bubbling in nested components from opening multiple new tabs
   newTab(e, url) {
     e.preventDefault();
-    window.open(url);
+    window.open(url, '_blank', 'noopener,noreferrer');
   }
 
   // Move props to state so table can sort on state
@@ -67,16 +69,17 @@ class CoffeeTable extends Component {
           <TableBody>
             {this.state.data.map((row) => (
               <TableRow
-                onClick={e => this.newTab(e, row.URL, "_blank")}
-                key={JSON.stringify([row.Roaster, row.URL, row.City])}
+                onClick={row.URL ? (e) => this.newTab(e, row.URL) : undefined}
+                style={{ cursor: row.URL ? 'pointer' : 'default' }}
+                key={getRoasterKey(row)}
                 hover
               >
                 <TableCell component="th" scope="row">
-                  <a href={row.URL} target="_blank" rel="noopener noreferrer">
-                    {row.Roaster}
-                  </a>
+                  {row.URL
+                    ? <a href={row.URL} target="_blank" rel="noopener noreferrer">{row.Roaster}</a>
+                    : row.Roaster}
                 </TableCell>
-                <TableCell align="right">{row.City}, CA</TableCell>
+                <TableCell align="right">{row.City}, {getStateAbbreviation(row.State)}</TableCell>
               </TableRow>
             ))}
           </TableBody>

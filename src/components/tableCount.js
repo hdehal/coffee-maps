@@ -5,7 +5,7 @@ class TableCount extends Component {
     render() {
         return (
             <Typography className="TableCount">
-                TOTAL: {this.props.rowCountProp}
+                TOTAL IN REGION: {this.props.rowCountProp}
             </Typography>
         );
     }

@@ -8,7 +8,7 @@ from urllib.request import Request, urlopen
 
 
 ROOT = Path(__file__).resolve().parents[1]
-ROASTERS_PATH = ROOT / "src/data/roasters.json"
+ROASTERS_PATH = ROOT / "src/data/roasters-bayarea.json"
 CITY_CENTERS_PATH = ROOT / "src/data/city-centers.json"
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 USER_AGENT = "CoffeeMaps/1.0 (+https://github.com/hdehal/coffee-maps)"
@@ -23,21 +23,21 @@ def is_coordinates(value):
     )
 
 
-def center_from_results(city, results):
+def center_from_results(city, state, results):
     if not isinstance(results, list):
         raise RuntimeError(f"Nominatim returned an invalid response for {city}")
 
-    california_results = [
+    state_results = [
         result
         for result in results
-        if result.get("address", {}).get("state") == "California"
+        if result.get("address", {}).get("state") == state
     ]
     result = next(
-        (item for item in california_results if item.get("name", "").casefold() == city.casefold()),
-        california_results[0] if california_results else None,
+        (item for item in state_results if item.get("name", "").casefold() == city.casefold()),
+        state_results[0] if state_results else None,
     )
     if result is None:
-        raise RuntimeError(f"Nominatim could not find a California location for {city}")
+        raise RuntimeError(f"Nominatim could not find a location for {city} in {state}")
 
     try:
         latitude = float(result["lat"])
@@ -51,10 +51,10 @@ def center_from_results(city, results):
     return [latitude, longitude]
 
 
-def geocode_city(city):
+def geocode_city(city, state):
     query = urlencode({
         "city": city,
-        "state": "California",
+        "state": state,
         "country": "United States",
         "countrycodes": "us",
         "format": "jsonv2",
@@ -72,7 +72,7 @@ def geocode_city(city):
     except (HTTPError, URLError, TimeoutError) as error:
         raise RuntimeError(f"Nominatim lookup failed for {city}: {error}") from error
 
-    return center_from_results(city, results)
+    return center_from_results(city, state, results)
 
 
 def save_city_centers(city_centers):
@@ -95,19 +95,26 @@ def main():
         if not is_coordinates(coordinates):
             raise RuntimeError(f"Cached coordinates for {city} are invalid")
 
-    cities = {roaster["City"] for roaster in roasters}
-    missing_cities = sorted(cities - city_centers.keys())
-    if not missing_cities:
+    locations = {
+        (roaster["State"], roaster["City"])
+        for roaster in roasters
+    }
+    missing_locations = sorted(
+        (state, city)
+        for state, city in locations
+        if f"{state}|{city}" not in city_centers
+    )
+    if not missing_locations:
         print("All roaster cities already have cached map centers.")
         return
 
-    for city in missing_cities:
+    for state, city in missing_locations:
         time.sleep(REQUEST_INTERVAL_SECONDS)
-        print(f"Looking up map center for {city}...")
-        city_centers[city] = geocode_city(city)
+        print(f"Looking up map center for {city}, {state}...")
+        city_centers[f"{state}|{city}"] = geocode_city(city, state)
         save_city_centers(city_centers)
 
-    print(f"Cached map centers for {len(missing_cities)} new cities.")
+    print(f"Cached map centers for {len(missing_locations)} new cities.")
 
 
 if __name__ == "__main__":

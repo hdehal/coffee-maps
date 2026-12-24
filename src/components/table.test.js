@@ -7,8 +7,20 @@ afterEach(() => jest.restoreAllMocks());
 test('sorting keeps separate locations for roasters with the same name', () => {
   const consoleError = jest.spyOn(console, 'error').mockImplementation(() => {});
   const dataMapsProp = [
-    { Roaster: 'Tellus Coffee', URL: 'https://telluscoffee.com', City: 'Walnut Creek' },
-    { Roaster: 'Tellus Coffee', URL: 'https://telluscoffee.com', City: 'Danville' }
+    {
+      Roaster: 'Tellus Coffee',
+      URL: 'https://telluscoffee.com',
+      City: 'Walnut Creek',
+      State: 'California',
+      Street: '1410 North Main St',
+    },
+    {
+      Roaster: 'Tellus Coffee',
+      URL: 'https://telluscoffee.com',
+      City: 'Walnut Creek',
+      State: 'California',
+      Street: '406 Sycamore Valley Rd',
+    }
   ];
 
   render(
@@ -24,7 +36,29 @@ test('sorting keeps separate locations for roasters with the same name', () => {
   fireEvent.click(screen.getByText('City'));
 
   expect(screen.getAllByRole('link', { name: 'Tellus Coffee' })).toHaveLength(2);
-  expect(screen.getByText('Walnut Creek, CA')).toBeTruthy();
-  expect(screen.getByText('Danville, CA')).toBeTruthy();
+  expect(screen.getAllByText('Walnut Creek, CA')).toHaveLength(2);
   expect(consoleError.mock.calls.flat().join(' ')).not.toMatch(/same key/i);
+});
+
+test('renders rows with a null URL without creating a link', () => {
+  const dataMapsProp = [
+    {
+      Roaster: 'Independent Coffee',
+      URL: null,
+      City: 'Portland',
+      State: 'Oregon',
+      Street: '100 Main St',
+    },
+  ];
+
+  render(
+    <CoffeeTable
+      dataMapsProp={dataMapsProp}
+      dataHeaderProp={[{ label: 'Roaster' }, { label: 'City' }]}
+    />
+  );
+
+  expect(screen.getByText('Independent Coffee')).toBeTruthy();
+  expect(screen.getByText('Portland, OR')).toBeTruthy();
+  expect(screen.queryByRole('link', { name: 'Independent Coffee' })).toBeNull();
 });

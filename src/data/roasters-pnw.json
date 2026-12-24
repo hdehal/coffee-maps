@@ -1,2599 +1,767 @@
 [
   {
-    "Roaster": "33 Cafe",
-    "City": "Portland",
-    "Street": "1633 NE Cesar E Chavez Blvd",
-    "lat": 45.534988779358,
-    "lng": -122.62317068997
-  },
-  {
-    "Roaster": "40 LBS Coffee",
-    "City": "Portland",
-    "Street": "400 SW 6th Ave",
-    "lat": 45.520665,
-    "lng": -122.677383
-  },
-  {
-    "Roaster": "40 LBS Coffee",
-    "City": "Portland",
-    "Street": "101 SW Main St #140",
-    "lat": 45.515485,
-    "lng": -122.675495
-  },
-  {
-    "Roaster": "40 LBS Coffee",
-    "City": "Portland",
-    "Street": "824 SW 2nd Ave",
-    "lat": 45.516914,
-    "lng": -122.674837
-  },
-  {
-    "Roaster": "A moka Coffee & Tea",
-    "City": "Portland",
-    "Street": "5115 SE Foster Rd",
-    "lat": 45.496301,
-    "lng": -122.609593
-  },
-  {
-    "Roaster": "A Plus Coffee Company",
-    "City": "Portland",
-    "Street": "3233 N Lombard St Suite B",
-    "lat": 45.577349,
-    "lng": -122.700169
-  },
-  {
-    "Roaster": "Abba Coffee Roasters",
-    "City": "Portland",
-    "Street": "525 NW 11th Ave",
-    "lat": 45.526925,
-    "lng": -122.682443
-  },
-  {
-    "Roaster": "AdaptCafe",
-    "City": "Portland",
-    "Street": "4280 SE Milwaukie Ave Ste 111",
-    "lat": 45.492177,
-    "lng": -122.651817
-  },
-  {
-    "Roaster": "Affogato",
-    "City": "Portland",
-    "Street": "8712 N Lombard St",
-    "lat": 45.5907,
-    "lng": -122.755584
-  },
-  {
-    "Roaster": "Alberta Street Coffee",
-    "City": "Portland",
-    "Street": "1150 NE Alberta St #130",
-    "lat": 45.55899,
-    "lng": -122.654091
-  },
-  {
-    "Roaster": "Albina Press",
-    "City": "Portland",
-    "Street": "5012 SE Hawthorne Blvd",
-    "lat": 45.511913,
-    "lng": -122.611199
-  },
-  {
-    "Roaster": "Albina Press",
-    "City": "Portland",
-    "Street": "4637 N Albina Ave",
-    "lat": 45.556781,
-    "lng": -122.675103
-  },
-  {
-    "Roaster": "All Your Heart Coffee",
-    "City": "Portland",
-    "Street": "3875 S Bond Ave",
-    "lat": 45.495121,
-    "lng": -122.671073
-  },
-  {
-    "Roaster": "All Your Heart Coffee",
-    "City": "Portland",
-    "Street": "1171 SW Jefferson St",
-    "lat": 45.51664,
-    "lng": -122.686022
-  },
-  {
-    "Roaster": "Annex Coffee",
-    "City": "Portland",
-    "Street": "1315 SE 20th Ave",
-    "lat": 45.513276,
-    "lng": -122.645953
-  },
-  {
-    "Roaster": "Arrow Coffee & Desserts",
-    "City": "Portland",
-    "Street": "1211 SW 5th Ave",
-    "lat": 45.515258,
-    "lng": -122.679823
-  },
-  {
-    "Roaster": "Artly Robot Coffee",
-    "City": "Portland",
-    "Street": "621 SW 5th Ave",
-    "lat": 45.519212,
-    "lng": -122.677593
-  },
-  {
-    "Roaster": "Assembly Line",
-    "City": "Portland",
-    "Street": "2505 SE 11th Ave #101",
-    "lat": 45.504532,
-    "lng": -122.655333
-  },
-  {
-    "Roaster": "Autumn Coffee Roasting",
-    "City": "Portland",
-    "Street": "3286 NE Killingsworth St",
-    "lat": 45.562576,
-    "lng": -122.630917
-  },
-  {
-    "Roaster": "AVA Roasteria",
-    "City": "Beaverton",
-    "Street": "4655 SW Hall Blvd",
-    "lat": 45.485797,
-    "lng": -122.804606
-  },
-  {
-    "Roaster": "Barista",
-    "City": "Portland",
-    "Street": "539 NW 13th Ave",
-    "lat": 45.527013,
-    "lng": -122.684457
-  },
-  {
-    "Roaster": "Barista",
-    "City": "Portland",
-    "Street": "823 NW 23rd Ave",
-    "lat": 45.528788,
-    "lng": -122.698739
-  },
-  {
-    "Roaster": "Baristopia Coffee",
-    "City": "Beaverton",
-    "Street": "4000 SW Orbit St #150",
-    "lat": 45.490817197361,
-    "lng": -122.827396096116
-  },
-  {
-    "Roaster": "Bastion Coffee Roasters",
-    "City": "Portland",
-    "Street": "4326 N Mississippi Ave",
-    "lat": 45.555052,
-    "lng": -122.675283
-  },
-  {
-    "Roaster": "Bella Luna Coffee",
-    "City": "Portland",
-    "Street": "2 SW Naito Pkwy",
-    "lat": 45.523082,
-    "lng": -122.670431
-  },
-  {
-    "Roaster": "Benevolent Coffee Cart",
-    "City": "Portland",
-    "Street": "4255 SE Belmont St",
-    "lat": 45.516791,
-    "lng": -122.618384
-  },
-  {
-    "Roaster": "BEST Coffee",
-    "City": "Portland",
-    "Street": "827 SW 2nd Ave",
-    "lat": 45.516993,
-    "lng": -122.675454
-  },
-  {
-    "Roaster": "Better Days Cafe",
-    "City": "Portland",
-    "Street": "3551 SE Division St",
-    "lat": 45.504903,
-    "lng": -122.627426
-  },
-  {
-    "Roaster": "Bipartisan Cafe",
-    "City": "Portland",
-    "Street": "7901 SE Stark St",
-    "lat": 45.519263,
-    "lng": -122.582282
-  },
-  {
-    "Roaster": "Bison Coffeehouse",
-    "City": "Portland",
-    "Street": "3941 NE Cully Blvd",
-    "lat": 45.551679,
-    "lng": -122.604361
-  },
-  {
-    "Roaster": "Bloodbuzz",
-    "City": "Portland",
-    "Street": "4233 N Mississippi Ave",
-    "lat": 45.554375,
-    "lng": -122.675822
-  },
-  {
-    "Roaster": "Blue Kangaroo Coffee Roasters",
-    "City": "Portland",
-    "Street": "7901 SE 13th Ave",
-    "lat": 45.467064,
-    "lng": -122.653165
-  },
-  {
-    "Roaster": "Bold Coffee & Books",
-    "City": "Portland",
-    "Street": "1755 SW Jefferson St",
-    "lat": 45.518065,
-    "lng": -122.692436
-  },
-  {
-    "Roaster": "Braking Cycles",
-    "City": "Portland",
-    "Street": "3354 SE Powell Blvd",
-    "lat": 45.496644,
-    "lng": -122.630254
-  },
-  {
-    "Roaster": "Brave Neighbor Coffeehouse & Social",
-    "City": "Portland",
-    "Street": "750 N Fremont St Ste A",
-    "lat": 45.547737,
-    "lng": -122.674463
-  },
-  {
-    "Roaster": "Brewed Life Coffee Co",
-    "City": "Portland",
-    "Street": "4242 NE 122nd Ave",
-    "lat": 45.553051,
-    "lng": -122.536908
-  },
-  {
-    "Roaster": "Brewline Cafe & Bar",
-    "City": "Portland",
-    "Street": "2010 NW Front Ave Suite A",
-    "lat": 45.537981,
-    "lng": -122.688081
-  },
-  {
-    "Roaster": "Brickhaus Coffee",
-    "City": "Beaverton",
-    "Street": "12600 SW Crescent St Unit 110",
-    "lat": 45.490863465467,
-    "lng": -122.806750211309
-  },
-  {
-    "Roaster": "Buzzhound Coffee",
-    "City": "Portland",
-    "Street": "4450 SW Garden Home Rd",
-    "lat": 45.46565,
-    "lng": -122.72234
-  },
-  {
-    "Roaster": "Cadejo Coffee",
-    "City": "Portland",
-    "Street": "804 NW Couch St",
-    "lat": 45.523629,
-    "lng": -122.679298
-  },
-  {
-    "Roaster": "Cafe at Harlow Hotel",
-    "City": "Portland",
-    "Street": "732 NW Glisan St",
-    "lat": 45.526506,
-    "lng": -122.678337
-  },
-  {
-    "Roaster": "Cafe Cinco Siete",
-    "City": "Portland",
-    "Street": "8235 SE 13th Ave #2",
-    "lat": 45.463157,
-    "lng": -122.653173
-  },
-  {
-    "Roaster": "Cafe Eleven",
-    "City": "Portland",
-    "Street": "435 NE Rosa Parks Way",
-    "lat": 45.570097051361,
-    "lng": -122.660541656735
-  },
-  {
-    "Roaster": "Café FWI",
-    "City": "Portland",
-    "Street": "3441 N Vancouver Ave Cart D",
-    "lat": 45.548049,
-    "lng": -122.668243
-  },
-  {
-    "Roaster": "Cafe Rosetta",
-    "City": "Portland",
-    "Street": "912 N Fremont St",
-    "lat": 45.547726,
-    "lng": -122.675979
-  },
-  {
-    "Roaster": "Cafe Ume",
-    "City": "Portland",
-    "Street": "4242 NE Halsey St Ste A",
-    "lat": 45.533416,
-    "lng": -122.619328
-  },
-  {
-    "Roaster": "Café UNITED",
-    "City": "Portland",
-    "Street": "118 NW Couch St",
-    "lat": 45.523773,
-    "lng": -122.671744
-  },
-  {
-    "Roaster": "Café Zamora",
-    "City": "Portland",
-    "Street": "3602 SE Powell Blvd",
-    "lat": 45.496545,
-    "lng": -122.626126
-  },
-  {
-    "Roaster": "Cafecito Express",
-    "City": "Portland",
-    "Street": "3518 SW Multnomah Blvd",
-    "lat": 45.466966,
-    "lng": -122.713607
-  },
-  {
-    "Roaster": "Caffé D'arte",
-    "City": "Portland",
-    "Street": "777 NE Martin Luther King Jr Blvd",
-    "lat": 45.528328,
-    "lng": -122.663139
-  },
-  {
-    "Roaster": "Caffe Destino",
-    "City": "Portland",
-    "Street": "1339 NE Fremont St",
-    "lat": 45.548363,
-    "lng": -122.651961
-  },
-  {
-    "Roaster": "Caffe Umbria",
-    "City": "Portland",
-    "Street": "710 SW Madison St",
-    "lat": 45.515991,
-    "lng": -122.681721
-  },
-  {
-    "Roaster": "Caffe Umbria",
-    "City": "Portland",
-    "Street": "303 NW 12th Ave",
-    "lat": 45.525197,
-    "lng": -122.683386
-  },
-  {
-    "Roaster": "Caffe Umbria",
-    "City": "Portland",
-    "Street": "200 SW Market St p106",
-    "lat": 45.511589984182,
-    "lng": -122.678599964212
-  },
-  {
-    "Roaster": "Capitola Coffee",
-    "City": "Portland",
-    "Street": "4224 N Mississippi Ave #101",
-    "lat": 45.554361,
-    "lng": -122.675248
-  },
-  {
-    "Roaster": "Carnelian Coffee",
-    "City": "Portland",
-    "Street": "7950 SE Foster Rd",
-    "lat": 45.483679,
-    "lng": -122.581604
-  },
-  {
-    "Roaster": "Case Study Coffee Roasters",
-    "City": "Portland",
-    "Street": "5347 NE Sandy Blvd",
-    "lat": 45.540951,
-    "lng": -122.608184
-  },
-  {
-    "Roaster": "Case Study Coffee Roasters",
-    "City": "Portland",
-    "Street": "1855 SW Broadway",
-    "lat": 45.511134,
-    "lng": -122.68427
-  },
-  {
-    "Roaster": "Case Study Coffee Roasters",
-    "City": "Portland",
-    "Street": "1400 NW 23rd Ave",
-    "lat": 45.532745,
-    "lng": -122.698568
-  },
-  {
-    "Roaster": "Case Study Coffee Roasters",
-    "City": "Portland",
-    "Street": "1422 NE Alberta St",
-    "lat": 45.558944,
-    "lng": -122.651169
-  },
-  {
-    "Roaster": "Case Study Coffee Roasters",
-    "City": "Portland",
-    "Street": "802 SW 10th Ave",
-    "lat": 45.519185,
-    "lng": -122.682366
-  },
-  {
-    "Roaster": "Cathedral Coffee",
-    "City": "Portland",
-    "Street": "7530 N Willamette Blvd",
-    "lat": 45.584128,
-    "lng": -122.746324
-  },
-  {
-    "Roaster": "Change",
-    "City": "Portland",
-    "Street": "3940 N Williams Ave",
-    "lat": 45.551469,
-    "lng": -122.666578
-  },
-  {
-    "Roaster": "Chik & Chuck's Coffee",
-    "City": "Portland",
-    "Street": "10634 NE Sandy Blvd",
-    "lat": 45.558519,
-    "lng": -122.552916
-  },
-  {
-    "Roaster": "Chill Chill Chill",
-    "City": "Portland",
-    "Street": "5223 N Lombard St",
-    "lat": 45.58189,
-    "lng": -122.722074
-  },
-  {
-    "Roaster": "Clark's Coffee",
-    "City": "Portland",
-    "Street": "3356 SE Belmont St",
-    "lat": 45.51635,
-    "lng": -122.629716
-  },
-  {
-    "Roaster": "Clinton Street Coffeehouse",
-    "City": "Portland",
-    "Street": "2706 SE 26th Ave",
-    "lat": 45.503376,
-    "lng": -122.639513
-  },
-  {
     "Roaster": "Coava Coffee Roasters",
-    "City": "Portland",
-    "Street": "1300 SE Grand Ave a",
-    "lat": 45.513447,
-    "lng": -122.660452
-  },
-  {
-    "Roaster": "Coava Coffee Roasters",
-    "City": "Portland",
-    "Street": "2631 SE Hawthorne Blvd",
-    "lat": 45.51221,
-    "lng": -122.638484
-  },
-  {
-    "Roaster": "Coava Coffee Roasters",
-    "City": "Portland",
-    "Street": "1015 SE Main St",
-    "lat": 45.513869,
-    "lng": -122.655397
-  },
-  {
-    "Roaster": "coco donuts",
-    "City": "Portland",
-    "Street": "2735 NE Broadway",
-    "lat": 45.535289,
-    "lng": -122.63726
-  },
-  {
-    "Roaster": "Coco Donuts & Coffee brooklyn",
-    "City": "Portland",
-    "Street": "4790 SE Milwaukie Ave",
-    "lat": 45.487758,
-    "lng": -122.650134
-  },
-  {
-    "Roaster": "Coco Donuts & Coffee Sunnyside",
-    "City": "Clackamas",
-    "Street": "10117 SE Sunnyside Rd D",
-    "lat": 45.43404082555,
-    "lng": -122.560686116368
-  },
-  {
-    "Roaster": "Coco Donuts Uptown",
-    "City": "Portland",
-    "Street": "709 SW 17th Ave",
-    "lat": 45.521757,
-    "lng": -122.689382
-  },
-  {
-    "Roaster": "Coffee Rush",
-    "City": "Beaverton",
-    "Street": "12027 SW Allen Blvd",
-    "lat": 45.476342,
-    "lng": -122.800926
-  },
-  {
-    "Roaster": "Coffee Rush",
-    "City": "Beaverton",
-    "Street": "2410 SW Cedar Hills Blvd",
-    "lat": 45.501879088349,
-    "lng": -122.804853721897
-  },
-  {
-    "Roaster": "Coffee Rush",
-    "City": "Portland",
-    "Street": "12210 SW Scholls Ferry Rd",
-    "lat": 45.443530942054,
-    "lng": -122.802153491789
-  },
-  {
-    "Roaster": "Coffee Time",
-    "City": "Portland",
-    "Street": "712 NW 21st Ave",
-    "lat": 45.527954,
-    "lng": -122.694134
-  },
-  {
-    "Roaster": "coffee works by p:ear",
-    "City": "Portland",
-    "Street": "338 NW 6th Ave",
-    "lat": 45.525821,
-    "lng": -122.676385
-  },
-  {
-    "Roaster": "Coffee.Cup",
-    "City": "Portland",
-    "Street": "11525 SW Choban Ln",
-    "lat": 45.516181967927,
-    "lng": -122.795895730516
-  },
-  {
-    "Roaster": "Coffee's On",
-    "City": "Portland",
-    "Street": "9738 SE Washington St L",
-    "lat": 45.517399481273,
-    "lng": -122.563035144733
-  },
-  {
-    "Roaster": "Coffeehouse-Five",
-    "City": "Portland",
-    "Street": "740 N Killingsworth St",
-    "lat": 45.562583,
-    "lng": -122.674841
-  },
-  {
-    "Roaster": "Common Grounds Coffeehouse",
-    "City": "Portland",
-    "Street": "4321 SE Hawthorne Blvd",
-    "lat": 45.512282,
-    "lng": -122.617844
-  },
-  {
-    "Roaster": "Conspirators' Coffee Lounge",
-    "City": "Portland",
-    "Street": "133 SW 2nd Ave #100",
-    "lat": 45.521526,
-    "lng": -122.672835
-  },
-  {
-    "Roaster": "Costello's Cafe and Bakery",
-    "City": "Portland",
-    "Street": "2222 NE Broadway",
-    "lat": 45.534888,
-    "lng": -122.642454
-  },
-  {
-    "Roaster": "COTTA",
-    "City": "Portland",
-    "Street": "1922 SW Elm St",
-    "lat": 45.509763,
-    "lng": -122.698536
-  },
-  {
-    "Roaster": "Country Coffee Columbia Blvd",
-    "City": "Portland",
-    "Street": "1760 NE Columbia Blvd",
-    "lat": 45.576981988539,
-    "lng": -122.647156344097
-  },
-  {
-    "Roaster": "Country Coffee Milwaukie",
-    "City": "Milwaukie",
-    "Street": "3136 SE Harrison St",
-    "lat": 45.446324,
-    "lng": -122.629915
-  },
-  {
-    "Roaster": "Courier Coffee",
-    "City": "Portland",
-    "Street": "923 SW Oak St",
-    "lat": 45.522769,
-    "lng": -122.680541
-  },
-  {
-    "Roaster": "Cravings pdx",
-    "City": "Portland",
-    "Street": "9620 SW Barbur Blvd",
-    "lat": 45.455726833132,
-    "lng": -122.715433390456
-  },
-  {
-    "Roaster": "Crema Coffee + Bakery",
-    "City": "Portland",
-    "Street": "2728 SE Ankeny St",
-    "lat": 45.522011,
-    "lng": -122.637467
-  },
-  {
-    "Roaster": "Crema Coffee + Bakery",
-    "City": "Portland",
-    "Street": "5441 SE Belmont St",
-    "lat": 45.516844,
-    "lng": -122.607256
-  },
-  {
-    "Roaster": "Crema Coffee + Bakery",
-    "City": "Portland",
-    "Street": "390 NE Couch St",
-    "lat": 45.523492,
-    "lng": -122.662018
-  },
-  {
-    "Roaster": "Cup As You Are",
-    "City": "Portland",
-    "Street": "8805 SW Canyon Ln #3",
-    "lat": 45.497890740325,
-    "lng": -122.767467568027
-  },
-  {
-    "Roaster": "Cycle Town Coffee Roasters",
-    "City": "Portland",
-    "Street": "1626 NW Thurman St",
-    "lat": 45.535601,
-    "lng": -122.688313
-  },
-  {
-    "Roaster": "Daydreamer Coffee & Public House",
-    "City": "Portland",
-    "Street": "7315 N Fessenden St",
-    "lat": 45.594495,
-    "lng": -122.738644
-  },
-  {
-    "Roaster": "Deadstock Coffee Roasters",
-    "City": "Portland",
-    "Street": "15 NW 4th Ave",
-    "lat": 45.523396,
-    "lng": -122.674555
-  },
-  {
-    "Roaster": "Denizens Cafe",
-    "City": "Portland",
-    "Street": "6912 NE Sandy Blvd",
-    "lat": 45.547069,
-    "lng": -122.591817
-  },
-  {
-    "Roaster": "Driftwood Coffee",
-    "City": "Portland",
-    "Street": "4604 S Vermont St",
-    "lat": 45.476106,
-    "lng": -122.724705
-  },
-  {
-    "Roaster": "Drip Drop Coffee",
-    "City": "Portland",
-    "Street": "932 SW 4th Ave",
-    "lat": 45.516631,
-    "lng": -122.677417
-  },
-  {
-    "Roaster": "Either/Or",
-    "City": "Portland",
-    "Street": "4003 N Williams Ave",
-    "lat": 45.552182,
-    "lng": -122.666922
-  },
-  {
-    "Roaster": "El Ombu cafe",
-    "City": "Portland",
-    "Street": "715 NE Broadway",
-    "lat": 45.535212,
-    "lng": -122.658168
-  },
-  {
-    "Roaster": "Empirical Cafè",
-    "City": "Portland",
-    "Street": "1945 SE Water Ave",
-    "lat": 45.508406579266,
-    "lng": -122.665940524389
-  },
-  {
-    "Roaster": "Espress",
-    "City": "Portland",
-    "Street": "5235 NE Sandy Blvd",
-    "lat": 45.540538102174,
-    "lng": -122.609483042084
-  },
-  {
-    "Roaster": "Espresso International",
-    "City": "Clackamas",
-    "Street": "9800 SE Sunnyside Rd",
-    "lat": 45.432792718258,
-    "lng": -122.562933891342
-  },
-  {
-    "Roaster": "Espresso On 7th",
-    "City": "Portland",
-    "Street": "2204 SE 7th Ave Building B",
-    "lat": 45.507010908568,
-    "lng": -122.658325481535
-  },
-  {
-    "Roaster": "Exquisite Creatures Coffee",
-    "City": "Portland",
-    "Street": "537 SE Ash St #108",
-    "lat": 45.521705,
-    "lng": -122.660118
-  },
-  {
-    "Roaster": "Extracto Coffee Roasters",
-    "City": "Portland",
-    "Street": "2921 NE Killingsworth St",
-    "lat": 45.562922,
-    "lng": -122.635403
-  },
-  {
-    "Roaster": "Fairlane Coffee",
-    "City": "Portland",
-    "Street": "6647 SE Milwaukie Ave",
-    "lat": 45.474822,
-    "lng": -122.649027
-  },
-  {
-    "Roaster": "Fehrenbacher Hof",
-    "City": "Portland",
-    "Street": "1225 SW 19th Ave",
-    "lat": 45.518602,
-    "lng": -122.69376
-  },
-  {
-    "Roaster": "Fetch Coffee Roasters",
-    "City": "Portland",
-    "Street": "1540 SE Bybee Blvd",
-    "lat": 45.473599,
-    "lng": -122.650141
-  },
-  {
-    "Roaster": "Floyd's Coffeehouse and Wine Bar",
-    "City": "Portland",
-    "Street": "1996 SE Ladd Ave",
-    "lat": 45.508203,
-    "lng": -122.648727
-  },
-  {
-    "Roaster": "Flying Cat Coffee Co",
-    "City": "Portland",
-    "Street": "3041 SE Division St",
-    "lat": 45.504997,
-    "lng": -122.633831
-  },
-  {
-    "Roaster": "Forte Portland",
-    "City": "Portland",
-    "Street": "900 SW 5th Ave",
-    "lat": 45.517013,
-    "lng": -122.678195
-  },
-  {
-    "Roaster": "Futura Coffee Roasters",
-    "City": "Portland",
-    "Street": "7201 NE Glisan St",
-    "lat": 45.526596,
-    "lng": -122.588576
-  },
-  {
-    "Roaster": "Futura Coffee Roasters",
-    "City": "Portland",
-    "Street": "1507 N Rosa Parks Way",
-    "lat": 45.570071486556,
-    "lng": -122.682480617744
-  },
-  {
-    "Roaster": "Gladstone Street Coffee",
-    "City": "Portland",
-    "Street": "2860 SE Gladstone St #102",
-    "lat": 45.493236,
-    "lng": -122.63618
-  },
-  {
-    "Roaster": "Golden Hour Coffee Co.",
-    "City": "Portland",
-    "Street": "3538 SE Hawthorne Blvd",
-    "lat": 45.511946,
-    "lng": -122.627809
-  },
-  {
-    "Roaster": "Good Cart Coffee",
-    "City": "Portland",
-    "Street": "625 NE Killingsworth St",
-    "lat": 45.56295,
-    "lng": -122.659087
-  },
-  {
-    "Roaster": "Good Coffee",
-    "City": "Portland",
-    "Street": "7000 NE Airport Way",
-    "lat": 45.587588,
-    "lng": -122.593482
-  },
-  {
-    "Roaster": "Good Coffee",
-    "City": "Portland",
-    "Street": "2175 NW Raleigh St #106",
-    "lat": 45.534266,
-    "lng": -122.69602
-  },
-  {
-    "Roaster": "Good Coffee",
-    "City": "Beaverton",
-    "Street": "2735 SW Cedar Hills Blvd Bldg 11 ste 105",
-    "lat": 45.500290340511,
-    "lng": -122.807944967788
-  },
-  {
-    "Roaster": "Good Coffee",
-    "City": "Portland",
-    "Street": "1114 NW Couch St",
-    "lat": 45.52357,
-    "lng": -122.682533
-  },
-  {
-    "Roaster": "Good Coffee",
-    "City": "Portland",
-    "Street": "1150 SE 12th Ave",
-    "lat": 45.514494,
-    "lng": -122.653501
-  },
-  {
-    "Roaster": "Good Coffee",
-    "City": "Portland",
-    "Street": "4747 SE Division St",
-    "lat": 45.505419,
-    "lng": -122.613391
-  },
-  {
-    "Roaster": "Good Neighbor by Portland Cà Phê",
-    "City": "Portland",
-    "Street": "1650 NW 23rd Ave",
-    "lat": 45.534472,
-    "lng": -122.698642
-  },
-  {
-    "Roaster": "Great North Coffee",
-    "City": "Portland",
-    "Street": "2909 NE Alberta St",
-    "lat": 45.559148,
-    "lng": -122.635584
-  },
-  {
-    "Roaster": "Green Bridge Coffee",
-    "City": "Portland",
-    "Street": "650 NE Holladay St #110",
-    "lat": 45.529768,
-    "lng": -122.659152
-  },
-  {
-    "Roaster": "Grendel's Coffee House",
-    "City": "Portland",
-    "Street": "729 E Burnside St #107",
-    "lat": 45.523061,
-    "lng": -122.657829
-  },
-  {
-    "Roaster": "GrindHouse Coffee",
-    "City": "Portland",
-    "Street": "1934 N Rosa Parks Way C",
-    "lat": 45.569658635915,
-    "lng": -122.687103572622
-  },
-  {
-    "Roaster": "Guilder Coffee Co.",
-    "City": "Portland",
-    "Street": "2393 NE Fremont St Ste B",
-    "lat": 45.548416,
-    "lng": -122.64145
-  },
-  {
-    "Roaster": "Guilder Coffee Co.",
-    "City": "Portland",
-    "Street": "7151 NE Prescott St",
-    "lat": 45.555624,
-    "lng": -122.589373
-  },
-  {
-    "Roaster": "Guilder Coffee Co.",
-    "City": "Portland",
-    "Street": "1035 W Burnside St",
-    "lat": 45.523190580086,
-    "lng": -122.681827499849
-  },
-  {
-    "Roaster": "Harder Day Coffee Company",
-    "City": "Portland",
-    "Street": "5331 S Macadam Ave #122",
-    "lat": 45.484577,
-    "lng": -122.676089
-  },
-  {
-    "Roaster": "Harder Day Coffee Company",
-    "City": "Portland",
-    "Street": "4229 SE Woodstock Blvd",
-    "lat": 45.479435,
-    "lng": -122.618815
-  },
-  {
-    "Roaster": "Harder Day Coffee Company",
-    "City": "Portland",
-    "Street": "4615 NE Sandy Blvd",
-    "lat": 45.538235,
-    "lng": -122.615771
-  },
-  {
-    "Roaster": "Harder Day Coffee Company",
-    "City": "Portland",
-    "Street": "3757 SE Hawthorne Blvd Ste B",
-    "lat": 45.512211,
-    "lng": -122.624703
-  },
-  {
-    "Roaster": "Harder Day Coffee Company",
-    "City": "Portland",
-    "Street": "2031 NE Martin Luther King Jr Blvd",
-    "lat": 45.537608,
-    "lng": -122.661824
-  },
-  {
-    "Roaster": "Haven Coffee Co.",
-    "City": "Portland",
-    "Street": "2772 NW Thurman St",
-    "lat": 45.535223,
-    "lng": -122.708259
-  },
-  {
-    "Roaster": "Haven Coffee Co.",
-    "City": "Portland",
-    "Street": "800 NW Murray Blvd",
-    "lat": 45.525099139439,
-    "lng": -122.814637163102
-  },
-  {
-    "Roaster": "Heart Coffee",
-    "City": "Portland",
-    "Street": "2211 E Burnside St",
-    "lat": 45.523004,
-    "lng": -122.643207
-  },
-  {
-    "Roaster": "Heart Coffee",
-    "City": "Portland",
-    "Street": "5181 SE Woodstock Blvd",
-    "lat": 45.479306,
-    "lng": -122.608999
-  },
-  {
-    "Roaster": "Heretic Coffee Co.",
-    "City": "Portland",
-    "Street": "5120 SE 28th Ave",
-    "lat": 45.485723,
-    "lng": -122.637256
-  },
-  {
-    "Roaster": "Highland Spice Café",
-    "City": "Portland",
-    "Street": "5416 N Vancouver Ave",
-    "lat": 45.56231,
-    "lng": -122.668457
-  },
-  {
-    "Roaster": "Hinterland Coffee & Clothing",
-    "City": "Portland",
-    "Street": "7112 NE Glisan St",
-    "lat": 45.526208,
-    "lng": -122.589447
-  },
-  {
-    "Roaster": "Holiday Moka",
-    "City": "Portland",
-    "Street": "3500 N Interstate Ave",
-    "lat": 45.547273883385,
-    "lng": -122.680374245476
-  },
-  {
-    "Roaster": "Holly Rose Coffee Bar",
-    "City": "Portland",
-    "Street": "2035 NE 41st Ave",
-    "lat": 45.537616,
-    "lng": -122.621109
-  },
-  {
-    "Roaster": "Honey Latte Cafe",
-    "City": "Portland",
-    "Street": "1033 SE Main St",
-    "lat": 45.514,
-    "lng": -122.65499
-  },
-  {
-    "Roaster": "HYPNOS",
-    "City": "Portland",
-    "Street": "3761 N Williams Ave",
-    "lat": 45.550103,
-    "lng": -122.666878
-  },
-  {
-    "Roaster": "HYPNOS",
-    "City": "Portland",
-    "Street": "807 NW 21st Ave",
-    "lat": 45.528799,
-    "lng": -122.694669
-  },
-  {
-    "Roaster": "IN JOY COFFEE",
-    "City": "Portland",
-    "Street": "1431 SW Park Ave",
-    "lat": 45.514618,
-    "lng": -122.684194
-  },
-  {
-    "Roaster": "Insomnia Coffee Co.",
-    "City": "Beaverton",
-    "Street": "14723 SW Teal Blvd",
-    "lat": 45.441859213375,
-    "lng": -122.828659668019
-  },
-  {
-    "Roaster": "Insomnia Coffee Co.",
-    "City": "Portland",
-    "Street": "12535 NW Cornell Rd",
-    "lat": 45.526622298884,
-    "lng": -122.805759051259
-  },
-  {
-    "Roaster": "Java Man Coffee",
-    "City": "Portland",
-    "Street": "508 SW Broadway",
-    "lat": 45.520559,
-    "lng": -122.678811
-  },
-  {
-    "Roaster": "Java Rising Coffee",
-    "City": "Portland",
-    "Street": "431 SW Harvey Milk St",
-    "lat": 45.52088149149,
-    "lng": -122.675951534266
-  },
-  {
-    "Roaster": "Jenni's Sacred Grounds",
-    "City": "Portland",
-    "Street": "10903 SE Powell Blvd",
-    "lat": 45.496518,
-    "lng": -122.550985
-  },
-  {
-    "Roaster": "Jet Black Coffee Company",
-    "City": "Portland",
-    "Street": "11150 NE Weidler St",
-    "lat": 45.533743,
-    "lng": -122.547779
-  },
-  {
-    "Roaster": "Jet Black Coffee Company",
-    "City": "Portland",
-    "Street": "5308 NE 30th Ave",
-    "lat": 45.561647,
-    "lng": -122.634678
-  },
-  {
-    "Roaster": "Jet Fuel",
-    "City": "Portland",
-    "Street": "1080 SE Madison St",
-    "lat": 45.512791,
-    "lng": -122.654873
-  },
-  {
-    "Roaster": "JoLa. Coffee-Bar-Kitchen",
-    "City": "Portland",
-    "Street": "5915 S Corbett Ave",
-    "lat": 45.480977,
-    "lng": -122.677012
-  },
-  {
-    "Roaster": "Jubilee Hall PDX",
-    "City": "Portland",
-    "Street": "12175 E Burnside St",
-    "lat": 45.522727,
-    "lng": -122.538095
-  },
-  {
-    "Roaster": "Just Bob",
-    "City": "Portland",
-    "Street": "2403 NE Alberta St",
-    "lat": 45.559167,
-    "lng": -122.640818
-  },
-  {
-    "Roaster": "Kaleido Coffee",
-    "City": "Portland",
-    "Street": "2112 NW Quimby St",
-    "lat": 45.533288,
-    "lng": -122.695011
-  },
-  {
-    "Roaster": "Kalesa Coffee",
-    "City": "Portland",
-    "Street": "722 N Page St",
-    "lat": 45.539467,
-    "lng": -122.674345
-  },
-  {
-    "Roaster": "Kasa Coffee",
-    "City": "Beaverton",
-    "Street": "4725 SW Lombard Ave",
-    "lat": 45.485656878671,
-    "lng": -122.800707948767
-  },
-  {
-    "Roaster": "Keeper Coffee",
-    "City": "Portland",
-    "Street": "4515 SE 41st Ave",
-    "lat": 45.490092,
-    "lng": -122.619955
-  },
-  {
-    "Roaster": "Keeper Coffee",
-    "City": "Milwaukie",
-    "Street": "10722 SE Main St",
-    "lat": 45.445202,
-    "lng": -122.641159
-  },
-  {
-    "Roaster": "Ki Coffee & Brunch",
-    "City": "Beaverton",
-    "Street": "4655 SW Griffith Dr #160",
-    "lat": 45.486154,
-    "lng": -122.796213
-  },
-  {
-    "Roaster": "Kilo D'Cofi NE",
-    "City": "Portland",
-    "Street": "1615 NE Killingsworth St",
-    "lat": 45.562847,
-    "lng": -122.64864
-  },
-  {
-    "Roaster": "Kilo DCofi",
-    "City": "Portland",
-    "Street": "600 SW Pine St",
-    "lat": 45.522364,
-    "lng": -122.67705
-  },
-  {
-    "Roaster": "KISS Coffee",
-    "City": "Portland",
-    "Street": "3016 NE Ainsworth St",
-    "lat": 45.566189,
-    "lng": -122.634473
-  },
-  {
-    "Roaster": "Kitanda",
-    "City": "Beaverton",
-    "Street": "3925 SW Rose Biggi Ave",
-    "lat": 45.491059266725,
-    "lng": -122.808843004894
-  },
-  {
-    "Roaster": "KOKIKOKI BAKEHOUSE",
-    "City": "Portland",
-    "Street": "4063 N Williams Ave",
-    "lat": 45.553015,
-    "lng": -122.666921
-  },
-  {
-    "Roaster": "La Lucha Coffee",
-    "City": "Portland",
-    "Street": "1416 SE Stark St",
-    "lat": 45.519237,
-    "lng": -122.651191
-  },
-  {
-    "Roaster": "La Perlita",
-    "City": "Portland",
-    "Street": "5610 N Interstate Ave",
-    "lat": 45.563479,
-    "lng": -122.682013
-  },
-  {
-    "Roaster": "LatTea",
-    "City": "Portland",
-    "Street": "8733 SE Division St Unit 110",
-    "lat": 45.504729,
-    "lng": -122.572961
-  },
-  {
-    "Roaster": "Less and more coffee",
-    "City": "Portland",
-    "Street": "1003 SW 5th Ave",
-    "lat": 45.516384851894,
-    "lng": -122.679229193683
-  },
-  {
-    "Roaster": "Less and More Coffee ii",
-    "City": "Portland",
-    "Street": "811 SW 6th Ave",
-    "lat": 45.518178,
-    "lng": -122.679307
-  },
-  {
-    "Roaster": "Lionheart Coffee Company",
-    "City": "Beaverton",
-    "Street": "11421 SW Scholls Ferry Rd",
-    "lat": 45.446670970622,
-    "lng": -122.793798326884
-  },
-  {
-    "Roaster": "Lionheart Coffee Company",
-    "City": "Beaverton",
-    "Street": "4590 SW Watson Ave",
-    "lat": 45.486531,
-    "lng": -122.806025
-  },
-  {
-    "Roaster": "Literary Arts Cafe",
-    "City": "Portland",
-    "Street": "716 SE Grand Ave",
-    "lat": 45.517658,
-    "lng": -122.660424
-  },
-  {
-    "Roaster": "Living Room Coffee",
-    "City": "Portland",
-    "Street": "4818 N Lombard St",
-    "lat": 45.580391,
-    "lng": -122.718765
-  },
-  {
-    "Roaster": "Loro Coffee Beaverton",
-    "City": "Beaverton",
-    "Street": "4815 SW Lombard Ave C",
-    "lat": 45.484905482961,
-    "lng": -122.800534946285
-  },
-  {
-    "Roaster": "Loro Coffee Montavilla",
-    "City": "Portland",
-    "Street": "7940 SE Stark St",
-    "lat": 45.519037,
-    "lng": -122.581859
-  },
-  {
-    "Roaster": "Los Hongos Cafe and Plant Bar",
-    "City": "Portland",
-    "Street": "4330 SE Division St",
-    "lat": 45.505108,
-    "lng": -122.617451
-  },
-  {
-    "Roaster": "Lost & Found Coffee",
-    "City": "Portland",
-    "Street": "8120 SW Beaverton Hillsdale Hwy",
-    "lat": 45.485813,
-    "lng": -122.760173
-  },
-  {
-    "Roaster": "Lotus & Bean Espresso Bar",
-    "City": "Portland",
-    "Street": "536 SW 3rd Ave",
-    "lat": 45.518979,
-    "lng": -122.674966
-  },
-  {
-    "Roaster": "Lux Coffee Lounge",
-    "City": "Portland",
-    "Street": "11059 SE Division St",
-    "lat": 45.504394,
-    "lng": -122.549323
-  },
-  {
-    "Roaster": "Madrona Hill Cafe",
-    "City": "Portland",
-    "Street": "5937 N Greeley Ave",
-    "lat": 45.566287,
-    "lng": -122.695728
-  },
-  {
-    "Roaster": "Maggies Coffee Co.",
-    "City": "Portland",
-    "Street": "916 SE 34th Ave Ste B",
-    "lat": 45.516084,
-    "lng": -122.629074
-  },
-  {
-    "Roaster": "Marigold Coffee",
-    "City": "Portland",
-    "Street": "1105 SE Main St",
-    "lat": 45.513771,
-    "lng": -122.654533
-  },
-  {
-    "Roaster": "Marino Cafe",
-    "City": "Portland",
-    "Street": "4129 SE Division St",
-    "lat": 45.504894,
-    "lng": -122.619808
-  },
-  {
-    "Roaster": "Market",
-    "City": "Portland",
-    "Street": "375 NE Holladay St",
-    "lat": 45.530292,
-    "lng": -122.662019
-  },
-  {
-    "Roaster": "Matta Café Bar",
-    "City": "Portland",
-    "Street": "1425 NW Flanders St",
-    "lat": 45.525865,
-    "lng": -122.685613
-  },
-  {
-    "Roaster": "MAYBE",
-    "City": "Portland",
-    "Street": "617 SE Morrison St",
-    "lat": 45.517352,
-    "lng": -122.659359
-  },
-  {
-    "Roaster": "MAYGER COFFEE",
-    "City": "Portland",
-    "Street": "6812 NE Broadway",
-    "lat": 45.534745,
-    "lng": -122.592883
-  },
-  {
-    "Roaster": "Milki Ethiopian Cafe",
-    "City": "Portland",
-    "Street": "5730 NE Sandy Blvd",
-    "lat": 45.542413,
-    "lng": -122.603739
-  },
-  {
-    "Roaster": "Misbehave Espresso",
-    "City": "Portland",
-    "Street": "8409 SE 45th Ave",
-    "lat": 45.462794315751,
-    "lng": -122.616382354226
-  },
-  {
-    "Roaster": "Mocha Express",
-    "City": "Portland",
-    "Street": "1951 SE 82nd Ave",
-    "lat": 45.508783681089,
-    "lng": -122.578987582856
-  },
-  {
-    "Roaster": "Mocha Express",
-    "City": "Portland",
-    "Street": "3953 SE Powell Blvd",
-    "lat": 45.497586,
-    "lng": -122.621561
-  },
-  {
-    "Roaster": "Monte Rossa Cafe",
-    "City": "Portland",
-    "Street": "327 NW 4th Ave",
-    "lat": 45.525734,
-    "lng": -122.674648
-  },
-  {
-    "Roaster": "Monti's Cafe",
-    "City": "Portland",
-    "Street": "8600 SE Stark St",
-    "lat": 45.518888,
-    "lng": -122.574508
-  },
-  {
-    "Roaster": "Mudd Works Cafe",
-    "City": "Portland",
-    "Street": "7033 NE Glisan St",
-    "lat": 45.526594,
-    "lng": -122.590719
-  },
-  {
-    "Roaster": "Mutts Coffee Roasters",
-    "City": "Beaverton",
-    "Street": "4925 SW Angel Ave #100",
-    "lat": 45.484242,
-    "lng": -122.807889
-  },
-  {
-    "Roaster": "Navigator Coffee Co.",
-    "City": "Portland",
-    "Street": "12006 N Jantzen Dr",
-    "lat": 45.609054838125,
-    "lng": -122.67762799872
-  },
-  {
-    "Roaster": "Neighbours Table Coffee and Commons",
-    "City": "Portland",
-    "Street": "2830 NE Flanders St",
-    "lat": 45.525485,
-    "lng": -122.636349
-  },
-  {
-    "Roaster": "Never Coffee",
-    "City": "Portland",
-    "Street": "4243 SE Belmont St Unit 200",
-    "lat": 45.516679,
-    "lng": -122.618798
-  },
-  {
-    "Roaster": "Never Coffee",
-    "City": "Portland",
-    "Street": "537 SW 12th Ave",
-    "lat": 45.521488,
-    "lng": -122.683879
-  },
-  {
-    "Roaster": "New Culture Cafe",
-    "City": "Beaverton",
-    "Street": "330 SW Murray Blvd",
-    "lat": 45.516608942075,
-    "lng": -122.816772452936
-  },
-  {
-    "Roaster": "No Preference Coffee",
-    "City": "Portland",
-    "Street": "2327 E Burnside St",
-    "lat": 45.523045,
-    "lng": -122.64176
-  },
-  {
-    "Roaster": "Nordstrom Ebar Artisan Coffee",
-    "City": "Tigard",
-    "Street": "9700 SW Washington Square Rd",
-    "lat": 45.449224685062,
-    "lng": -122.782000630527
-  },
-  {
-    "Roaster": "Nordstrom Espresso Bar",
-    "City": "Portland",
-    "Street": "701 SW Broadway",
-    "lat": 45.519155,
-    "lng": -122.680326
-  },
-  {
-    "Roaster": "Nossa Familia Coffee",
-    "City": "Portland",
-    "Street": "2007 SE Division St",
-    "lat": 45.504958,
-    "lng": -122.645512
-  },
-  {
-    "Roaster": "Nossa Familia Coffee",
-    "City": "Portland",
-    "Street": "1633 SE 3rd Ave",
-    "lat": 45.511242,
-    "lng": -122.663032
-  },
-  {
-    "Roaster": "Nova Coffee",
-    "City": "Portland",
-    "Street": "610 NE 20th Ave",
-    "lat": 45.52736,
-    "lng": -122.645283
-  },
-  {
-    "Roaster": "Oak Street Coffee",
-    "City": "Portland",
-    "Street": "322 SW Broadway",
-    "lat": 45.521663,
-    "lng": -122.678157
-  },
-  {
-    "Roaster": "Oblique Coffee Roasters",
-    "City": "Portland",
-    "Street": "3039 SE Stark St",
-    "lat": 45.519487,
-    "lng": -122.634068
-  },
-  {
-    "Roaster": "Old Friends Coffee Roasters",
-    "City": "Portland",
-    "Street": "2502 SE Belmont St",
-    "lat": 45.516256,
-    "lng": -122.639899
-  },
-  {
-    "Roaster": "Olé Latte Coffee",
-    "City": "Portland",
-    "Street": "510 SW Harrison St",
-    "lat": 45.510706,
-    "lng": -122.682226
-  },
-  {
-    "Roaster": "One Moto Cafe",
-    "City": "Portland",
-    "Street": "1642 NE Sandy Blvd",
-    "lat": 45.524508,
-    "lng": -122.648707
-  },
-  {
-    "Roaster": "Oui Presse",
-    "City": "Portland",
-    "Street": "1740 SE Hawthorne Blvd",
-    "lat": 45.512035,
-    "lng": -122.647666
-  },
-  {
-    "Roaster": "Our Spot",
-    "City": "Portland",
-    "Street": "1816 S River Dr",
-    "lat": 45.508693,
-    "lng": -122.673291
-  },
-  {
-    "Roaster": "Ovation Coffee & Tea",
-    "City": "Portland",
-    "Street": "941 NW Overton St",
-    "lat": 45.532376,
-    "lng": -122.681342
-  },
-  {
-    "Roaster": "Ovation Coffee & Tea",
-    "City": "Portland",
-    "Street": "3730 S Bond Ave",
-    "lat": 45.495917,
-    "lng": -122.670712
-  },
-  {
-    "Roaster": "Ovation Coffee & Tea",
-    "City": "Portland",
-    "Street": "1810 SW 5th Ave Ste C",
-    "lat": 45.511274,
-    "lng": -122.681396
-  },
-  {
-    "Roaster": "Ovation Coffee & Tea",
-    "City": "Portland",
-    "Street": "601 SW 2nd Ave",
-    "lat": 45.518365,
-    "lng": -122.674565
-  },
-  {
-    "Roaster": "Overflow Coffee",
-    "City": "Portland",
-    "Street": "7650 SW Capitol Hwy",
-    "lat": 45.468952,
-    "lng": -122.708726
-  },
-  {
-    "Roaster": "Papaccino's",
-    "City": "Portland",
-    "Street": "4411 SE Woodstock Blvd # F",
-    "lat": 45.479316,
-    "lng": -122.617155
-  },
-  {
-    "Roaster": "Paradox Coffee Shop",
-    "City": "Portland",
-    "Street": "3203 SE Woodstock Blvd",
-    "lat": 45.481703,
-    "lng": -122.631328
-  },
-  {
-    "Roaster": "Parkrose Coffee Shop",
-    "City": "Portland",
-    "Street": "4826 NE 105th Ave",
-    "lat": 45.558352,
-    "lng": -122.554543
-  },
-  {
-    "Roaster": "Pdx Central Coffee",
-    "City": "Portland",
-    "Street": "10632 NE Halsey St",
-    "lat": 45.533364,
-    "lng": -122.553223
-  },
-  {
-    "Roaster": "PDX Coffee Club",
-    "City": "Portland",
-    "Street": "306 SW 1st Ave",
-    "lat": 45.520169,
-    "lng": -122.672132
-  },
-  {
-    "Roaster": "PDX Coffee Club",
-    "City": "Portland",
-    "Street": "6369 SW Capitol Hwy",
-    "lat": 45.478290987889,
-    "lng": -122.69675860307
-  },
-  {
-    "Roaster": "PDX Starting Grounds",
-    "City": "Portland",
-    "Street": "3rd floor",
-    "lat": 45.51395,
-    "lng": -122.67513
-  },
-  {
-    "Roaster": "Perfect Cup Espresso",
-    "City": "Portland",
-    "Street": "12151 NE Halsey St",
-    "lat": 45.533866,
-    "lng": -122.537988
-  },
-  {
-    "Roaster": "Phin Caphe & Boba",
-    "City": "Beaverton",
-    "Street": "3905 SW 117th Ave Ste G",
-    "lat": 45.490832620063,
-    "lng": -122.798565618134
-  },
-  {
-    "Roaster": "Phin Caphe & Boba",
-    "City": "Portland",
-    "Street": "11906 SE Division St",
-    "lat": 45.50385,
-    "lng": -122.540548
-  },
-  {
-    "Roaster": "Pieper Cafe",
-    "City": "Portland",
-    "Street": "6504 SE Foster Rd",
-    "lat": 45.489072,
-    "lng": -122.595781
-  },
-  {
-    "Roaster": "Plenty European Coffee Shop",
-    "City": "Happy Valley",
-    "Street": "9972 SE 82nd Ave",
-    "lat": 45.451054747892,
-    "lng": -122.577390159749
-  },
-  {
-    "Roaster": "Portland Cà Phê",
-    "City": "Portland",
-    "Street": "2601 NE Martin Luther King Jr Blvd",
-    "lat": 45.541019,
-    "lng": -122.661794
-  },
-  {
-    "Roaster": "Portland Cà Phê",
-    "City": "Portland",
-    "Street": "2815 SE Holgate Blvd",
-    "lat": 45.490542,
-    "lng": -122.637212
-  },
-  {
-    "Roaster": "Portland Coffee Roasters",
-    "City": "Portland",
-    "Street": "7000 NE Airport Way",
-    "lat": 45.590226,
-    "lng": -122.59326
-  },
-  {
-    "Roaster": "Portland Coffee Roasters",
-    "City": "Portland",
-    "Street": "815 SE Oak St",
-    "lat": 45.520267,
-    "lng": -122.657392
-  },
-  {
-    "Roaster": "Portland Coffee Roasters",
-    "City": "Portland",
-    "Street": "777 NE Martin Luther King Jr Blvd",
-    "lat": 45.528121402267,
-    "lng": -122.663156223792
-  },
-  {
-    "Roaster": "Portland Coffee Shop",
-    "City": "Portland",
-    "Street": "530 NE 118th Ave",
-    "lat": 45.526724,
-    "lng": -122.540753
-  },
-  {
-    "Roaster": "Posies Bakery & Cafe",
-    "City": "Portland",
-    "Street": "8208 N Denver Ave",
-    "lat": 45.582579,
-    "lng": -122.686728
-  },
-  {
-    "Roaster": "Press Release Coffee + Food",
-    "City": "Portland",
-    "Street": "1401 SW Naito Pkwy",
-    "lat": 45.512618946616,
-    "lng": -122.675851370523
-  },
-  {
-    "Roaster": "Prince Coffee",
-    "City": "Portland",
-    "Street": "1936 N Killingsworth St",
-    "lat": 45.562478,
-    "lng": -122.687179
-  },
-  {
-    "Roaster": "Prince Coffee",
-    "City": "Portland",
-    "Street": "915 NW 19th Ave Ste A",
-    "lat": 45.529535,
-    "lng": -122.690686
-  },
-  {
-    "Roaster": "Prince Coffee",
-    "City": "Portland",
-    "Street": "4523 NE Fremont St",
-    "lat": 45.548427,
-    "lng": -122.616594
-  },
-  {
-    "Roaster": "Proud Mary Cafe",
-    "City": "Portland",
-    "Street": "2012 NE Alberta St",
-    "lat": 45.558969,
-    "lng": -122.644512
-  },
-  {
-    "Roaster": "Puff Coffee",
-    "City": "Portland",
-    "Street": "2816 SE Stark St",
-    "lat": 45.519188,
-    "lng": -122.636912
-  },
-  {
-    "Roaster": "Push x Pull",
-    "City": "Portland",
-    "Street": "7737 SW Capitol Hwy",
-    "lat": 45.468557,
-    "lng": -122.711321
-  },
-  {
-    "Roaster": "Push x Pull",
-    "City": "Portland",
-    "Street": "821 SE Stark St",
-    "lat": 45.519485,
-    "lng": -122.656871
-  },
-  {
-    "Roaster": "Rain or Shine Coffee House",
-    "City": "Portland",
-    "Street": "5941 SE Division St",
-    "lat": 45.505475,
-    "lng": -122.601878
-  },
-  {
-    "Roaster": "red e café roasters",
-    "City": "Portland",
-    "Street": "1006 N Killingsworth St",
-    "lat": 45.562576,
-    "lng": -122.677231
-  },
-  {
-    "Roaster": "Red Square Cafe",
-    "City": "Portland",
-    "Street": "4505 SE Belmont St",
-    "lat": 45.51667,
-    "lng": -122.615998
-  },
-  {
-    "Roaster": "Refuge Coffee House",
-    "City": "Portland",
-    "Street": "9217 SE Foster Rd",
-    "lat": 45.479771,
-    "lng": -122.567978
-  },
-  {
-    "Roaster": "Riot Bloom Coffee",
-    "City": "Portland",
-    "Street": "3298 NE Alameda St",
-    "lat": 45.548694,
-    "lng": -122.630943
-  },
-  {
-    "Roaster": "Riot Coffeehouse",
-    "City": "Portland",
-    "Street": "1951 W Burnside St",
-    "lat": 45.523195,
-    "lng": -122.691431
-  },
-  {
-    "Roaster": "Rip City Coffee",
-    "City": "Portland",
-    "Street": "10101 SE Foster Rd",
-    "lat": 45.477467,
-    "lng": -122.559459
-  },
-  {
-    "Roaster": "Rose City Coffee Co.",
-    "City": "Portland",
-    "Street": "3370 SE Milwaukie Ave",
-    "lat": 45.498634,
-    "lng": -122.653845
-  },
-  {
-    "Roaster": "Roseline Coffee",
-    "City": "Portland",
-    "Street": "222 SW Columbia St #1400",
-    "lat": 45.513185,
-    "lng": -122.677343
-  },
-  {
-    "Roaster": "Roseline Coffee",
-    "City": "Portland",
-    "Street": "1015 SE 11th Ave Apt 100",
-    "lat": 45.515685,
-    "lng": -122.654875
-  },
-  {
-    "Roaster": "Roseline Coffee",
-    "City": "Portland",
-    "Street": "1725 NE Alberta St",
-    "lat": 45.559196,
-    "lng": -122.647273
-  },
-  {
-    "Roaster": "Roseline Coffee",
-    "City": "Portland",
-    "Street": "813 SW Alder St",
-    "lat": 45.520486,
-    "lng": -122.680541
-  },
-  {
-    "Roaster": "Roseline Coffee",
-    "City": "Portland",
-    "Street": "2701 NW Vaughn St Ste. 102",
-    "lat": 45.537689,
-    "lng": -122.70793
-  },
-  {
-    "Roaster": "Roseline Coffee Cafe & Roastery",
-    "City": "Portland",
-    "Street": "321 NE Davis St",
-    "lat": 45.524574,
-    "lng": -122.662404
-  },
-  {
-    "Roaster": "Saint Simon Coffee Company",
-    "City": "Portland",
-    "Street": "2526 NE 15th Ave #102",
-    "lat": 45.540988,
-    "lng": -122.650287
-  },
-  {
-    "Roaster": "Salsman Coffee Roasters",
-    "City": "Portland",
-    "Street": "240 N Broadway",
-    "lat": 45.534717,
-    "lng": -122.668427
-  },
-  {
-    "Roaster": "Sam's Cafe at OHSU",
-    "City": "Portland",
-    "Street": "3181 SW Sam Jackson Park Rd",
-    "lat": 45.500160945641,
-    "lng": -122.684656453964
-  },
-  {
-    "Roaster": "Seven Virtues Coffee Roasters",
-    "City": "Portland",
-    "Street": "2737 NE Sandy Blvd",
-    "lat": 45.529164,
-    "lng": -122.637557
-  },
-  {
-    "Roaster": "Seven Virtues Coffee Roasters",
-    "City": "Portland",
-    "Street": "5936 NE Glisan St",
-    "lat": 45.526349,
-    "lng": -122.602428
-  },
-  {
-    "Roaster": "Shroom Coffee & Matcha",
-    "City": "Portland",
-    "Street": "1300 E Burnside St",
-    "lat": 45.522489,
-    "lng": -122.652312
-  },
-  {
-    "Roaster": "Simple. Local. Coffee.",
-    "City": "Portland",
-    "Street": "115 SW Ash St #100",
-    "lat": 45.521975,
-    "lng": -122.671659
-  },
-  {
-    "Roaster": "Sinister Coffee and Creamery",
-    "City": "Portland",
-    "Street": "301 SW Morrison St",
-    "lat": 45.518448,
-    "lng": -122.675784
-  },
-  {
-    "Roaster": "Sip Coffee",
-    "City": "Portland",
-    "Street": "2436 SE 12th Ave",
-    "lat": 45.505417,
-    "lng": -122.653454
-  },
-  {
-    "Roaster": "Sisters Coffee Company",
-    "City": "Portland",
-    "Street": "1235 NW Marshall St",
-    "lat": 45.530909,
-    "lng": -122.684296
-  },
-  {
-    "Roaster": "Slow Haste Coffee",
-    "City": "Portland",
-    "Street": "2341 NE Glisan St",
-    "lat": 45.526684,
-    "lng": -122.641587
-  },
-  {
-    "Roaster": "Slow Pour Coffee + Bar",
-    "City": "Portland",
-    "Street": "7727 SE 13th Ave",
-    "lat": 45.469017,
-    "lng": -122.65315
-  },
-  {
-    "Roaster": "Slowbomb Coffee",
-    "City": "Portland",
-    "Street": "4345 SW Beaverton Hillsdale Hwy",
-    "lat": 45.485916,
-    "lng": -122.721926
-  },
-  {
-    "Roaster": "Snow Bunny Coffee",
-    "City": "Portland",
-    "Street": "1415 NW 11th Ave",
-    "lat": 45.533083,
-    "lng": -122.682651
-  },
-  {
-    "Roaster": "Sometimes Coffee",
-    "City": "Portland",
-    "Street": "2730 SE Gladstone St",
-    "lat": 45.493213,
-    "lng": -122.638103
-  },
-  {
-    "Roaster": "SORO SORO Coffee & Dessert",
-    "City": "Portland",
-    "Street": "2250 E Burnside St",
-    "lat": 45.522684,
-    "lng": -122.642427
-  },
-  {
-    "Roaster": "Soulful Sips",
-    "City": "Portland",
-    "Street": "5261 NE Martin Luther King Jr Blvd",
-    "lat": 45.561103772168,
-    "lng": -122.661890891689
-  },
-  {
-    "Roaster": "Space Monkey Coffee",
-    "City": "Portland",
-    "Street": "5511 SE 72nd Ave",
-    "lat": 45.482803,
-    "lng": -122.589424
-  },
-  {
-    "Roaster": "Speedboat Coffee",
-    "City": "Portland",
-    "Street": "5927 SE Foster Rd",
-    "lat": 45.492368,
-    "lng": -122.601963
-  },
-  {
-    "Roaster": "Spella Caffè",
-    "City": "Portland",
-    "Street": "608 SW Alder St",
-    "lat": 45.519732,
-    "lng": -122.678619
-  },
-  {
-    "Roaster": "Spunky Monkey Coffee Kitchen",
-    "City": "Portland",
-    "Street": "7900 SW Barbur Blvd",
-    "lat": 45.467728,
-    "lng": -122.693774
+    "URL": "https://coavacoffee.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "1300 SE Grand Ave",
+    "lat": 45.5133,
+    "lng": -122.6606
   },
   {
     "Roaster": "Sterling Coffee Roasters",
+    "URL": "https://sterling.coffee",
     "City": "Portland",
+    "State": "Oregon",
     "Street": "518 NW 21st Ave",
-    "lat": 45.526636,
-    "lng": -122.69431
+    "lat": 45.5266,
+    "lng": -122.6947
   },
   {
-    "Roaster": "Stumptown Coffee",
+    "Roaster": "Deadstock Coffee Roasters",
+    "URL": "https://deadstockcoffee.com",
     "City": "Portland",
-    "Street": "7000 NE Airport Way",
-    "lat": 45.588594,
-    "lng": -122.595046
+    "State": "Oregon",
+    "Street": "15 NW 4th Ave",
+    "lat": 45.5234,
+    "lng": -122.6744
   },
   {
-    "Roaster": "Stumptown Coffee Roasters",
+    "Roaster": "Mudd Works Roastery",
+    "URL": null,
     "City": "Portland",
-    "Street": "4525 SE Division St",
-    "lat": 45.505394,
-    "lng": -122.615546
-  },
-  {
-    "Roaster": "Stumptown Coffee Roasters",
-    "City": "Portland",
-    "Street": "1140 SW Washington St",
-    "lat": 45.521607,
-    "lng": -122.682926
-  },
-  {
-    "Roaster": "Stumptown Coffee Roasters",
-    "City": "Portland",
-    "Street": "128 SW 3rd Ave",
-    "lat": 45.521788,
-    "lng": -122.673449
-  },
-  {
-    "Roaster": "Sunny's Espresso & Gifts",
-    "City": "Portland",
-    "Street": "1900 SW 4th Ave #1500",
-    "lat": 45.50956,
-    "lng": -122.680829
-  },
-  {
-    "Roaster": "Superjoy Coffee",
-    "City": "Portland",
-    "Street": "1401 SW Yamhill St",
-    "lat": 45.520677,
-    "lng": -122.686786
-  },
-  {
-    "Roaster": "Symphony Coffeehouse",
-    "City": "Portland",
-    "Street": "1800 SW 1st Ave",
-    "lat": 45.510083,
-    "lng": -122.677472
-  },
-  {
-    "Roaster": "Taborhood Cafe",
-    "City": "Portland",
-    "Street": "6049 SE Stark St",
-    "lat": 45.519376,
-    "lng": -122.601323
-  },
-  {
-    "Roaster": "Tall Fir Coffee",
-    "City": "Beaverton",
-    "Street": "14647 SW Millikan Way",
-    "lat": 45.49533,
-    "lng": -122.828233
-  },
-  {
-    "Roaster": "Tea Loft",
-    "City": "Portland",
-    "Street": "4214 N Mississippi Ave",
-    "lat": 45.554069,
-    "lng": -122.675317
-  },
-  {
-    "Roaster": "The Apothecary Herb Shop & Wellness Cafe",
-    "City": "Portland",
-    "Street": "825 SE Madison St",
-    "lat": 45.513233,
-    "lng": -122.657043
-  },
-  {
-    "Roaster": "The Coffee Shop",
-    "City": "Portland",
-    "Street": "4712 SW Scholls Ferry Rd",
-    "lat": 45.485357,
-    "lng": -122.749834
-  },
-  {
-    "Roaster": "The Dragonfly Coffee House",
-    "City": "Portland",
-    "Street": "2387 NW Thurman St",
-    "lat": 45.535565,
-    "lng": -122.700723
-  },
-  {
-    "Roaster": "The Fresh Pot",
-    "City": "Portland",
-    "Street": "3729 SE Hawthorne Blvd",
-    "lat": 45.512172,
-    "lng": -122.62523
-  },
-  {
-    "Roaster": "The Fresh Pot",
-    "City": "Portland",
-    "Street": "4001 N Mississippi Ave",
-    "lat": 45.552196,
-    "lng": -122.675681
-  },
-  {
-    "Roaster": "The Great North",
-    "City": "Portland",
-    "Street": "7373 N Burlington Ave",
-    "lat": 45.590487,
-    "lng": -122.754745
-  },
-  {
-    "Roaster": "The Pit Stop Coffee Shop",
-    "City": "Milwaukie",
-    "Street": "11254 SE 21st Ave",
-    "lat": 45.441633,
-    "lng": -122.63936
-  },
-  {
-    "Roaster": "The Porch Coffee Space",
-    "City": "Portland",
-    "Street": "6725 SE Kelly St",
-    "lat": 45.499752,
-    "lng": -122.594363
-  },
-  {
-    "Roaster": "The Portland Exchange Grocer & Goods",
-    "City": "Portland",
-    "Street": "1353 SW 2nd Ave",
-    "lat": 45.51399,
-    "lng": -122.67721
-  },
-  {
-    "Roaster": "The Society Cafe",
-    "City": "Portland",
-    "Street": "203 NW 3rd Ave Ste 100",
-    "lat": 45.524651,
-    "lng": -122.673601
-  },
-  {
-    "Roaster": "The Stacks Coffeehouse",
-    "City": "Portland",
-    "Street": "1831 N Killingsworth St Unit A",
-    "lat": 45.562927,
-    "lng": -122.686193
-  },
-  {
-    "Roaster": "The Wind Horse",
-    "City": "Milwaukie",
-    "Street": "10611 SE Main St",
-    "lat": 45.445934,
-    "lng": -122.641923
-  },
-  {
-    "Roaster": "Thornton Family Coffee Roasters",
-    "City": "Beaverton",
-    "Street": "12420 SW Millikan Way",
-    "lat": 45.489105948009,
-    "lng": -122.804900660554
-  },
-  {
-    "Roaster": "tiny little cuppa",
-    "City": "Portland",
-    "Street": "520 SW 5th Ave",
-    "lat": 45.519736,
-    "lng": -122.676897
-  },
-  {
-    "Roaster": "Tiny's Coffee",
-    "City": "Portland",
-    "Street": "1412 SE 12th Ave",
-    "lat": 45.512587,
-    "lng": -122.65348
-  },
-  {
-    "Roaster": "Tov Coffee II",
-    "City": "Portland",
-    "Street": "3639 SE Hawthorne Blvd #5044",
-    "lat": 45.512177,
-    "lng": -122.626023
-  },
-  {
-    "Roaster": "Trailhead Coffee Roasters",
-    "City": "Portland",
-    "Street": "350 SE Mill St",
-    "lat": 45.509894,
-    "lng": -122.662392
-  },
-  {
-    "Roaster": "Trung Nguyen Legend",
-    "City": "Portland",
-    "Street": "8435 SE Powell Blvd",
-    "lat": 45.497737,
-    "lng": -122.575735
-  },
-  {
-    "Roaster": "Trung Nguyen Legend",
-    "City": "Beaverton",
-    "Street": "11405 SW Beaverton Hillsdale Hwy",
-    "lat": 45.487621973961,
-    "lng": -122.795331376975
-  },
-  {
-    "Roaster": "TwentySix Cafe",
-    "City": "Portland",
-    "Street": "2723 NE 7th Ave",
-    "lat": 45.542508,
-    "lng": -122.65879
-  },
-  {
-    "Roaster": "Twin Perks Espresso",
-    "City": "Portland",
-    "Street": "11941 NE Sandy Blvd",
-    "lat": 45.557584,
-    "lng": -122.539532
-  },
-  {
-    "Roaster": "Two Roosters",
-    "City": "Portland",
-    "Street": "11937 NE Halsey St",
-    "lat": 45.533876,
-    "lng": -122.539751
-  },
-  {
-    "Roaster": "Two Sisters Cafe Breakfast & Lunch",
-    "City": "Milwaukie",
-    "Street": "11923 SE McLoughlin Blvd",
-    "lat": 45.437568642868,
-    "lng": -122.640613179021
-  },
-  {
-    "Roaster": "Two Stroke Coffee Co.",
-    "City": "Portland",
-    "Street": "8517 N Lombard St",
-    "lat": 45.590237,
-    "lng": -122.754149
-  },
-  {
-    "Roaster": "Universal Coffee",
-    "City": "Beaverton",
-    "Street": "14225 SW Allen Blvd C",
-    "lat": 45.476766,
-    "lng": -122.823259
+    "State": "Oregon",
+    "Street": "7033 NE Glisan St",
+    "lat": 45.5266,
+    "lng": -122.5908
   },
   {
     "Roaster": "Upper Left Roasters",
+    "URL": "https://upperleftroasters.com",
     "City": "Portland",
+    "State": "Oregon",
     "Street": "1204 SE Clay St",
-    "lat": 45.511371,
-    "lng": -122.653426
+    "lat": 45.5113,
+    "lng": -122.6534
   },
   {
-    "Roaster": "Vault 13 Espresso",
-    "City": "Tigard",
-    "Street": "8840 SW Hall Blvd",
-    "lat": 45.456731894732,
-    "lng": -122.780844430803
-  },
-  {
-    "Roaster": "Village Coffee",
+    "Roaster": "Courier Coffee Roasters",
+    "URL": null,
     "City": "Portland",
-    "Street": "7781 SW Capitol Hwy",
-    "lat": 45.4683,
-    "lng": -122.712531
+    "State": "Oregon",
+    "Street": "923 SW Oak St",
+    "lat": 45.5218,
+    "lng": -122.6805
   },
   {
-    "Roaster": "Wallflower Coffee Company",
+    "Roaster": "Push X Pull",
+    "URL": "https://pushxpullcoffee.com",
     "City": "Portland",
-    "Street": "3158 SE Division St",
-    "lat": 45.504691,
-    "lng": -122.632734
+    "State": "Oregon",
+    "Street": "821 SE Stark St",
+    "lat": 45.5194,
+    "lng": -122.6572
+  },
+  {
+    "Roaster": "Stumptown Coffee Roasters",
+    "URL": "https://stumptowncoffee.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "128 SW 3rd Ave",
+    "lat": 45.5218,
+    "lng": -122.6733
+  },
+  {
+    "Roaster": "Cunningham Coffee Roasters",
+    "URL": "https://cunninghamcoffeeroasters.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "4411 SE Hawthorne Blvd",
+    "lat": 45.5123,
+    "lng": -122.6169
+  },
+  {
+    "Roaster": "Futura Coffee Roasters",
+    "URL": "https://futuracoffeeroasters.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "1507 N Rosa Parks Way",
+    "lat": 45.5698,
+    "lng": -122.6819
+  },
+  {
+    "Roaster": "Touring Coffee Roasters",
+    "URL": null,
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "2211 NE Oregon St",
+    "lat": 45.5284,
+    "lng": -122.6431
+  },
+  {
+    "Roaster": "Autumn Coffee Roasting",
+    "URL": "https://autumncoffeeroasting.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "3286 NE Killingsworth St",
+    "lat": 45.5626,
+    "lng": -122.6305
+  },
+  {
+    "Roaster": "Heart Coffee Roasters",
+    "URL": "https://heartroasters.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "2211 E Burnside St",
+    "lat": 45.5228,
+    "lng": -122.6431
+  },
+  {
+    "Roaster": "Trailhead Coffee Roasters",
+    "URL": "https://trailheadcoffeeroasters.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "350 SE Mill St",
+    "lat": 45.5094,
+    "lng": -122.6619
+  },
+  {
+    "Roaster": "Good Coffee",
+    "URL": "https://goodwith.us",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "1150 SE 12th Ave",
+    "lat": 45.5146,
+    "lng": -122.6535
   },
   {
     "Roaster": "Water Avenue Coffee",
+    "URL": "https://wateravenuecoffee.com",
     "City": "Portland",
-    "Street": "1300 SW 5th Ave",
-    "lat": 45.51434306219,
-    "lng": -122.679361124839
+    "State": "Oregon",
+    "Street": "1028 SE Water Ave",
+    "lat": 45.5153,
+    "lng": -122.6661
   },
   {
-    "Roaster": "Water Avenue Coffee",
+    "Roaster": "Portland Coffee Roasters",
+    "URL": "https://portlandcoffeeroasters.com",
     "City": "Portland",
-    "Street": "1028 SE Water Ave #145",
-    "lat": 45.51537,
-    "lng": -122.665674
+    "State": "Oregon",
+    "Street": "815 SE Oak St",
+    "lat": 45.5199,
+    "lng": -122.6573
   },
   {
-    "Roaster": "Water Avenue Coffee Company",
+    "Roaster": "Spella Caffè",
+    "URL": "https://spellacaffe.com",
     "City": "Portland",
-    "Street": "1022 SW Harvey Milk St",
-    "lat": 45.522056340949,
-    "lng": -122.681598673892
+    "State": "Oregon",
+    "Street": "608 SW Alder St",
+    "lat": 45.5198,
+    "lng": -122.6778
   },
   {
-    "Roaster": "Well & Good Cafe",
+    "Roaster": "Nossa Familia Coffee",
+    "URL": "https://nossacoffee.com",
     "City": "Portland",
-    "Street": "11200 NW Thompson Rd",
-    "lat": 45.54624,
-    "lng": -122.791925
+    "State": "Oregon",
+    "Street": "1633 SE 3rd Ave",
+    "lat": 45.5113,
+    "lng": -122.6626
   },
   {
-    "Roaster": "Wild Bean Coffee Bar",
+    "Roaster": "Extracto Coffee Roasters",
+    "URL": "https://extractocoffee.com",
     "City": "Portland",
-    "Street": "1089 NE Grand Ave",
-    "lat": 45.530626,
-    "lng": -122.660865
+    "State": "Oregon",
+    "Street": "2921 NE Killingsworth St",
+    "lat": 45.5628,
+    "lng": -122.6358
   },
   {
-    "Roaster": "Wild Brewz Coffee Company",
-    "City": "Portland",
-    "Street": "3618 SE 122nd Ave",
-    "lat": 45.496081,
-    "lng": -122.536249
+    "Roaster": "Harder Day Coffee",
+    "URL": "https://harderdaycoffee.com",
+    "City": "Lake Oswego",
+    "State": "Oregon",
+    "Street": "5885 Meadows Rd",
+    "lat": 45.4184,
+    "lng": -122.7376
   },
   {
-    "Roaster": "Wild Rose Coffee",
-    "City": "Portland",
-    "Street": "1909 SW 6th Ave",
-    "lat": 45.51029,
-    "lng": -122.683595
+    "Roaster": "Cathedral Coffee",
+    "URL": "https://cathedralcoffee.com",
+    "City": "Lake Oswego",
+    "State": "Oregon",
+    "Street": "1175 McVey Ave",
+    "lat": 45.4116,
+    "lng": -122.6754
   },
   {
-    "Roaster": "Woodlawn Coffee & Pastry",
-    "City": "Portland",
-    "Street": "806 NE Dekum St",
-    "lat": 45.571648,
-    "lng": -122.657072
+    "Roaster": "Roseline Coffee",
+    "URL": "https://roselinecoffee.com",
+    "City": "Lake Oswego",
+    "State": "Oregon",
+    "Street": "16398 Boones Ferry Rd",
+    "lat": 45.4052,
+    "lng": -122.7244
   },
   {
-    "Roaster": "Woodstock Cafe",
-    "City": "Portland",
-    "Street": "4103 SE Woodstock Blvd",
-    "lat": 45.47949,
-    "lng": -122.620321
+    "Roaster": "AVA Roasteria",
+    "URL": "https://avaroasteria.com",
+    "City": "Beaverton",
+    "State": "Oregon",
+    "Street": "4655 SW Hall Blvd",
+    "lat": 45.4862,
+    "lng": -122.8058
   },
   {
-    "Roaster": "Yard Birds Coffee",
-    "City": "Portland",
-    "Street": "4502 NE 42nd Ave",
-    "lat": 45.555699,
-    "lng": -122.620196
-  },
-  {
-    "Roaster": "Yoburi coffee",
-    "City": "Portland",
-    "Street": "511 NW Broadway",
-    "lat": 45.526961,
-    "lng": -122.678146
-  },
-  {
-    "Roaster": "Yours Truly",
-    "City": "Portland",
-    "Street": "7834 SE 13th Ave",
-    "lat": 45.468057,
-    "lng": -122.652865
-  },
-  {
-    "Roaster": "Yunomi Matcha",
-    "City": "Portland",
-    "Street": "304 NE 28th Ave",
-    "lat": 45.525234,
-    "lng": -122.637087
-  },
-  {
-    "Roaster": "Mako Matcha Mill",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Push Pull | Village",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Mountain Moka",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Stomping Grounds Coffee House Fairview",
-    "City": "Fairview",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Great American Video & Espresso",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Broken Robot Coffee",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Memoire Cà Phê",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Bialy Bird",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Berlu Bakery",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Pip's Original Doughnuts & Chai",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "The Great North (Coffee Shop & Roastery)",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Jezebel's Last Standing Merrygoround",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Futura Coffee Roasters - Glisan St",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Coava Coffee Roasters | Public Brew Bar & Roastery",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Ava Roasteria - Hall",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "HYPNOS | Williams",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Portal Tea Company",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Hostel Cafe",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Behind The Museum Cafe",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Dear Sandy",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Santaflora Coffee",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "PUSH PULL | Stark",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Rimsky-Korsakoffee House",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "Roaster": "Well & Good Cafe - Tigard",
+    "Roaster": "AVA Roasteria",
+    "URL": "https://avaroasteria.com",
     "City": "Tigard",
-    "Street": null,
-    "lat": null,
-    "lng": null
+    "State": "Oregon",
+    "Street": "12539 SW Main St",
+    "lat": 45.4295,
+    "lng": -122.7752
   },
   {
-    "Roaster": "Maplewood Coffee & Tea",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
+    "Roaster": "AVA Roasteria",
+    "URL": "https://avaroasteria.com",
+    "City": "Hillsboro",
+    "State": "Oregon",
+    "Street": "936 NE Orenco Station Loop",
+    "lat": 45.5322,
+    "lng": -122.9154
   },
   {
-    "Roaster": "Insomnia Coffee Co - Tanasbourne",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
+    "Roaster": "Brickhaus Coffee",
+    "URL": "https://brickhauscoffee.com",
+    "City": "Beaverton",
+    "State": "Oregon",
+    "Street": "12600 SW Crescent St",
+    "lat": 45.4871,
+    "lng": -122.8065
   },
   {
-    "Roaster": "Ava Roasteria - Orenco",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
+    "Roaster": "BJ's Coffee Co.",
+    "URL": "https://bjscoffeeco.com",
+    "City": "Forest Grove",
+    "State": "Oregon",
+    "Street": "2834 Pacific Ave",
+    "lat": 45.5198,
+    "lng": -123.1037
   },
   {
-    "Roaster": "Longbottom Coffee & Tea",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
+    "Roaster": "Terrain Coffee Project",
+    "URL": "https://terraincoffee.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "212 E Evergreen Blvd",
+    "lat": 45.6272,
+    "lng": -122.6698
   },
   {
-    "Roaster": "Insomnia Coffee Co - Baseline",
-    "City": "Portland",
-    "Street": null,
-    "lat": null,
-    "lng": null
+    "Roaster": "Relevant Coffee",
+    "URL": "https://relevantcoffee.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "1703 Main St",
+    "lat": 45.6345,
+    "lng": -122.6713
+  },
+  {
+    "Roaster": "Paper Tiger Coffee Roasters",
+    "URL": "https://myshopify.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "703 Grand Blvd",
+    "lat": 45.6267,
+    "lng": -122.6468
+  },
+  {
+    "Roaster": "Kafiex Roasters - Coffee Lab",
+    "URL": "https://kafiex.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "720 Esther St",
+    "lat": 45.6276,
+    "lng": -122.6761
+  },
+  {
+    "Roaster": "Kafiex Roasters - Gastro Cafe",
+    "URL": "https://kafiex.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "100 Parkway Pl",
+    "lat": 45.6219,
+    "lng": -122.6776
+  },
+  {
+    "Roaster": "Compass Coffee Roasting",
+    "URL": "https://compasscoffeeroasting.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "817 Washington St",
+    "lat": 45.6278,
+    "lng": -122.6732
+  },
+  {
+    "Roaster": "Compass Coffee Roasting",
+    "URL": "https://compasscoffeeroasting.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "8013 NE St Johns Rd",
+    "lat": 45.6798,
+    "lng": -122.6331
+  },
+  {
+    "Roaster": "Compass Coffee Roasting",
+    "URL": "https://compasscoffeeroasting.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "19171 SE Mill Plain Blvd #106",
+    "lat": 45.6054,
+    "lng": -122.4754
+  },
+  {
+    "Roaster": "9 Bar Espresso",
+    "URL": "https://9barespresso.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "5305 NE 121st Ave #110",
+    "lat": 45.6598,
+    "lng": -122.5487
+  },
+  {
+    "Roaster": "Brewed Awakenings Coffee Roasters",
+    "URL": "https://brewedawakenings.us",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "6709 NE 63rd St #101",
+    "lat": 45.6673,
+    "lng": -122.6025
+  },
+  {
+    "Roaster": "Brewed Awakenings Coffee Roasters",
+    "URL": "https://brewedawakenings.us",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "6500 NE 117th Ave",
+    "lat": 45.6688,
+    "lng": -122.5532
+  },
+  {
+    "Roaster": "Brewed Awakenings Coffee Roasters",
+    "URL": "https://brewedawakenings.us",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "1010 NE 78th St",
+    "lat": 45.6788,
+    "lng": -122.6606
+  },
+  {
+    "Roaster": "Brewed Awakenings Coffee Roasters",
+    "URL": "https://brewedawakenings.us",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "16318 SE 12th St",
+    "lat": 45.6134,
+    "lng": -122.5046
+  },
+  {
+    "Roaster": "Gold Cup Coffee House",
+    "URL": "https://goldcupcoffeehouse.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "10805 NE Fourth Plain Blvd",
+    "lat": 45.6584,
+    "lng": -122.5621
+  },
+  {
+    "Roaster": "River Maiden",
+    "URL": "http://rivermaiden.online",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "5301 E Mill Plain Blvd",
+    "lat": 45.6225,
+    "lng": -122.6166
+  },
+  {
+    "Roaster": "B J's Coffee Roasters",
+    "URL": "https://bjscoffeeroastersinc.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "4510 NE 68th Dr",
+    "lat": 45.6711,
+    "lng": -122.6238
+  },
+  {
+    "Roaster": "Daily Paper Coffee Roasters",
+    "URL": "https://dailypapercoffee.com",
+    "City": "Camas",
+    "State": "Washington",
+    "Street": "3016 NE Everett St",
+    "lat": 45.6033,
+    "lng": -122.4005
+  },
+  {
+    "Roaster": "Hidden River Roasters",
+    "URL": null,
+    "City": "Camas",
+    "State": "Washington",
+    "Street": "536 NE 5th Ave",
+    "lat": 45.5882,
+    "lng": -122.4017
+  },
+  {
+    "Roaster": "Compass Coffee Roasting",
+    "URL": "https://compasscoffeeroasting.com",
+    "City": "Washougal",
+    "State": "Washington",
+    "Street": "1700 Main St Ste 130",
+    "lat": 45.5818,
+    "lng": -122.3533
+  },
+  {
+    "Roaster": "Columbia River Coffee Co",
+    "URL": "http://columbiarivercoffee.com",
+    "City": "Battle Ground",
+    "State": "Washington",
+    "Street": "8608 NE 179th St",
+    "lat": 45.7516,
+    "lng": -122.5835
+  },
+  {
+    "Roaster": "Pull Caffe Coffee Roasters and Wood Fired Bakery",
+    "URL": "https://pullcaffe.com",
+    "City": "Yacolt",
+    "State": "Washington",
+    "Street": "33111 NE 236th St",
+    "lat": 45.7925,
+    "lng": -122.3887
+  },
+  {
+    "Roaster": "Brewed Awakenings Coffee Roasters",
+    "URL": "https://brewedawakenings.us",
+    "City": "Ridgefield",
+    "State": "Washington",
+    "Street": "4814 S Settler Dr",
+    "lat": 45.8055,
+    "lng": -122.6848
+  },
+  {
+    "Roaster": "Brewed Awakenings Coffee Roasters",
+    "URL": "https://brewedawakenings.us",
+    "City": "Ridgefield",
+    "State": "Washington",
+    "Street": "301 S 47th Ave",
+    "lat": 45.8141,
+    "lng": -122.6934
+  },
+  {
+    "Roaster": "Keebler Coffee Roasters",
+    "URL": "https://keeblercoffee.com",
+    "City": "Longview",
+    "State": "Washington",
+    "Street": "1101 Commerce Ave",
+    "lat": 46.1354,
+    "lng": -122.9365
+  },
+  {
+    "Roaster": "Rivers Bend Coffee Roasters",
+    "URL": "https://riversbendcoffeeroasters.com",
+    "City": "Longview",
+    "State": "Washington",
+    "Street": "1011 3rd Ave Ste 3",
+    "lat": 46.1337,
+    "lng": -122.9272
+  },
+  {
+    "Roaster": "He Brews Coffee Roasters",
+    "URL": "https://hebrewscr.com",
+    "City": "Kalama",
+    "State": "Washington",
+    "Street": "157 N 1st St",
+    "lat": 46.0085,
+    "lng": -122.8453
+  },
+  {
+    "Roaster": "Lighthouse Roasters",
+    "URL": "https://lighthouseroasters.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "400 N 43rd St",
+    "lat": 47.6591,
+    "lng": -122.3542
+  },
+  {
+    "Roaster": "The Good Coffee Company",
+    "URL": "https://thegoodcoffee.company",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "818 Post Ave",
+    "lat": 47.6033,
+    "lng": -122.3357
+  },
+  {
+    "Roaster": "Kuma Coffee",
+    "URL": "https://kumacoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "3401 Thorndyke Ave W #100",
+    "lat": 47.6508,
+    "lng": -122.3821
+  },
+  {
+    "Roaster": "Herkimer Coffee",
+    "URL": "https://herkimercoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "7320 Greenwood Ave N",
+    "lat": 47.6821,
+    "lng": -122.3555
+  },
+  {
+    "Roaster": "Victrola Coffee Roasters",
+    "URL": "https://victrolacoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "310 E Pike St",
+    "lat": 47.6141,
+    "lng": -122.3274
+  },
+  {
+    "Roaster": "Middle Fork Roasters",
+    "URL": "https://middleforkroasters.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "420 S 96th St #6",
+    "lat": 47.5173,
+    "lng": -122.3283
+  },
+  {
+    "Roaster": "Seven Coffee Roasters Market & Cafe",
+    "URL": "https://sevencoffeeroasters.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "2007 NE Ravenna Blvd",
+    "lat": 47.6756,
+    "lng": -122.3064
+  },
+  {
+    "Roaster": "Anchorhead Coffee",
+    "URL": "https://anchorheadcoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "1600 7th Ave Ste 105",
+    "lat": 47.6131,
+    "lng": -122.3347
+  },
+  {
+    "Roaster": "Olympia Coffee Roasting",
+    "URL": "https://olympiacoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "1420 5th Ave Ste 103",
+    "lat": 47.6104,
+    "lng": -122.3348
+  },
+  {
+    "Roaster": "Olympia Coffee Roasting",
+    "URL": "https://olympiacoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "4824 Rainier Ave S",
+    "lat": 47.5586,
+    "lng": -122.2852
+  },
+  {
+    "Roaster": "Olympia Coffee Roasting",
+    "URL": "https://olympiacoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "3840 California Ave SW",
+    "lat": 47.5687,
+    "lng": -122.3866
+  },
+  {
+    "Roaster": "Broadcast Coffee",
+    "URL": "https://broadcastcoffeeroasters.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "1918 E Yesler Way",
+    "lat": 47.6019,
+    "lng": -122.3067
+  },
+  {
+    "Roaster": "Broadcast Coffee",
+    "URL": "https://broadcastcoffeeroasters.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "2524 S Jackson St #104",
+    "lat": 47.5994,
+    "lng": -122.2990
+  },
+  {
+    "Roaster": "Elm Coffee Roasters",
+    "URL": "https://elmcoffeeroasters.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "240 2nd Ave Ext S #103",
+    "lat": 47.6001,
+    "lng": -122.3311
+  },
+  {
+    "Roaster": "Caffe Vita",
+    "URL": "https://caffevita.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "1005 E Pike St",
+    "lat": 47.6140,
+    "lng": -122.3190
+  },
+  {
+    "Roaster": "Caffe Vita",
+    "URL": "https://caffevita.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "5028 Wilson Ave S",
+    "lat": 47.5568,
+    "lng": -122.2706
+  },
+  {
+    "Roaster": "Caffe Vita",
+    "URL": "https://caffevita.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "506 2nd Ave",
+    "lat": 47.6018,
+    "lng": -122.3319
+  },
+  {
+    "Roaster": "Caffe Vita",
+    "URL": "https://caffevita.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "4301 Fremont Ave N",
+    "lat": 47.6591,
+    "lng": -122.3499
+  },
+  {
+    "Roaster": "Caffe Vita",
+    "URL": "https://caffevita.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "472 1st Ave N",
+    "lat": 47.6231,
+    "lng": -122.3554
+  },
+  {
+    "Roaster": "Hello Em Việt Coffee & Roastery",
+    "URL": "https://helloem.coffee",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "1227 S Weller St",
+    "lat": 47.5973,
+    "lng": -122.3155
+  },
+  {
+    "Roaster": "Fulcrum Coffee Roasters",
+    "URL": "https://fulcrumcoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "4660 Ohio Ave S Ste A",
+    "lat": 47.5611,
+    "lng": -122.3376
+  },
+  {
+    "Roaster": "Pele Plantations",
+    "URL": "https://peleplantations.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "1125 NW 45th St Ste 200",
+    "lat": 47.6613,
+    "lng": -122.3723
+  },
+  {
+    "Roaster": "Zanarkand Coffee Roasters",
+    "URL": "https://zanarkandcoffeeroasters.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "326 N 138th St C",
+    "lat": 47.7294,
+    "lng": -122.3547
+  },
+  {
+    "Roaster": "StoneX Specialty Coffee",
+    "URL": "https://stonexspecialtycoffee.com",
+    "City": "Seattle",
+    "State": "Washington",
+    "Street": "204 S Mead St",
+    "lat": 47.5582,
+    "lng": -122.3318
+  },
+  {
+    "Roaster": "Caffe Lusso Roastery",
+    "URL": "https://caffelusso.com",
+    "City": "Redmond",
+    "State": "Washington",
+    "Street": "17725 NE 65th St A140",
+    "lat": 47.6634,
+    "lng": -122.1031
+  },
+  {
+    "Roaster": "Mercurys Coffee Co. Roastery & Bakery",
+    "URL": "https://mercurys.com",
+    "City": "Bellevue",
+    "State": "Washington",
+    "Street": "13102 NE 20th St",
+    "lat": 47.6283,
+    "lng": -122.1645
+  },
+  {
+    "Roaster": "Caffe Rococo",
+    "URL": "https://thrulinecoffee.com",
+    "City": "Kirkland",
+    "State": "Washington",
+    "Street": "136 Park Ln",
+    "lat": 47.6766,
+    "lng": -122.2059
+  },
+  {
+    "Roaster": "Zoka Coffee Roasters and Tea Company",
+    "URL": "https://zokacoffee.com",
+    "City": "Kirkland",
+    "State": "Washington",
+    "Street": "129 Central Way",
+    "lat": 47.6768,
+    "lng": -122.2051
+  },
+  {
+    "Roaster": "Boon Boona Coffee",
+    "URL": "https://boonboonacoffee.com",
+    "City": "Renton",
+    "State": "Washington",
+    "Street": "724 S 3rd St",
+    "lat": 47.4795,
+    "lng": -122.2073
+  },
+  {
+    "Roaster": "Rad Roasting Company",
+    "URL": "https://radroasting.com",
+    "City": "Kent",
+    "State": "Washington",
+    "Street": "21622 84th Ave S #2",
+    "lat": 47.4081,
+    "lng": -122.2279
+  },
+  {
+    "Roaster": "Second Love Coffee Roasters",
+    "URL": "https://secondlovecoffeeroasters.com",
+    "City": "Des Moines",
+    "State": "Washington",
+    "Street": "22331 Marine View Dr S",
+    "lat": 47.4017,
+    "lng": -122.3259
   }
 ]
