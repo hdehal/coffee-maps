@@ -67,28 +67,52 @@ test('renders rows with a null URL without creating a link', () => {
 
 test('updates the displayed rows when the selected region changes', () => {
   const headers = [{ label: 'Roaster' }, { label: 'City' }];
-  const bayAreaData = [{
-    Roaster: 'Bay Area Coffee',
-    URL: 'https://bay.example',
-    City: 'Oakland',
-    State: 'California',
-    Street: '1 Market St',
-  }];
-  const pnwData = [{
-    Roaster: 'PNW Coffee',
-    URL: 'https://pnw.example',
-    City: 'Portland',
-    State: 'Oregon',
-    Street: '2 Main St',
-  }];
+  const bayAreaData = [
+    {
+      Roaster: 'Zulu Bay Coffee',
+      URL: 'https://zulu.example',
+      City: 'Oakland',
+      State: 'California',
+      Street: '1 Market St',
+    },
+    {
+      Roaster: 'alpha Bay Coffee',
+      URL: 'https://alpha.example',
+      City: 'Berkeley',
+      State: 'California',
+      Street: '2 Main St',
+    },
+  ];
+  const pnwData = [
+    {
+      Roaster: 'Zulu PNW Coffee',
+      URL: 'https://zulu-pnw.example',
+      City: 'Portland',
+      State: 'Oregon',
+      Street: '3 Main St',
+    },
+    {
+      Roaster: 'Alpha PNW Coffee',
+      URL: 'https://alpha-pnw.example',
+      City: 'Seattle',
+      State: 'Washington',
+      Street: '4 Main St',
+    },
+  ];
 
   const { rerender } = render(
     <CoffeeTable dataMapsProp={bayAreaData} dataHeaderProp={headers} />
   );
-  expect(screen.getByText('Bay Area Coffee')).toBeTruthy();
+  expect(screen.getAllByRole('link').map((link) => link.textContent)).toEqual([
+    'alpha Bay Coffee',
+    'Zulu Bay Coffee',
+  ]);
 
   rerender(<CoffeeTable dataMapsProp={pnwData} dataHeaderProp={headers} />);
 
-  expect(screen.getByText('PNW Coffee')).toBeTruthy();
-  expect(screen.queryByText('Bay Area Coffee')).toBeNull();
+  expect(screen.getAllByRole('link').map((link) => link.textContent)).toEqual([
+    'Alpha PNW Coffee',
+    'Zulu PNW Coffee',
+  ]);
+  expect(screen.queryByText('Zulu Bay Coffee')).toBeNull();
 });

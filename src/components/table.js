@@ -10,6 +10,12 @@ import Paper from '@material-ui/core/Paper';
 import { getStateAbbreviation } from '../regionConfig';
 import { getRoasterKey } from '../roasterUtils';
 
+function sortRoastersByName(roasters) {
+  return [...roasters].sort((a, b) =>
+    (a.Roaster ?? '').toLowerCase().localeCompare((b.Roaster ?? '').toLowerCase())
+  );
+}
+
 class CoffeeTable extends Component {
 
   constructor(props) {
@@ -19,7 +25,7 @@ class CoffeeTable extends Component {
 
   componentDidUpdate(prevProps) {
     if (prevProps.dataMapsProp !== this.props.dataMapsProp) {
-      this.setState({ data: [...this.props.dataMapsProp], order: 'desc' });
+      this.setState({ data: sortRoastersByName(this.props.dataMapsProp), order: 'desc' });
     }
   }
 
@@ -31,7 +37,7 @@ class CoffeeTable extends Component {
 
   // Move props to state so table can sort on state
   state = {
-    data: [...this.props.dataMapsProp],
+    data: sortRoastersByName(this.props.dataMapsProp),
     order: "desc"
   }
 

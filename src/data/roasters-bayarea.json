@@ -343,13 +343,6 @@
     "Street": "101 W Main St"
   },
   {
-    "Roaster": "San Anselmo Marin Coffee Roasters",
-    "URL": "https://marincoffeeroasters.co",
-    "City": "San Anselmo",
-    "State": "California",
-    "Street": "546 San Anselmo Ave"
-  },
-  {
     "Roaster": "McLaughlin Coffee Roasting Company",
     "URL": "https://www.mclaughlincoffee.com",
     "City": "Emeryville",
@@ -483,13 +476,6 @@
     "Street": "169 Paul Dr"
   },
   {
-    "Roaster": "Réveille Coffee Co",
-    "URL": "https://www.reveillecoffee.com",
-    "City": "San Francisco",
-    "State": "California",
-    "Street": "200 Columbus Ave"
-  },
-  {
     "Roaster": "Rhetoric Coffee",
     "URL": "https://rhetoriccoffee.com",
     "City": "Oakland",
@@ -511,11 +497,25 @@
     "Street": "1024 9th Ave"
   },
   {
+    "Roaster": "Réveille Coffee Co",
+    "URL": "https://www.reveillecoffee.com",
+    "City": "San Francisco",
+    "State": "California",
+    "Street": "200 Columbus Ave"
+  },
+  {
     "Roaster": "Saint Frank Coffee",
     "URL": "https://www.saintfrankcoffee.com",
     "City": "San Francisco",
     "State": "California",
     "Street": "2340 Polk St"
+  },
+  {
+    "Roaster": "San Anselmo Marin Coffee Roasters",
+    "URL": "https://marincoffeeroasters.co",
+    "City": "San Anselmo",
+    "State": "California",
+    "Street": "546 San Anselmo Ave"
   },
   {
     "Roaster": "Santa Cruz Coffee Roasting Co",
