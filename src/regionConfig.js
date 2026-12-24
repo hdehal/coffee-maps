@@ -5,13 +5,11 @@ export const REGIONS = {
     title: 'Bay Area Coffee Roasters',
     label: 'Bay Area',
     states: ['California'],
-    dataFile: 'roasters-bayarea.json',
   },
   pnw: {
     title: 'PNW Coffee Roasters',
     label: 'PNW',
     states: ['Oregon', 'Washington'],
-    dataFile: 'roasters-pnw.json',
   },
 };
 

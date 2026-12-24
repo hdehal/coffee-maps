@@ -12,13 +12,13 @@ The term *third wave coffee* was originally coined by Trish Rothgeb (of Wrecking
 See also: [LA Times](https://www.latimes.com/food/story/2019-10-04/third-wave-coffee-trish-rothgeb) and [Wikipedia](https://en.wikipedia.org/wiki/Third_wave_of_coffee#Use_of_the_term)
 
 ## Add a Roaster to the List!
-The map has separate datasets: [Bay Area roasters](https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters-bayarea.json) and [PNW roasters](https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters-pnw.json). Add an entry to the appropriate file and submit a pull request.
+The map has separate datasets: [Bay Area roasters](https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters-bayarea.json) and [PNW roasters](https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters-pnw.json). Please feel free to add an entry to the appropriate file and submit a pull request.
 
-For either region, contributors need to provide `Roaster`, `URL`, `City`, and `State`; use the full state name (`California`, `Oregon`, or `Washington`). `URL` may be `null` if no official website is known. `Street` is optional, but use a verified street address when available; use `null` when the official site does not provide one or lists multiple possible locations. Contributors do not need to provide `lat` or `lng`.
+For either region, contributors need to provide `Roaster`, `URL`, `City`, and `State`; use the full state name (`California`, `Oregon`, or `Washington`). `URL` may be `null` if no official website is known. `Street` is optional, but use a verified street address when available; please do not add multiple locations for the same roaster, and try to pick the "OG" address. Contributors do not need to provide `lat` or `lng`.
 
 Bay Area entries use a cached city center for map placement, so contributors do not need to enter coordinates. The build script geocodes only uncached city/state pairs with [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org/); their centers use `State|City` keys in `src/data/city-centers.json`.
 
-PNW entries may omit `lat` and `lng`. When either coordinate is missing, the build/start script geocodes the `Street`, `City`, and `State` address with Nominatim and saves the result back to `roasters-pnw.json`. If no street address is available or Nominatim cannot find it, the script uses the cached city center instead and logs a warning when falling back from an address.
+For PNW entries, when either coordinate is missing, the build/start script geocodes the `Street`, `City`, and `State` address with Nominatim and saves the result back to `roasters-pnw.json`. If no street address is available or Nominatim cannot find it, the script uses the cached city center instead and logs a warning when falling back from an address.
 
 Geocoding requests are sent one at a time, at least 2.5 seconds apart, with an identifying User-Agent, following the [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/). Normal builds and site visits make no geocoding requests when coordinates and city centers are cached. GitHub Actions commits newly generated coordinates; unresolved cities fail the build rather than deploy without markers.
 
