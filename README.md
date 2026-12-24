@@ -25,7 +25,10 @@ Geocoding requests are sent one at a time, at least 2.5 seconds apart, with an i
 
 The `?region=bayarea` and `?region=pnw` links select the initial map view and table region. The map keeps markers from both datasets loaded. Panning or zooming until markers from only one region are visible updates the table, count, heading, and URL to that region; if both regions (or neither) are visible, the current selection stays active.
 
-## Or Get Started as a Developer:
+## Analytics
+This site uses Google Analytics 4 to measure page views. A page view is recorded on page load and when the selected region changes; roaster clicks are not tracked. See [Google's privacy policy](https://policies.google.com/privacy) for information about how Google handles collected data.
+
+## Or Get Started as a Dev:
 If you would like to roll your own maps for your region or city, please feel free to clone or fork the code!
 
 1. Clone the repo:

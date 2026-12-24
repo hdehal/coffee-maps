@@ -7,6 +7,7 @@ import bayAreaRoasters from './data/roasters-bayarea.json';
 import pnwRoasters from './data/roasters-pnw.json';
 import cityCenters from './data/city-centers.json';
 import { getRegionKey, getRoastersForRegion, REGIONS } from './regionConfig';
+import { trackPageView } from './analytics';
 
 // Material-UI
 import Paper from '@material-ui/core/Paper';
@@ -44,11 +45,13 @@ class App extends Component {
       regionRoasters: getRoastersForRegion(this.state.allRoasters, region),
     }, () => {
       document.title = REGIONS[region].title;
+      trackPageView(document.title);
     });
   }
 
   componentDidMount() {
     document.title = REGIONS[this.state.region].title;
+    trackPageView(document.title);
   }
 
   render() {

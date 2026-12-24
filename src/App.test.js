@@ -40,16 +40,23 @@ jest.mock('./components/map.js', () => {
 
 let originalUrl;
 let originalTitle;
+let originalGtag;
 
 beforeEach(() => {
   originalUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
   originalTitle = document.title;
+  originalGtag = window.gtag;
 });
 
 afterEach(() => {
   cleanup();
   window.history.replaceState({}, '', originalUrl);
   document.title = originalTitle;
+  if (originalGtag === undefined) {
+    delete window.gtag;
+  } else {
+    window.gtag = originalGtag;
+  }
 });
 
 test('PNW view filters the table but keeps both datasets on the map', () => {
@@ -81,7 +88,7 @@ test('Bay Area view is the default and does not show PNW table rows', () => {
   const heading = screen.getByRole('heading', { name: /Coffee Roasters/ });
   expect(within(heading).getByRole('link', { name: 'View PNW' }).getAttribute('href'))
     .toBe('?region=pnw');
-  expect(screen.getByRole('link', { name: 'Add Roaster' }).getAttribute('href'))
+  expect(screen.getByRole('link', { name: '+Add Roaster' }).getAttribute('href'))
     .toBe('https://github.com/hdehal/coffee-maps/tree/master#add-a-roaster-to-the-list');
   expect(screen.getAllByText('Walnut Creek, CA').length).toBeGreaterThan(0);
   expect(screen.queryByText('Seattle, WA')).toBeNull();
@@ -113,4 +120,27 @@ test('updates the table and URL when the map viewport switches regions', () => {
   expect(screen.getAllByText('Walnut Creek, CA').length).toBeGreaterThan(0);
   expect(screen.queryByText('Seattle, WA')).toBeNull();
   expect(screen.getByText(`TOTAL IN REGION: ${bayAreaRoasters.length}`)).toBeTruthy();
+});
+
+test('tracks initial and region-change page views', () => {
+  const gtag = jest.fn();
+  window.gtag = gtag;
+  window.history.pushState({}, '', `${window.location.pathname}?region=pnw`);
+
+  render(<App />);
+
+  expect(gtag).toHaveBeenCalledWith('event', 'page_view', {
+    page_title: 'PNW Coffee Roasters',
+    page_location: window.location.href,
+    page_path: `${window.location.pathname}?region=pnw`,
+  });
+
+  fireEvent.click(screen.getByRole('button', { name: 'Map shows Bay Area' }));
+
+  expect(gtag).toHaveBeenLastCalledWith('event', 'page_view', {
+    page_title: 'Bay Area Coffee Roasters',
+    page_location: window.location.href,
+    page_path: `${window.location.pathname}?region=bayarea`,
+  });
+  expect(gtag).toHaveBeenCalledTimes(2);
 });
