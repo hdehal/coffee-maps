@@ -64,7 +64,7 @@
   },
   {
     "Roaster": "Boon Boona Coffee",
-    "URL": "https://boonboonacoffee.com",
+    "URL": "https://www.boonboonacoffee.com",
     "City": "Renton",
     "State": "Washington",
     "Street": "724 S 3rd St",
@@ -79,15 +79,6 @@
     "Street": "6709 NE 63rd St #101",
     "lat": 45.6673,
     "lng": -122.6025
-  },
-  {
-    "Roaster": "Brickhaus Coffee",
-    "URL": "https://brickhauscoffee.com",
-    "City": "Beaverton",
-    "State": "Oregon",
-    "Street": "12600 SW Crescent St",
-    "lat": 45.4871,
-    "lng": -122.8065
   },
   {
     "Roaster": "Broadcast Coffee",
@@ -208,7 +199,7 @@
   },
   {
     "Roaster": "Courier Coffee Roasters",
-    "URL": null,
+    "URL": "https://www.instagram.com/couriercoffeeroasters",
     "City": "Portland",
     "State": "Oregon",
     "Street": "923 SW Oak St",
@@ -241,15 +232,6 @@
     "Street": "15 NW 4th Ave",
     "lat": 45.5234,
     "lng": -122.6744
-  },
-  {
-    "Roaster": "Either/Or",
-    "URL": "https://eitherorpdx.com",
-    "City": "Portland",
-    "State": "Oregon",
-    "Street": "4003 N Williams Ave",
-    "lat": 45.5521,
-    "lng": -122.6669
   },
   {
     "Roaster": "Elm Coffee Roasters",
@@ -335,11 +317,11 @@
   {
     "Roaster": "Harder Day Coffee",
     "URL": "https://harderdaycoffee.com",
-    "City": "Lake Oswego",
+    "City": "Portland",
     "State": "Oregon",
-    "Street": "5885 Meadows Rd",
-    "lat": 45.4184,
-    "lng": -122.7376
+    "Street": "4229 SE Woodstock Blvd",
+    "lat": null,
+    "lng": null
   },
   {
     "Roaster": "He Brews Coffee Roasters",
@@ -360,7 +342,7 @@
     "lng": -122.6431
   },
   {
-    "Roaster": "Hello Em Việt Coffee & Roastery",
+    "Roaster": "Hello Em",
     "URL": "https://helloem.coffee",
     "City": "Seattle",
     "State": "Washington",
@@ -379,12 +361,12 @@
   },
   {
     "Roaster": "Hidden River Roasters",
-    "URL": null,
-    "City": "Camas",
+    "URL": "https://hiddenriverroasters.com",
+    "City": "Washougal",
     "State": "Washington",
-    "Street": "536 NE 5th Ave",
-    "lat": 45.5882,
-    "lng": -122.4017
+    "Street": null,
+    "lat": null,
+    "lng": null
   },
   {
     "Roaster": "Junior's Roasted Coffee",
@@ -469,7 +451,7 @@
   },
   {
     "Roaster": "Mudd Works Roastery",
-    "URL": null,
+    "URL": "https://www.muddworks.com",
     "City": "Portland",
     "State": "Oregon",
     "Street": "7033 NE Glisan St",
@@ -505,7 +487,7 @@
   },
   {
     "Roaster": "Olympia Coffee Roasting",
-    "URL": "https://olympiacoffee.com",
+    "URL": "https://www.olympiacoffee.com",
     "City": "Seattle",
     "State": "Washington",
     "Street": "1420 5th Ave Ste 103",
@@ -523,7 +505,7 @@
   },
   {
     "Roaster": "Paper Tiger Coffee Roasters",
-    "URL": "https://myshopify.com",
+    "URL": "https://paper-tiger-coffee-roasters.myshopify.com",
     "City": "Vancouver",
     "State": "Washington",
     "Street": "703 Grand Blvd",
@@ -558,7 +540,7 @@
     "lng": -122.6447
   },
   {
-    "Roaster": "Pull Caffe Coffee Roasters and Wood Fired Bakery",
+    "Roaster": "Pull Caffe",
     "URL": "https://pullcaffe.com",
     "City": "Yacolt",
     "State": "Washington",
@@ -613,7 +595,7 @@
   },
   {
     "Roaster": "Rivers Bend Coffee Roasters",
-    "URL": "https://riversbendcoffeeroasters.com",
+    "URL": "https://www.riversbendcoffeeroasters.com",
     "City": "Longview",
     "State": "Washington",
     "Street": "1011 3rd Ave Ste 3",
@@ -675,15 +657,6 @@
     "lng": -122.6947
   },
   {
-    "Roaster": "StoneX Specialty Coffee",
-    "URL": "https://stonexspecialtycoffee.com",
-    "City": "Seattle",
-    "State": "Washington",
-    "Street": "204 S Mead St",
-    "lat": 47.5582,
-    "lng": -122.3318
-  },
-  {
     "Roaster": "Storyville Coffee",
     "URL": "https://storyville.com",
     "City": "Seattle",
@@ -730,7 +703,7 @@
   },
   {
     "Roaster": "Touring Coffee Roasters",
-    "URL": null,
+    "URL": "https://www.touringcoffeeroasters.com",
     "City": "Portland",
     "State": "Oregon",
     "Street": "2211 NE Oregon St",
