@@ -45,7 +45,7 @@ test('PNW view filters the table but keeps both datasets on the map', () => {
     .toBe('?region=bayarea');
   expect(screen.getAllByText('Seattle, WA').length).toBeGreaterThan(0);
   expect(screen.queryByText('Walnut Creek, CA')).toBeNull();
-  expect(screen.getByText(`TOTAL: ${pnwRoasters.length}`)).toBeTruthy();
+  expect(screen.getByText(`TOTAL IN REGION: ${pnwRoasters.length}`)).toBeTruthy();
   expect(screen.getByTestId('map-marker-count').textContent).toBe(
     String(bayAreaRoasters.length + pnwRoasters.length)
   );
@@ -64,7 +64,7 @@ test('Bay Area view is the default and does not show PNW table rows', () => {
     .toBe('?region=pnw');
   expect(screen.getAllByText('Walnut Creek, CA').length).toBeGreaterThan(0);
   expect(screen.queryByText('Seattle, WA')).toBeNull();
-  expect(screen.getByText(`TOTAL: ${bayAreaRoasters.length}`)).toBeTruthy();
+  expect(screen.getByText(`TOTAL IN REGION: ${bayAreaRoasters.length}`)).toBeTruthy();
   expect(screen.getByTestId('map-marker-count').textContent).toBe(
     String(bayAreaRoasters.length + pnwRoasters.length)
   );
