@@ -227,10 +227,6 @@ p {
     display: none;
   }
 
-  #header #RoasterButtonMobile {
-    display: none;
-  }
-
   #CoffeeMap {
     height: 42vh;
   }
@@ -242,6 +238,10 @@ p {
   .leaflet-container {
     height: 42vh !important;
     overflow: hidden !important;
+  }
+
+  .isMobile {
+    display: none;
   }
 }
 

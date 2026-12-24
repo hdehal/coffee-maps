@@ -22,7 +22,7 @@ class Header extends Component {
                 <AppBar position="static">
                     <Toolbar>
                         <Typography variant="h6" id="logo">
-                            <span aria-hidden="true">☕</span> Coffee Roasters (
+                            <span aria-hidden="true">☕</span> <span class="isMobile">Coffee</span> Roasters (
                             {regionProp === 'bayarea' ? currentRegion.label : (
                                 <a id="RegionSwitch" href={`?region=${otherRegionKey}`} aria-label={`View ${otherRegion.label}`}>
                                     {otherRegion.label}
@@ -41,7 +41,7 @@ class Header extends Component {
                             <Button
                                 variant="contained"
                                 size="small">
-                                Add<span id="RoasterButtonMobile">&nbsp;Roaster</span>
+                                +Add<span class="isMobile">&nbsp;Roaster</span>
                             </Button>
                         </a>
                         <a href="https://github.com/hdehal/coffee-maps" target="_blank" rel="noopener noreferrer">

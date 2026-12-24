@@ -60,7 +60,7 @@ test('PNW view filters the table but keeps both datasets on the map', () => {
   const heading = screen.getByRole('heading', { name: /Coffee Roasters/ });
   expect(within(heading).getByRole('link', { name: 'View Bay Area' }).getAttribute('href'))
     .toBe('?region=bayarea');
-  expect(screen.getByRole('link', { name: 'Add Roaster' }).getAttribute('href'))
+  expect(screen.getByRole('link', { name: '+Add Roaster' }).getAttribute('href'))
     .toBe('https://github.com/hdehal/coffee-maps/tree/master#add-a-roaster-to-the-list');
   expect(screen.getAllByText('Seattle, WA').length).toBeGreaterThan(0);
   expect(screen.queryByText('Walnut Creek, CA')).toBeNull();
