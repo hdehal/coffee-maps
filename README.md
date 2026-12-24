@@ -2,6 +2,7 @@
 
 ## Support Local Business!
 ☕ View the SF Bay Area list here: [https://hdehal.github.io/coffee-maps/?region=bayarea](https://hdehal.github.io/coffee-maps/?region=bayarea)
+
 ☕ View the PNW list here: [https://hdehal.github.io/coffee-maps/?region=pnw](https://hdehal.github.io/coffee-maps/?region=pnw)
 
 Fortunately, the west coast has an abundance of roasters and an exceedingly diverse coffee scene. Please consider purchasing from local coffee roasters to help support independently-run small businesses.
