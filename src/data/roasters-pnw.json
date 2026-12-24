@@ -763,5 +763,221 @@
     "Street": "129 Central Way",
     "lat": 47.6768,
     "lng": -122.2051
-  }
+  },
+  {
+    "Roaster": "Baker Creek Coffee Roasters",
+    "URL": "https://www.bakercreekcoffee.com",
+    "City": "Brush Prairie",
+    "State": "Washington",
+    "Street": "20712 NE Morgan Cir",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Bigfoot Coffee Roasters",
+    "URL": "https://www.bigfootcoffeeroasters.com",
+    "City": "Stevenson",
+    "State": "Washington",
+    "Street": null,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Hood River Coffee Roasters",
+    "URL": "https://hoodrivercoffeeroasters.com",
+    "City": "Hood River",
+    "State": "Oregon",
+    "Street": "1310 Tucker Rd",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Stoked Roasters",
+    "URL": "https://www.stokedroasters.com",
+    "City": "Hood River",
+    "State": "Oregon",
+    "Street": "603 Portway Ave Unit 103",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Ground Coffee Hood River",
+    "URL": "https://www.groundhoodriver.com",
+    "City": "Hood River",
+    "State": "Oregon",
+    "Street": "12 Oak St",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Bloom Coffee & Co",
+    "URL": "https://bloomcoffeeandco.square.site",
+    "City": "Mosier",
+    "State": "Oregon",
+    "Street": "1104 1st Ave",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Brewed GRIT",
+    "URL": "https://bloomcoffeeandco.square.site",
+    "City": "The Dalles",
+    "State": "Oregon",
+    "Street": null,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Bold Coffee Roasters",
+    "URL": "https://www.boldcoffeeroasters.com",
+    "City": "Maupin",
+    "State": "Oregon",
+    "Street": "408 Deschutes Ave",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Maupin Coffee Company",
+    "URL": "https://www.maupincoffee.com",
+    "City": "Maupin",
+    "State": "Oregon",
+    "Street": "408 Deschutes Ave",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Moby Coffee Roasters",
+    "URL": "https://www.mobyroasters.com",
+    "City": "Parkdale",
+    "State": "Oregon",
+    "Street": "7259 2nd St",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Mt. Hood Roasters",
+    "URL": "https://www.mthoodroasters.co",
+    "City": "Rhododendron",
+    "State": "Oregon",
+    "Street": "73451 E Hwy 26",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Boring Bean",
+    "URL": "https://boringbean.com/",
+    "City": "Boring",
+    "State": "Oregon",
+    "Street": "30265 SE Hwy 212",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Rainy Rooster Roasting",
+    "URL": "https://rainyroosterroast.com",
+    "City": "West Linn",
+    "State": "Oregon",
+    "Street": null,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Happyrock Coffee Roasting Co.",
+    "URL": "https://www.happyrockcoffee.com",
+    "City": "Gladstone",
+    "State": "Oregon",
+    "Street": null,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Lost & Found Coffee",
+    "URL": "https://lostfoundcoffee.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": null,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Intent Coffee Roasting",
+    "URL": "https://www.intentroasting.com",
+    "City": "Wilsonville",
+    "State": "Oregon",
+    "Street": null,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Caravan Coffee",
+    "URL": "https://caravancoffee.com",
+    "City": "Newberg",
+    "State": "Oregon",
+    "Street": "2750 East 9th St",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Solvivo Coffee Roasters",
+    "URL": "https://solvivocoffeeroasters.com",
+    "City": "Silverton",
+    "State": "Oregon",
+    "Street": "442 McClaine St",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Solvivo Coffee Roasters",
+    "URL": "https://solvivocoffeeroasters.com",
+    "City": "Silverton",
+    "State": "Oregon",
+    "Street": "442 McClaine St",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "The Realm Roasters",
+    "URL": "https://therealmroasters.com",
+    "City": "Camas",
+    "State": "Washington",
+    "Street": "3316 NE 3rd Ave",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Red Leaf Coffee",
+    "URL": "https://redleafcoffee.com",
+    "City": "Kelso",
+    "State": "Washington",
+    "Street": "209 W Main St",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Great North Coffee",
+    "URL": "https://thegreatnorthcoffee.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": "2909 NE Alberta St",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "RichlandHub Coffee",
+    "URL": "https://richlandhub.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": "2420 Main St",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Jebale Coffee",
+    "URL": "https://jebalecoffee.com",
+    "City": "Vancouver",
+    "State": "Washington",
+    "Street": null,
+    "lat": null,
+    "lng": null
+  },
 ]
