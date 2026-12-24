@@ -1,12 +1,16 @@
 import React from 'react';
-import { cleanup, render, screen, within } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import App from './App';
 import bayAreaRoasters from './data/roasters-bayarea.json';
 import pnwRoasters from './data/roasters-pnw.json';
 
 jest.mock('./components/map.js', () => {
   const React = require('react');
-  return function MockCoffeeMap({ allRoastersProp, regionRoastersProp }) {
+  return function MockCoffeeMap({
+    allRoastersProp,
+    onMapRegionChangeProp,
+    regionRoastersProp,
+  }) {
     return React.createElement(
       React.Fragment,
       null,
@@ -19,20 +23,33 @@ jest.mock('./components/map.js', () => {
         'div',
         { 'data-testid': 'map-view-count' },
         String(regionRoastersProp.length)
+      ),
+      React.createElement(
+        'button',
+        { onClick: () => onMapRegionChangeProp('pnw') },
+        'Map shows PNW'
+      ),
+      React.createElement(
+        'button',
+        { onClick: () => onMapRegionChangeProp('bayarea') },
+        'Map shows Bay Area'
       )
     );
   };
 });
 
 let originalUrl;
+let originalTitle;
 
 beforeEach(() => {
   originalUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+  originalTitle = document.title;
 });
 
 afterEach(() => {
   cleanup();
   window.history.replaceState({}, '', originalUrl);
+  document.title = originalTitle;
 });
 
 test('PNW view filters the table but keeps both datasets on the map', () => {
@@ -71,4 +88,25 @@ test('Bay Area view is the default and does not show PNW table rows', () => {
   expect(screen.getByTestId('map-view-count').textContent).toBe(
     String(bayAreaRoasters.length)
   );
+});
+
+test('updates the table and URL when the map viewport switches regions', () => {
+  window.history.pushState({}, '', window.location.pathname);
+
+  render(<App />);
+  fireEvent.click(screen.getByRole('button', { name: 'Map shows PNW' }));
+
+  expect(window.location.search).toBe('?region=pnw');
+  expect(document.title).toBe('PNW Coffee Roasters');
+  expect(screen.getAllByText('Seattle, WA').length).toBeGreaterThan(0);
+  expect(screen.queryByText('Walnut Creek, CA')).toBeNull();
+  expect(screen.getByText(`TOTAL IN REGION: ${pnwRoasters.length}`)).toBeTruthy();
+
+  fireEvent.click(screen.getByRole('button', { name: 'Map shows Bay Area' }));
+
+  expect(window.location.search).toBe('?region=bayarea');
+  expect(document.title).toBe('Bay Area Coffee Roasters');
+  expect(screen.getAllByText('Walnut Creek, CA').length).toBeGreaterThan(0);
+  expect(screen.queryByText('Seattle, WA')).toBeNull();
+  expect(screen.getByText(`TOTAL IN REGION: ${bayAreaRoasters.length}`)).toBeTruthy();
 });

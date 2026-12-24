@@ -1,4 +1,9 @@
-import { DEFAULT_REGION, getRegionKey, getRoastersForRegion } from './regionConfig';
+import {
+  DEFAULT_REGION,
+  getRegionForVisibleRoasters,
+  getRegionKey,
+  getRoastersForRegion,
+} from './regionConfig';
 import bayAreaRoasters from './data/roasters-bayarea.json';
 import pnwRoasters from './data/roasters-pnw.json';
 
@@ -20,6 +25,22 @@ describe('region selection', () => {
     expect(getRoastersForRegion(allRoasters, 'bayarea')).toEqual([allRoasters[0]]);
     expect(getRoastersForRegion(allRoasters, 'pnw')).toEqual(allRoasters.slice(1));
     expect(allRoasters).toHaveLength(3);
+  });
+
+  test('changes region when only the other region has visible roasters', () => {
+    expect(
+      getRegionForVisibleRoasters([{ State: 'Oregon' }, { State: 'Washington' }], 'bayarea')
+    ).toBe('pnw');
+  });
+
+  test('keeps the current region when the viewport is empty or spans both regions', () => {
+    expect(getRegionForVisibleRoasters([], 'bayarea')).toBe('bayarea');
+    expect(
+      getRegionForVisibleRoasters(
+        [{ State: 'California' }, { State: 'Oregon' }],
+        'bayarea'
+      )
+    ).toBe('bayarea');
   });
 
   test('separates the committed datasets while keeping both available to the map', () => {

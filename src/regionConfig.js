@@ -33,6 +33,20 @@ export function getRoastersForRegion(roasters, regionKey) {
   return roasters.filter((roaster) => region.states.includes(roaster.State));
 }
 
+export function getRegionForVisibleRoasters(roasters, currentRegion) {
+  const visibleRegions = new Set(
+    roasters
+      .map((roaster) =>
+        Object.keys(REGIONS).find((regionKey) =>
+          REGIONS[regionKey].states.includes(roaster.State)
+        )
+      )
+      .filter(Boolean)
+  );
+
+  return visibleRegions.size === 1 ? visibleRegions.values().next().value : currentRegion;
+}
+
 export function getStateAbbreviation(state) {
   return stateAbbreviations[state] || state;
 }

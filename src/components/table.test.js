@@ -64,3 +64,31 @@ test('renders rows with a null URL without creating a link', () => {
   expect(screen.getByText('Portland, OR')).toBeTruthy();
   expect(screen.queryByRole('link', { name: 'Independent Coffee' })).toBeNull();
 });
+
+test('updates the displayed rows when the selected region changes', () => {
+  const headers = [{ label: 'Roaster' }, { label: 'City' }];
+  const bayAreaData = [{
+    Roaster: 'Bay Area Coffee',
+    URL: 'https://bay.example',
+    City: 'Oakland',
+    State: 'California',
+    Street: '1 Market St',
+  }];
+  const pnwData = [{
+    Roaster: 'PNW Coffee',
+    URL: 'https://pnw.example',
+    City: 'Portland',
+    State: 'Oregon',
+    Street: '2 Main St',
+  }];
+
+  const { rerender } = render(
+    <CoffeeTable dataMapsProp={bayAreaData} dataHeaderProp={headers} />
+  );
+  expect(screen.getByText('Bay Area Coffee')).toBeTruthy();
+
+  rerender(<CoffeeTable dataMapsProp={pnwData} dataHeaderProp={headers} />);
+
+  expect(screen.getByText('PNW Coffee')).toBeTruthy();
+  expect(screen.queryByText('Bay Area Coffee')).toBeNull();
+});

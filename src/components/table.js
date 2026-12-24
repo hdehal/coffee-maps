@@ -17,6 +17,12 @@ class CoffeeTable extends Component {
     this.newTab = this.newTab.bind(this);
   }
 
+  componentDidUpdate(prevProps) {
+    if (prevProps.dataMapsProp !== this.props.dataMapsProp) {
+      this.setState({ data: [...this.props.dataMapsProp], order: 'desc' });
+    }
+  }
+
   // Prevent onClick event bubbling in nested components from opening multiple new tabs
   newTab(e, url) {
     e.preventDefault();

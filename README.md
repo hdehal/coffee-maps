@@ -19,7 +19,7 @@ Bay Area entries use a cached city center for map placement, so contributors do 
 
 PNW entries use per-location `lat` and `lng` coordinates. Include both for each new PNW location so its marker can be placed accurately without geocoding every shop.
 
-The `?region=bayarea` and `?region=pnw` links select which region the table displays and which area the map zooms to. The map keeps markers from both datasets loaded; markers outside the selected view are off-screen.
+The `?region=bayarea` and `?region=pnw` links select the initial map view and table region. The map keeps markers from both datasets loaded. Panning or zooming until markers from only one region are visible updates the table, count, heading, and URL to that region; if both regions (or neither) are visible, the current selection stays active.
 
 ## Or Get Started as a Developer:
 If you would like to roll your own maps for your region or city, please feel free to clone or fork the code!

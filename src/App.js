@@ -29,6 +29,22 @@ class App extends Component {
       dataHeader: [{ label: "Roaster" }, { label: "City" }],
       cityCenters,
     };
+    this.handleMapRegionChange = this.handleMapRegionChange.bind(this);
+  }
+
+  handleMapRegionChange(region) {
+    if (region === this.state.region) return;
+
+    const url = new URL(window.location.href);
+    url.searchParams.set('region', region);
+    window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
+
+    this.setState({
+      region,
+      regionRoasters: getRoastersForRegion(this.state.allRoasters, region),
+    }, () => {
+      document.title = REGIONS[region].title;
+    });
   }
 
   componentDidMount() {
@@ -49,6 +65,8 @@ class App extends Component {
                 allRoastersProp={this.state.allRoasters}
                 regionRoastersProp={this.state.regionRoasters}
                 cityCentersProp={this.state.cityCenters}
+                regionProp={this.state.region}
+                onMapRegionChangeProp={this.handleMapRegionChange}
               />
             </Paper>
           </Grid>
