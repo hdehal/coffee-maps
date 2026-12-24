@@ -11,7 +11,7 @@ The term *third wave coffee* was originally coined by Trish Rothgeb (of Wrecking
 See also: [LA Times](https://www.latimes.com/food/story/2019-10-04/third-wave-coffee-trish-rothgeb) and [Wikipedia](https://en.wikipedia.org/wiki/Third_wave_of_coffee#Use_of_the_term)
 
 ## Add a Roaster to the List!
-If you see a coffee roaster missing from the list, [edit the roaster data](https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters.json) and submit a pull request. Each entry has a `Roaster`, `URL`, and `City` field.
+If you see a coffee roaster missing from the list, [edit the roaster data](https://github.com/hdehal/coffee-maps/edit/master/src/data/roasters.json) and submit a pull request. Each entry has `Roaster`, `URL`, and `City` fields. `Street` is a verified street address when available; use `null` when the official site does not provide one or lists multiple possible locations.
 
 Add a roaster's city in California to the JSON; contributors do not need to enter coordinates. Before starting or building, a script looks for uncached cities and geocodes only those with [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org/). Their centers are saved in `src/data/city-centers.json`, so normal builds and site visits make no geocoding requests. GitHub Actions updates this cache after a new city is merged.
 
