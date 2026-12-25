@@ -146,5 +146,37 @@
   "Washington|Washougal": [
     45.5819594,
     -122.3479921
+  ],
+  "Washington|Stevenson": [
+    45.6941611,
+    -121.88355
+  ],
+  "Oregon|Hood River": [
+    45.7087902,
+    -121.512372
+  ],
+  "Oregon|The Dalles": [
+    45.6015056,
+    -121.1841587
+  ],
+  "Oregon|West Linn": [
+    45.3656761,
+    -122.612314
+  ],
+  "Oregon|Gladstone": [
+    45.3803261,
+    -122.5945507
+  ],
+  "Oregon|Portland": [
+    45.5202471,
+    -122.674194
+  ],
+  "Oregon|Wilsonville": [
+    45.3099218,
+    -122.76816
+  ],
+  "Washington|Vancouver": [
+    45.6306954,
+    -122.6744557
   ]
 }

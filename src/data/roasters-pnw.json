@@ -770,8 +770,8 @@
     "City": "Brush Prairie",
     "State": "Washington",
     "Street": "20712 NE Morgan Cir",
-    "lat": null,
-    "lng": null
+    "lat": 45.7525252,
+    "lng": -122.4600217
   },
   {
     "Roaster": "Bigfoot Coffee Roasters",
@@ -779,8 +779,8 @@
     "City": "Stevenson",
     "State": "Washington",
     "Street": null,
-    "lat": null,
-    "lng": null
+    "lat": 45.6941611,
+    "lng": -121.88355
   },
   {
     "Roaster": "Hood River Coffee Roasters",
@@ -788,8 +788,8 @@
     "City": "Hood River",
     "State": "Oregon",
     "Street": "1310 Tucker Rd",
-    "lat": null,
-    "lng": null
+    "lat": 45.681884,
+    "lng": -121.529032
   },
   {
     "Roaster": "Stoked Roasters",
@@ -797,8 +797,8 @@
     "City": "Hood River",
     "State": "Oregon",
     "Street": "603 Portway Ave Unit 103",
-    "lat": null,
-    "lng": null
+    "lat": 45.7087902,
+    "lng": -121.512372
   },
   {
     "Roaster": "Ground Coffee Hood River",
@@ -806,8 +806,8 @@
     "City": "Hood River",
     "State": "Oregon",
     "Street": "12 Oak St",
-    "lat": null,
-    "lng": null
+    "lat": 45.7089172,
+    "lng": -121.5104241
   },
   {
     "Roaster": "Bloom Coffee & Co",
@@ -815,8 +815,8 @@
     "City": "Mosier",
     "State": "Oregon",
     "Street": "1104 1st Ave",
-    "lat": null,
-    "lng": null
+    "lat": 45.6834318,
+    "lng": -121.3984301
   },
   {
     "Roaster": "Brewed GRIT",
@@ -824,8 +824,8 @@
     "City": "The Dalles",
     "State": "Oregon",
     "Street": null,
-    "lat": null,
-    "lng": null
+    "lat": 45.6015056,
+    "lng": -121.1841587
   },
   {
     "Roaster": "Bold Coffee Roasters",
@@ -833,8 +833,8 @@
     "City": "Maupin",
     "State": "Oregon",
     "Street": "408 Deschutes Ave",
-    "lat": null,
-    "lng": null
+    "lat": 45.1753008,
+    "lng": -121.0807616
   },
   {
     "Roaster": "Maupin Coffee Company",
@@ -842,8 +842,8 @@
     "City": "Maupin",
     "State": "Oregon",
     "Street": "408 Deschutes Ave",
-    "lat": null,
-    "lng": null
+    "lat": 45.1753008,
+    "lng": -121.0807616
   },
   {
     "Roaster": "Moby Coffee Roasters",
@@ -851,8 +851,8 @@
     "City": "Parkdale",
     "State": "Oregon",
     "Street": "7259 2nd St",
-    "lat": null,
-    "lng": null
+    "lat": 45.5201663,
+    "lng": -121.5961839
   },
   {
     "Roaster": "Mt. Hood Roasters",
@@ -860,8 +860,8 @@
     "City": "Rhododendron",
     "State": "Oregon",
     "Street": "73451 E Hwy 26",
-    "lat": null,
-    "lng": null
+    "lat": 45.3302187,
+    "lng": -121.9118283
   },
   {
     "Roaster": "Boring Bean",
@@ -869,8 +869,8 @@
     "City": "Boring",
     "State": "Oregon",
     "Street": "30265 SE Hwy 212",
-    "lat": null,
-    "lng": null
+    "lat": 45.4333755,
+    "lng": -122.3516368
   },
   {
     "Roaster": "Rainy Rooster Roasting",
@@ -878,8 +878,8 @@
     "City": "West Linn",
     "State": "Oregon",
     "Street": null,
-    "lat": null,
-    "lng": null
+    "lat": 45.3656761,
+    "lng": -122.612314
   },
   {
     "Roaster": "Happyrock Coffee Roasting Co.",
@@ -887,8 +887,8 @@
     "City": "Gladstone",
     "State": "Oregon",
     "Street": null,
-    "lat": null,
-    "lng": null
+    "lat": 45.3803261,
+    "lng": -122.5945507
   },
   {
     "Roaster": "Lost & Found Coffee",
@@ -896,8 +896,8 @@
     "City": "Portland",
     "State": "Oregon",
     "Street": null,
-    "lat": null,
-    "lng": null
+    "lat": 45.5202471,
+    "lng": -122.674194
   },
   {
     "Roaster": "Intent Coffee Roasting",
@@ -905,8 +905,8 @@
     "City": "Wilsonville",
     "State": "Oregon",
     "Street": null,
-    "lat": null,
-    "lng": null
+    "lat": 45.3099218,
+    "lng": -122.76816
   },
   {
     "Roaster": "Caravan Coffee",
@@ -914,8 +914,8 @@
     "City": "Newberg",
     "State": "Oregon",
     "Street": "2750 East 9th St",
-    "lat": null,
-    "lng": null
+    "lat": 45.2926911,
+    "lng": -122.9527694
   },
   {
     "Roaster": "Solvivo Coffee Roasters",
@@ -923,8 +923,8 @@
     "City": "Silverton",
     "State": "Oregon",
     "Street": "442 McClaine St",
-    "lat": null,
-    "lng": null
+    "lat": 45.0066643,
+    "lng": -122.7875036
   },
   {
     "Roaster": "Solvivo Coffee Roasters",
@@ -932,8 +932,8 @@
     "City": "Silverton",
     "State": "Oregon",
     "Street": "442 McClaine St",
-    "lat": null,
-    "lng": null
+    "lat": 45.0066643,
+    "lng": -122.7875036
   },
   {
     "Roaster": "The Realm Roasters",
@@ -941,8 +941,8 @@
     "City": "Camas",
     "State": "Washington",
     "Street": "3316 NE 3rd Ave",
-    "lat": null,
-    "lng": null
+    "lat": 45.584929,
+    "lng": -122.3708779
   },
   {
     "Roaster": "Red Leaf Coffee",
@@ -950,8 +950,8 @@
     "City": "Kelso",
     "State": "Washington",
     "Street": "209 W Main St",
-    "lat": null,
-    "lng": null
+    "lat": 46.1459905,
+    "lng": -122.9174965
   },
   {
     "Roaster": "Great North Coffee",
@@ -959,8 +959,8 @@
     "City": "Portland",
     "State": "Oregon",
     "Street": "2909 NE Alberta St",
-    "lat": null,
-    "lng": null
+    "lat": 45.5592086,
+    "lng": -122.6355904
   },
   {
     "Roaster": "RichlandHub Coffee",
@@ -968,8 +968,8 @@
     "City": "Vancouver",
     "State": "Washington",
     "Street": "2420 Main St",
-    "lat": null,
-    "lng": null
+    "lat": 45.6393565,
+    "lng": -122.6716485
   },
   {
     "Roaster": "Jebale Coffee",
@@ -977,7 +977,7 @@
     "City": "Vancouver",
     "State": "Washington",
     "Street": null,
-    "lat": null,
-    "lng": null
+    "lat": 45.6306954,
+    "lng": -122.6744557
   }
 ]
