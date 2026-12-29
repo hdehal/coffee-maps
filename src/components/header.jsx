@@ -37,13 +37,26 @@ class Header extends Component {
                             )
                         </Typography>
                         <TableCount rowCountProp={rowCountProp} />
-                        <a href="https://github.com/hdehal/coffee-maps/tree/master#add-a-roaster-to-the-list" target="_blank" rel="noopener noreferrer">
-                            <Button
-                                variant="contained"
-                                size="small">
-                                +Add<span className="isMobile">&nbsp;Roaster</span>
-                            </Button>
-                        </a>
+                        <Button
+                            component="a"
+                            href="https://github.com/hdehal/coffee-maps/tree/master#add-a-roaster-to-the-list"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            variant="contained"
+                            size="small"
+                            sx={{
+                                bgcolor: 'common.white',
+                                color: 'primary.dark',
+                                '&:hover': { bgcolor: 'grey.100' },
+                                '&.Mui-focusVisible': {
+                                    outline: '3px solid',
+                                    outlineColor: 'common.white',
+                                    outlineOffset: '2px',
+                                },
+                            }}
+                        >
+                            +Add<span className="isMobile">&nbsp;Roaster</span>
+                        </Button>
                         <a href="https://github.com/hdehal/coffee-maps" target="_blank" rel="noopener noreferrer">
                             <IconButton
                                 className="GitHub"
