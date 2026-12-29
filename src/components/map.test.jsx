@@ -1,6 +1,6 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
-import CoffeeMap from './map.jsx';
+import CoffeeMap, { getTooltipPlacement } from './map.jsx';
 import { getBrewedRoasterKey } from '../brewedRoasters';
 
 vi.mock('../images/bean.svg', () => ({ default: 'bean.svg' }));
@@ -53,8 +53,14 @@ vi.mock('react-leaflet', async () => {
 vi.mock('react-leaflet-markercluster', async () => {
   const ReactModule = await import('react');
   return {
-    default: function MockMarkerClusterGroup({ children }) {
-      return ReactModule.createElement('div', null, children);
+    default: function MockMarkerClusterGroup({ children, onClusterClick, onSpiderfied }) {
+      return ReactModule.createElement(
+        'div',
+        null,
+        ReactModule.createElement('button', { onClick: onClusterClick }, 'Expand cluster'),
+        ReactModule.createElement('button', { onClick: onSpiderfied }, 'Expansion complete'),
+        children
+      );
     },
   };
 });
@@ -68,6 +74,24 @@ const roaster = {
   lat: 45.5133,
   lng: -122.6606,
 };
+
+test('places a marker tooltip on the opposite side of the nearest visible bean', () => {
+  const markerElement = {
+    getBoundingClientRect: () => ({ left: 200, top: 100, width: 36, height: 36 }),
+  };
+  const neighborElement = {
+    getBoundingClientRect: () => ({ left: 150, top: 100, width: 36, height: 36 }),
+  };
+  const mapContainer = {
+    getBoundingClientRect: () => ({ left: 0, top: 0, right: 500, bottom: 400 }),
+    querySelectorAll: () => [markerElement, neighborElement],
+  };
+
+  expect(getTooltipPlacement({ getElement: () => markerElement }, mapContainer)).toEqual({
+    direction: 'right',
+    offset: [24, 0],
+  });
+});
 
 function renderMap(
   roasters = [roaster],
@@ -150,6 +174,34 @@ test('keeps the tooltip open for 1.2 seconds after mouseout and while it is hove
   expect(screen.getByTestId('tooltip')).toBeTruthy();
   act(() => vi.advanceTimersByTime(1));
   expect(screen.queryByTestId('tooltip')).toBeNull();
+});
+
+test('does not open a tooltip from marker movement during cluster expansion', () => {
+  renderMap();
+
+  fireEvent.click(screen.getByRole('button', { name: 'Expand cluster' }));
+  fireEvent.mouseEnter(screen.getByTestId('marker'));
+  expect(screen.queryByTestId('tooltip')).toBeNull();
+
+  fireEvent.click(screen.getByRole('button', { name: 'Expansion complete' }));
+  expect(screen.queryByTestId('tooltip')).toBeNull();
+  fireEvent.mouseLeave(screen.getByTestId('marker'));
+  fireEvent.mouseEnter(screen.getByTestId('marker'));
+  expect(screen.getByTestId('tooltip')).toBeTruthy();
+});
+
+test('allows a new hover after the cluster zoom fallback delay', () => {
+  vi.useFakeTimers();
+  renderMap();
+
+  fireEvent.click(screen.getByRole('button', { name: 'Expand cluster' }));
+  fireEvent.mouseEnter(screen.getByTestId('marker'));
+  act(() => vi.advanceTimersByTime(300));
+  expect(screen.queryByTestId('tooltip')).toBeNull();
+
+  fireEvent.mouseLeave(screen.getByTestId('marker'));
+  fireEvent.mouseEnter(screen.getByTestId('marker'));
+  expect(screen.getByTestId('tooltip')).toBeTruthy();
 });
 
 test('reflects shared brewed status and requests toggles without opening the roaster URL', () => {

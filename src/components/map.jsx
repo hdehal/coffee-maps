@@ -21,6 +21,60 @@ function createBeanIcon(iconUrl) {
 const myIcon = createBeanIcon(coffeeBean);
 const brewedIcon = createBeanIcon(checkedCoffeeBean);
 const TOOLTIP_CLOSE_DELAY_MS = 1200;
+const TOOLTIP_EXPANSION_SUPPRESSION_MS = 300;
+const DEFAULT_TOOLTIP_PLACEMENT = { direction: 'auto', offset: [15, 0] };
+const TOOLTIP_MARKER_CLEARANCE = 24;
+
+export function getTooltipPlacement(marker, mapContainer) {
+    const markerElement = marker?.getElement?.();
+    if (!markerElement || !mapContainer) return DEFAULT_TOOLTIP_PLACEMENT;
+
+    const markerBounds = markerElement.getBoundingClientRect();
+    const markerCenter = {
+        x: markerBounds.left + markerBounds.width / 2,
+        y: markerBounds.top + markerBounds.height / 2,
+    };
+    const mapBounds = mapContainer.getBoundingClientRect();
+    let nearestMarker = null;
+    let nearestDistance = Infinity;
+
+    mapContainer.querySelectorAll('.leaflet-bean-icon').forEach((element) => {
+        if (element === markerElement) return;
+
+        const bounds = element.getBoundingClientRect();
+        if (
+            bounds.right <= mapBounds.left
+            || bounds.left >= mapBounds.right
+            || bounds.bottom <= mapBounds.top
+            || bounds.top >= mapBounds.bottom
+        ) {
+            return;
+        }
+
+        const dx = bounds.left + bounds.width / 2 - markerCenter.x;
+        const dy = bounds.top + bounds.height / 2 - markerCenter.y;
+        const distance = Math.hypot(dx, dy);
+        if (distance < nearestDistance) {
+            nearestDistance = distance;
+            nearestMarker = { dx, dy };
+        }
+    });
+
+    if (!nearestMarker || nearestDistance === 0) return DEFAULT_TOOLTIP_PLACEMENT;
+    if (Math.abs(nearestMarker.dx) >= Math.abs(nearestMarker.dy)) {
+        const direction = nearestMarker.dx > 0 ? 'left' : 'right';
+        return {
+            direction,
+            offset: [direction === 'left' ? -TOOLTIP_MARKER_CLEARANCE : TOOLTIP_MARKER_CLEARANCE, 0],
+        };
+    }
+
+    const direction = nearestMarker.dy > 0 ? 'top' : 'bottom';
+    return {
+        direction,
+        offset: [0, direction === 'top' ? -TOOLTIP_MARKER_CLEARANCE : TOOLTIP_MARKER_CLEARANCE],
+    };
+}
 
 function RoasterMarkers({
     roasters,
@@ -28,8 +82,11 @@ function RoasterMarkers({
     brewedRoasterKeys,
     onToggleBrewedRoaster,
 }) {
+    const map = useMap();
     const [activeTooltipKey, setActiveTooltipKey] = useState(null);
+    const [tooltipPlacement, setTooltipPlacement] = useState(DEFAULT_TOOLTIP_PLACEMENT);
     const tooltipCloseTimer = useRef(null);
+    const tooltipSuppressedUntil = useRef(0);
     const tooltipContentRef = useRef(null);
 
     const cancelTooltipClose = () => {
@@ -52,13 +109,29 @@ function RoasterMarkers({
         setActiveTooltipKey(null);
     };
 
+    const suppressTooltipsDuringExpansion = () => {
+        closeTooltip();
+        tooltipSuppressedUntil.current = Date.now() + TOOLTIP_EXPANSION_SUPPRESSION_MS;
+    };
+
+    const handleSpiderfied = () => {
+        tooltipSuppressedUntil.current = Date.now();
+    };
+
+    const showTooltip = (key, event) => {
+        if (Date.now() < tooltipSuppressedUntil.current) return;
+        cancelTooltipClose();
+        setTooltipPlacement(getTooltipPlacement(event?.target, map.getContainer?.()));
+        setActiveTooltipKey(key);
+    };
+
     useEffect(() => () => cancelTooltipClose(), []);
 
     useEffect(() => {
         if (tooltipContentRef.current) {
             L.DomEvent.disableClickPropagation(tooltipContentRef.current);
         }
-    }, [activeTooltipKey]);
+    }, [activeTooltipKey, tooltipPlacement]);
 
     const toggleBrewed = (roaster, event) => {
         event.stopPropagation();
@@ -68,9 +141,12 @@ function RoasterMarkers({
 
     return (
         <MarkerClusterGroup
-            spiderfyDistanceMultiplier={1}
+            spiderfyDistanceMultiplier={1.2}
+            spiderLegPolylineOptions={{weight: 1.8, color: '#000',opacity: 0.5}}
             showCoverageOnHover={false}
-            maxClusterRadius={35}
+            maxClusterRadius={30}
+            onClusterClick={suppressTooltipsDuringExpansion}
+            onSpiderfied={handleSpiderfied}
         >
             {roasters.map((roaster) => {
                 const { City, State, Roaster, URL } = roaster;
@@ -78,15 +154,9 @@ function RoasterMarkers({
                 const isBrewed = brewedRoasterKeys.has(brewedKey);
                 const position = getRoasterCoordinates(roaster, cityCenters);
                 const eventHandlers = {
-                    mouseover: () => {
-                        cancelTooltipClose();
-                        setActiveTooltipKey(brewedKey);
-                    },
+                    mouseover: (event) => showTooltip(brewedKey, event),
                     mouseout: scheduleTooltipClose,
-                    focus: () => {
-                        cancelTooltipClose();
-                        setActiveTooltipKey(brewedKey);
-                    },
+                    focus: (event) => showTooltip(brewedKey, event),
                     blur: scheduleTooltipClose,
                 };
                 if (URL) {
@@ -104,9 +174,10 @@ function RoasterMarkers({
                     >
                         {activeTooltipKey === brewedKey && (
                             <Tooltip
+                                key={`${brewedKey}-${tooltipPlacement.direction}`}
                                 className="roaster-tooltip"
-                                direction="auto"
-                                offset={[15, 0]}
+                                direction={tooltipPlacement.direction}
+                                offset={tooltipPlacement.offset}
                                 opacity={1}
                                 permanent
                             >
