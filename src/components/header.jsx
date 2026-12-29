@@ -1,9 +1,9 @@
 import { Component } from 'react';
-import AppBar from '@material-ui/core/AppBar';
-import Toolbar from '@material-ui/core/Toolbar';
-import Typography from '@material-ui/core/Typography';
-import Button from '@material-ui/core/Button';
-import IconButton from '@material-ui/core/IconButton';
+import AppBar from '@mui/material/AppBar';
+import Toolbar from '@mui/material/Toolbar';
+import Typography from '@mui/material/Typography';
+import Button from '@mui/material/Button';
+import IconButton from '@mui/material/IconButton';
 import TableCount from './tableCount.jsx';
 import github_mark from '../images/github_mark.png';
 import { REGIONS } from '../regionConfig';
@@ -47,7 +47,6 @@ class Header extends Component {
                         <a href="https://github.com/hdehal/coffee-maps" target="_blank" rel="noopener noreferrer">
                             <IconButton
                                 className="GitHub"
-                                variant="outlined"
                                 size="small">
                                 <img className="GitHub" src={github_mark} alt="Hosted on GitHub" />
                             </IconButton>

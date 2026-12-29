@@ -9,9 +9,8 @@ import cityCenters from './data/city-centers.json';
 import { getRegionKey, getRoastersForRegion, REGIONS } from './regionConfig';
 import { trackPageView } from './analytics';
 
-// Material-UI
-import Paper from '@material-ui/core/Paper';
-import Grid from '@material-ui/core/Grid';
+import Paper from '@mui/material/Paper';
+import Grid from '@mui/material/Grid';
 
 const allRoasters = [...bayAreaRoasters, ...pnwRoasters];
 
@@ -62,7 +61,7 @@ class App extends Component {
           rowCountProp={this.state.regionRoasters.length}
         />
         <Grid container spacing={2}>
-          <Grid item xs={12} sm={8}>
+          <Grid size={{ xs: 12, sm: 8 }}>
             <Paper id="CoffeeMap" className="fadeIn">
               <CoffeeMap
                 allRoastersProp={this.state.allRoasters}
@@ -73,7 +72,7 @@ class App extends Component {
               />
             </Paper>
           </Grid>
-          <Grid item xs={12} sm={4}>
+          <Grid size={{ xs: 12, sm: 4 }}>
             <Paper id="CoffeeTable">
               <CoffeeTable
                 dataMapsProp={this.state.regionRoasters}
