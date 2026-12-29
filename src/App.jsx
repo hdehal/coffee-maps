@@ -7,6 +7,11 @@ import pnwRoasters from './data/roasters-pnw.json';
 import cityCenters from './data/city-centers.json';
 import { getRegionKey, getRoastersForRegion, REGIONS } from './regionConfig';
 import { trackPageView } from './analytics';
+import {
+  getBrewedRoasterKey,
+  loadBrewedRoasterKeys,
+  saveBrewedRoasterKeys,
+} from './brewedRoasters';
 
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
@@ -28,8 +33,23 @@ class App extends Component {
       regionRoasters,
       dataHeader: [{ label: "Roaster" }, { label: "City" }],
       cityCenters,
+      brewedRoasterKeys: loadBrewedRoasterKeys(),
     };
     this.handleMapRegionChange = this.handleMapRegionChange.bind(this);
+    this.handleToggleBrewedRoaster = this.handleToggleBrewedRoaster.bind(this);
+  }
+
+  handleToggleBrewedRoaster(roaster) {
+    const key = getBrewedRoasterKey(roaster);
+    this.setState((prevState) => {
+      const brewedRoasterKeys = new Set(prevState.brewedRoasterKeys);
+      if (brewedRoasterKeys.has(key)) {
+        brewedRoasterKeys.delete(key);
+      } else {
+        brewedRoasterKeys.add(key);
+      }
+      return { brewedRoasterKeys };
+    }, () => saveBrewedRoasterKeys(this.state.brewedRoasterKeys));
   }
 
   handleMapRegionChange(region) {
@@ -69,6 +89,8 @@ class App extends Component {
                 cityCentersProp={this.state.cityCenters}
                 regionProp={this.state.region}
                 onMapRegionChangeProp={this.handleMapRegionChange}
+                brewedRoasterKeysProp={this.state.brewedRoasterKeys}
+                onToggleBrewedRoasterProp={this.handleToggleBrewedRoaster}
               />
             </Paper>
           </Grid>
@@ -77,6 +99,8 @@ class App extends Component {
               <CoffeeTable
                 dataMapsProp={this.state.regionRoasters}
                 dataHeaderProp={this.state.dataHeader}
+                brewedRoasterKeysProp={this.state.brewedRoasterKeys}
+                onToggleBrewedRoasterProp={this.handleToggleBrewedRoaster}
               />
             </Paper>
           </Grid>

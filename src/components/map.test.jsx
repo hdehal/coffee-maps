@@ -1,6 +1,7 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import CoffeeMap from './map.jsx';
+import { getBrewedRoasterKey } from '../brewedRoasters';
 
 vi.mock('../images/bean.svg', () => ({ default: 'bean.svg' }));
 vi.mock('../images/bean_check.svg', () => ({ default: 'bean_check.svg' }));
@@ -68,7 +69,11 @@ const roaster = {
   lng: -122.6606,
 };
 
-function renderMap(roasters = [roaster]) {
+function renderMap(
+  roasters = [roaster],
+  brewedRoasterKeysProp = new Set(),
+  onToggleBrewedRoasterProp = vi.fn()
+) {
   return render(
     <CoffeeMap
       allRoastersProp={roasters}
@@ -76,6 +81,8 @@ function renderMap(roasters = [roaster]) {
       cityCentersProp={{}}
       regionProp="pnw"
       onMapRegionChangeProp={vi.fn()}
+      brewedRoasterKeysProp={brewedRoasterKeysProp}
+      onToggleBrewedRoasterProp={onToggleBrewedRoasterProp}
     />
   );
 }
@@ -145,21 +152,18 @@ test('keeps the tooltip open for 1.2 seconds after mouseout and while it is hove
   expect(screen.queryByTestId('tooltip')).toBeNull();
 });
 
-test('stores brewed status, updates the bean icon, and closes without opening the roaster URL', () => {
+test('reflects shared brewed status and requests toggles without opening the roaster URL', () => {
   const open = vi.spyOn(window, 'open').mockImplementation(() => null);
-  const { unmount } = renderMap();
+  const onToggleBrewedRoaster = vi.fn();
+  renderMap([roaster], new Set([getBrewedRoasterKey(roaster)]), onToggleBrewedRoaster);
 
   fireEvent.mouseEnter(screen.getByTestId('marker'));
   const checkbox = screen.getByRole('checkbox', { name: 'Brewed?' });
+  expect(checkbox.checked).toBe(true);
+  expect(screen.getByTestId('marker').getAttribute('data-icon-url')).toBe('bean_check.svg');
   fireEvent.click(checkbox);
 
   expect(screen.queryByTestId('tooltip')).toBeNull();
-  expect(screen.getByTestId('marker').getAttribute('data-icon-url')).toBe('bean_check.svg');
-  expect(screen.getByTestId('marker').getAttribute('data-icon-size')).toBe('36');
-  expect(window.localStorage.getItem('coffee-maps:brewed-roasters:v1')).toContain('coava coffee roasters');
+  expect(onToggleBrewedRoaster).toHaveBeenCalledWith(roaster);
   expect(open).not.toHaveBeenCalled();
-
-  unmount();
-  renderMap();
-  expect(screen.getByTestId('marker').getAttribute('data-icon-url')).toBe('bean_check.svg');
 });

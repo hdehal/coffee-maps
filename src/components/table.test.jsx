@@ -1,6 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import CoffeeTable from './table.jsx';
+import { getBrewedRoasterKey } from '../brewedRoasters';
 
 afterEach(() => vi.restoreAllMocks());
 
@@ -67,6 +68,33 @@ test('renders rows with a null URL without creating a link', () => {
   expect(screen.getByText('Independent Coffee')).toBeTruthy();
   expect(screen.getByText('Portland, OR')).toBeTruthy();
   expect(screen.queryByRole('link', { name: 'Independent Coffee' })).toBeNull();
+});
+
+test('renders the shared brewed state and prevents the checkbox from opening a roaster link', () => {
+  const open = vi.spyOn(window, 'open').mockImplementation(() => null);
+  const onToggleBrewedRoaster = vi.fn();
+  const roaster = {
+    Roaster: 'Independent Coffee',
+    URL: 'https://independent.example',
+    City: 'Portland',
+    State: 'Oregon',
+  };
+
+  render(
+    <CoffeeTable
+      dataMapsProp={[roaster]}
+      dataHeaderProp={[{ label: 'Roaster' }, { label: 'City' }]}
+      brewedRoasterKeysProp={new Set([getBrewedRoasterKey(roaster)])}
+      onToggleBrewedRoasterProp={onToggleBrewedRoaster}
+    />
+  );
+
+  const checkbox = screen.getByRole('checkbox', { name: 'Brewed: Independent Coffee' });
+  expect(checkbox.checked).toBe(true);
+  fireEvent.click(checkbox);
+
+  expect(onToggleBrewedRoaster).toHaveBeenCalledWith(roaster);
+  expect(open).not.toHaveBeenCalled();
 });
 
 test('updates the displayed rows when the selected region changes', () => {

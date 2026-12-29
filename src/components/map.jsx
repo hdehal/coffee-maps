@@ -8,11 +8,7 @@ import coffeeBean from '../images/bean.svg';
 import checkedCoffeeBean from '../images/bean_check.svg';
 import { getRegionForVisibleRoasters, getStateAbbreviation } from '../regionConfig';
 import { getRoasterCoordinates, getRoasterKey } from '../roasterUtils';
-import {
-    getBrewedRoasterKey,
-    loadBrewedRoasterKeys,
-    saveBrewedRoasterKeys,
-} from '../brewedRoasters';
+import { getBrewedRoasterKey } from '../brewedRoasters';
 
 function createBeanIcon(iconUrl) {
     return new L.Icon({
@@ -26,8 +22,12 @@ const myIcon = createBeanIcon(coffeeBean);
 const brewedIcon = createBeanIcon(checkedCoffeeBean);
 const TOOLTIP_CLOSE_DELAY_MS = 1200;
 
-function RoasterMarkers({ roasters, cityCenters }) {
-    const [brewedRoasterKeys, setBrewedRoasterKeys] = useState(loadBrewedRoasterKeys);
+function RoasterMarkers({
+    roasters,
+    cityCenters,
+    brewedRoasterKeys,
+    onToggleBrewedRoaster,
+}) {
     const [activeTooltipKey, setActiveTooltipKey] = useState(null);
     const tooltipCloseTimer = useRef(null);
     const tooltipContentRef = useRef(null);
@@ -60,16 +60,9 @@ function RoasterMarkers({ roasters, cityCenters }) {
         }
     }, [activeTooltipKey]);
 
-    const toggleBrewed = (key, event) => {
+    const toggleBrewed = (roaster, event) => {
         event.stopPropagation();
-        const nextKeys = new Set(brewedRoasterKeys);
-        if (nextKeys.has(key)) {
-            nextKeys.delete(key);
-        } else {
-            nextKeys.add(key);
-        }
-        setBrewedRoasterKeys(nextKeys);
-        saveBrewedRoasterKeys(nextKeys);
+        onToggleBrewedRoaster(roaster);
         closeTooltip();
     };
 
@@ -144,7 +137,7 @@ function RoasterMarkers({ roasters, cityCenters }) {
                                             <input
                                                 type="checkbox"
                                                 checked={isBrewed}
-                                                onChange={(event) => toggleBrewed(brewedKey, event)}
+                                                onChange={(event) => toggleBrewed(roaster, event)}
                                             />
                                         </label>
                                     </div>
@@ -192,6 +185,8 @@ class CoffeeMap extends Component {
             cityCentersProp,
             onMapRegionChangeProp,
             regionProp,
+            brewedRoasterKeysProp,
+            onToggleBrewedRoasterProp,
         } = this.props;
         const regionPositions = regionRoastersProp.map((roaster) =>
             getRoasterCoordinates(roaster, cityCentersProp)
@@ -231,6 +226,8 @@ class CoffeeMap extends Component {
                     <RoasterMarkers
                         roasters={allRoastersProp}
                         cityCenters={cityCentersProp}
+                        brewedRoasterKeys={brewedRoasterKeysProp}
+                        onToggleBrewedRoaster={onToggleBrewedRoasterProp}
                     />
                 </MapContainer>
             </div>

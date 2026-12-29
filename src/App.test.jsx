@@ -6,12 +6,16 @@ import pnwRoasters from './data/roasters-pnw.json';
 
 vi.mock('./components/map.jsx', async () => {
   const ReactModule = await import('react');
+  const { getBrewedRoasterKey } = await import('./brewedRoasters');
   return {
     default: function MockCoffeeMap({
       allRoastersProp,
+      brewedRoasterKeysProp,
+      onToggleBrewedRoasterProp,
       onMapRegionChangeProp,
       regionRoastersProp,
     }) {
+      const mapRoaster = allRoastersProp[0];
       return ReactModule.createElement(
         ReactModule.Fragment,
         null,
@@ -34,7 +38,13 @@ vi.mock('./components/map.jsx', async () => {
           'button',
           { onClick: () => onMapRegionChangeProp('bayarea') },
           'Map shows Bay Area'
-        )
+        ),
+        ReactModule.createElement('input', {
+          type: 'checkbox',
+          'aria-label': `Map brewed: ${mapRoaster.Roaster}`,
+          checked: brewedRoasterKeysProp.has(getBrewedRoasterKey(mapRoaster)),
+          onChange: () => onToggleBrewedRoasterProp(mapRoaster),
+        })
       );
     },
   };
@@ -45,6 +55,7 @@ let originalTitle;
 let originalGtag;
 
 beforeEach(() => {
+  window.localStorage.clear();
   originalUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
   originalTitle = document.title;
   originalGtag = window.gtag;
@@ -144,4 +155,35 @@ test('tracks initial and region-change page views', () => {
     page_path: `${window.location.pathname}?region=bayarea`,
   });
   expect(gtag).toHaveBeenCalledTimes(2);
+});
+
+test('synchronizes and persists brewed status between the table and map controls', () => {
+  window.history.pushState({}, '', window.location.pathname);
+  const roaster = bayAreaRoasters[0];
+  const open = vi.spyOn(window, 'open').mockImplementation(() => null);
+
+  render(<App />);
+
+  const roasterRow = screen.getAllByRole('row').find((row) =>
+    row.textContent.includes(roaster.Roaster) && row.textContent.includes(roaster.City)
+  );
+  const tableCheckbox = within(roasterRow).getByRole('checkbox', {
+    name: `Brewed: ${roaster.Roaster}`,
+  });
+  const mapCheckbox = screen.getByRole('checkbox', {
+    name: `Map brewed: ${roaster.Roaster}`,
+  });
+
+  fireEvent.click(tableCheckbox);
+  expect(tableCheckbox.checked).toBe(true);
+  expect(mapCheckbox.checked).toBe(true);
+  expect(window.localStorage.getItem('coffee-maps:brewed-roasters:v1'))
+    .toContain(roaster.Roaster.toLowerCase());
+  expect(open).not.toHaveBeenCalled();
+
+  fireEvent.click(mapCheckbox);
+  expect(tableCheckbox.checked).toBe(false);
+  expect(mapCheckbox.checked).toBe(false);
+  expect(JSON.parse(window.localStorage.getItem('coffee-maps:brewed-roasters:v1')))
+    .toEqual([]);
 });

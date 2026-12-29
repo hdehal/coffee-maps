@@ -93,6 +93,24 @@ p {
   margin-right: 4px;
 }
 
+.roaster-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.roaster-brewed-checkbox {
+  display: inline-flex;
+  align-items: center;
+}
+
+.roaster-brewed-checkbox input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  cursor: pointer;
+}
+
 /* Map Layout Styling */
 
 #map {

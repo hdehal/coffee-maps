@@ -9,6 +9,7 @@ import TableSortLabel from '@mui/material/TableSortLabel';
 import Paper from '@mui/material/Paper';
 import { getStateAbbreviation } from '../regionConfig';
 import { getRoasterKey } from '../roasterUtils';
+import { getBrewedRoasterKey } from '../brewedRoasters';
 
 function sortRoastersByName(roasters) {
   return [...roasters].sort((a, b) =>
@@ -93,9 +94,25 @@ class CoffeeTable extends Component {
                 hover
               >
                 <TableCell component="th" scope="row">
-                  {row.URL
-                    ? <a href={row.URL} target="_blank" rel="noopener noreferrer">{row.Roaster}</a>
-                    : row.Roaster}
+                  <div className="roaster-name-cell">
+                    <label
+                      className="roaster-brewed-checkbox"
+                      onClick={(event) => event.stopPropagation()}
+                    >
+                      <input
+                        type="checkbox"
+                        aria-label={`Brewed: ${row.Roaster}`}
+                        checked={(this.props.brewedRoasterKeysProp ?? new Set())
+                          .has(getBrewedRoasterKey(row))}
+                        onChange={() => this.props.onToggleBrewedRoasterProp?.(row)}
+                      />
+                    </label>
+                    <span>
+                      {row.URL
+                        ? <a href={row.URL} target="_blank" rel="noopener noreferrer">{row.Roaster}</a>
+                        : row.Roaster}
+                    </span>
+                  </div>
                 </TableCell>
                 <TableCell align="right">{row.City}, {getStateAbbreviation(row.State)}</TableCell>
               </TableRow>
