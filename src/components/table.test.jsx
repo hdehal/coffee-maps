@@ -30,7 +30,11 @@ test('sorting keeps separate locations for roasters with the same name', () => {
     />
   );
 
-  expect(screen.getByText('City').closest('.CitySortLabel')).toBeTruthy();
+  const citySortLabel = screen.getByText('City').closest('.CitySortLabel');
+  expect(citySortLabel).toBeTruthy();
+  expect(getComputedStyle(citySortLabel).flexDirection).toBe('row-reverse');
+  expect(screen.getByText('City').closest('th').classList.contains('MuiTableCell-alignRight'))
+    .toBe(true);
 
   fireEvent.click(screen.getByText('Roaster'));
   fireEvent.click(screen.getByText('Roaster'));

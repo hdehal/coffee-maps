@@ -94,12 +94,7 @@ p {
   text-transform: capitalize;
 }
 
-#CoffeeTable [class$="head"] th:last-child {
-  text-align: right;
-}
-
 #CoffeeTable .CitySortLabel .MuiTableSortLabel-icon {
-  order: -1;
   margin-left: 0;
   margin-right: 4px;
 }
