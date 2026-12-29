@@ -163,10 +163,8 @@ function RegionViewport({
     cityCenters,
     currentRegion,
     onRegionChange,
-    positions,
 }) {
     const map = useMap();
-    const hasInitializedView = useRef(false);
 
     useEffect(() => {
         const handleMoveEnd = () => {
@@ -181,17 +179,6 @@ function RegionViewport({
         map.on('moveend', handleMoveEnd);
         return () => map.off('moveend', handleMoveEnd);
     }, [allRoasters, cityCenters, currentRegion, map, onRegionChange]);
-
-    useEffect(() => {
-        if (hasInitializedView.current || positions.length === 0) return;
-        hasInitializedView.current = true;
-
-        if (positions.length === 1) {
-            map.setView(positions[0], 13);
-        } else if (positions.length > 1) {
-            map.fitBounds(L.latLngBounds(positions), { padding: [20, 20] });
-        }
-    }, [map, positions]);
 
     return null;
 }
@@ -209,21 +196,28 @@ class CoffeeMap extends Component {
         const regionPositions = regionRoastersProp.map((roaster) =>
             getRoasterCoordinates(roaster, cityCentersProp)
         );
+        const initialMapView = regionPositions.length > 1
+            ? {
+                bounds: L.latLngBounds(regionPositions),
+                boundsOptions: { padding: [20, 20] },
+            }
+            : {
+                center: regionPositions[0] ?? [40, -123],
+                zoom: regionPositions.length === 1 ? 13 : 4,
+            };
 
         return (
             <div>
                 <MapContainer
+                    {...initialMapView}
                     style={{ height: "89vh", width: "100%" }}
-                    zoom={4}
                     maxZoom={20}
-                    center={[40, -123]}
                     attributionControl={false}>
                     <RegionViewport
                         allRoasters={allRoastersProp}
                         cityCenters={cityCentersProp}
                         currentRegion={regionProp}
                         onRegionChange={onMapRegionChangeProp}
-                        positions={regionPositions}
                     />
                     <TileLayer url="https://tiles.stadiamaps.com/tiles/osm_bright/{z}/{x}/{y}{r}.png"
                         attribution="&copy; <a href='https://stadiamaps.com/' target='_blank'>Stadia Maps</a> | &copy; <a href='https://www.openstreetmap.org/copyright' target='_blank'>OpenStreetMap</a> contributors | Geocoding: <a href='https://nominatim.openstreetmap.org/' target='_blank'>Nominatim</a>"

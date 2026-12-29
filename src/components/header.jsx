@@ -61,7 +61,13 @@ class Header extends Component {
                             <IconButton
                                 className="GitHub"
                                 size="small">
-                                <img className="GitHub" src={github_mark} alt="Hosted on GitHub" />
+                                <img
+                                    className="GitHub"
+                                    src={github_mark}
+                                    alt="Hosted on GitHub"
+                                    width="24"
+                                    height="24"
+                                />
                             </IconButton>
                         </a>
                     </Toolbar>

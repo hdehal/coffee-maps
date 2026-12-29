@@ -14,7 +14,17 @@ vi.mock('react-leaflet', async () => {
     getBounds: () => ({ contains: () => true }),
   };
   return {
-    MapContainer: ({ children }) => ReactModule.createElement('div', null, children),
+    MapContainer: ({ bounds, boundsOptions, center, children, zoom }) => ReactModule.createElement(
+      'div',
+      {
+        'data-testid': 'map-container',
+        'data-has-bounds': String(Boolean(bounds)),
+        'data-bounds-padding': boundsOptions?.padding?.join(',') ?? '',
+        'data-center': center?.join(',') ?? '',
+        'data-zoom': zoom ?? '',
+      },
+      children
+    ),
     Marker: ({ children, eventHandlers, icon }) => ReactModule.createElement(
       'div',
       {
@@ -58,11 +68,11 @@ const roaster = {
   lng: -122.6606,
 };
 
-function renderMap() {
+function renderMap(roasters = [roaster]) {
   return render(
     <CoffeeMap
-      allRoastersProp={[roaster]}
-      regionRoastersProp={[roaster]}
+      allRoastersProp={roasters}
+      regionRoastersProp={roasters}
       cityCentersProp={{}}
       regionProp="pnw"
       onMapRegionChangeProp={vi.fn()}
@@ -74,6 +84,41 @@ afterEach(() => {
   window.localStorage.clear();
   vi.useRealTimers();
   vi.restoreAllMocks();
+});
+
+test('initializes the map directly at the regional bounds', () => {
+  const secondRoaster = {
+    ...roaster,
+    Roaster: 'Heart Coffee',
+    City: 'Portland',
+    lat: 45.5225,
+    lng: -122.6857,
+  };
+  renderMap([roaster, secondRoaster]);
+
+  const mapContainer = screen.getByTestId('map-container');
+  expect(mapContainer.getAttribute('data-has-bounds')).toBe('true');
+  expect(mapContainer.getAttribute('data-bounds-padding')).toBe('20,20');
+  expect(mapContainer.getAttribute('data-center')).toBe('');
+  expect(mapContainer.getAttribute('data-zoom')).toBe('');
+});
+
+test('initializes a single-roaster region at the roaster coordinates', () => {
+  renderMap();
+
+  const mapContainer = screen.getByTestId('map-container');
+  expect(mapContainer.getAttribute('data-has-bounds')).toBe('false');
+  expect(mapContainer.getAttribute('data-center')).toBe('45.5133,-122.6606');
+  expect(mapContainer.getAttribute('data-zoom')).toBe('13');
+});
+
+test('uses the default view when a region has no roasters', () => {
+  renderMap([]);
+
+  const mapContainer = screen.getByTestId('map-container');
+  expect(mapContainer.getAttribute('data-has-bounds')).toBe('false');
+  expect(mapContainer.getAttribute('data-center')).toBe('40,-123');
+  expect(mapContainer.getAttribute('data-zoom')).toBe('4');
 });
 
 test('keeps the tooltip open for 1.2 seconds after mouseout and while it is hovered', () => {
