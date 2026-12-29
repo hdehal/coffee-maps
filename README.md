@@ -48,7 +48,6 @@ Node.js 24 and Python 3 are required. The development server starts at the `/cof
 Run the checks and production build with:
 ```
 yarn test
-yarn lint
 yarn build
 ```
 
@@ -56,10 +55,10 @@ yarn build
 ```
 src/
 ├── components/
-│   ├── header.js
-│   ├── map.js
-│   ├── table.js
-│   └── tableCount.js
+│   ├── header.jsx
+│   ├── map.jsx
+│   ├── table.jsx
+│   └── tableCount.jsx
 └── data/
     ├── city-centers.json
     ├── roasters-bayarea.json
@@ -69,4 +68,4 @@ scripts/
 ```
 
 ### Deploy
-The `Build and deploy to GitHub Pages` workflow builds and publishes the app when changes are pushed to `master`. In repository settings, configure **Pages → Build and deployment → Source** to **GitHub Actions**. The workflow needs permission to write contents, and the default branch must allow the Actions bot to commit newly geocoded city centers.
+The `Build and deploy to GitHub Pages` workflow builds and publishes the app when changes are pushed to `master`. In repository settings, configure **Pages → Build and deployment → Source** to **GitHub Actions**. The geocoding job requests `contents: write` to commit newly generated coordinates, so branch protection or rulesets must allow the Actions bot to push. The separate deployment job has only `contents: read`, `pages: write`, and `id-token: write`.
