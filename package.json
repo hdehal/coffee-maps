@@ -16,6 +16,9 @@
     "@testing-library/react": "^11.2.6",
     "react-scripts": "4.0.3"
   },
+  "resolutions": {
+    "@babel/runtime": "^7.26.10"
+  },
   "scripts": {
     "prestart": "python3 scripts/geocode_missing_cities.py",
     "start": "react-scripts start",
