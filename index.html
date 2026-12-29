@@ -17,15 +17,35 @@
   <meta property="og:url" content="https://hdehal.github.io/coffee-maps/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" />
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7ZNTK5WV70"></script>
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" />
+  </noscript>
+  <link rel="preconnect" href="https://tiles.stadiamaps.com" />
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { window.dataLayer.push(arguments); }
     window.gtag = gtag;
     gtag('js', new Date());
     gtag('config', 'G-7ZNTK5WV70', { send_page_view: false });
+
+    window.addEventListener('load', function () {
+      function loadGoogleAnalytics() {
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-7ZNTK5WV70';
+        document.head.appendChild(script);
+      }
+
+      if (typeof window.requestIdleCallback === 'function') {
+        window.requestIdleCallback(loadGoogleAnalytics, { timeout: 2000 });
+      } else {
+        window.setTimeout(loadGoogleAnalytics, 0);
+      }
+    }, { once: true });
   </script>
 </head>
 
