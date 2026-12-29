@@ -1,5 +1,4 @@
 import { Component } from 'react';
-import './App.css';
 import Header from './components/header';
 import CoffeeMap from './components/map.jsx';
 import CoffeeTable from './components/table';
@@ -11,6 +10,7 @@ import { trackPageView } from './analytics';
 
 import Paper from '@mui/material/Paper';
 import Grid from '@mui/material/Grid';
+import './App.css';
 
 const allRoasters = [...bayAreaRoasters, ...pnwRoasters];
 
