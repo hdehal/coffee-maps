@@ -1,3 +1,4 @@
+import { expect, test } from 'vitest';
 import { getRoasterCoordinates, getRoasterKey } from './roasterUtils';
 
 test('uses per-location coordinates when provided', () => {

@@ -43,7 +43,14 @@ git clone https://github.com/hdehal/coffee-maps.git
 yarn install
 yarn start
 ```
-Python 3 is required for city geocoding. The script makes no network requests when every city is already cached.
+Node.js 24 and Python 3 are required. The development server starts at the `/coffee-maps/` base path. The geocoding script makes no network requests when every city is already cached.
+
+Run the checks and production build with:
+```
+yarn test
+yarn lint
+yarn build
+```
 
 ### General File Structure:
 ```

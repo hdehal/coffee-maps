@@ -13,33 +13,26 @@
     "react-leaflet-markercluster": "^3.0.0-rc1"
   },
   "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@vitejs/plugin-react": "^6.4.0",
     "@testing-library/react": "^11.2.6",
-    "react-scripts": "4.0.3"
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1",
+    "jsdom": "^31.3.0",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   },
   "resolutions": {
     "@babel/runtime": "^7.26.10"
   },
   "scripts": {
     "prestart": "python3 scripts/geocode_missing_cities.py",
-    "start": "react-scripts start",
+    "start": "vite",
     "prebuild": "python3 scripts/geocode_missing_cities.py",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": "react-app"
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "build": "vite build",
+    "test": "vitest run",
+    "lint": "eslint src"
   }
 }

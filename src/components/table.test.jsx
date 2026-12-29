@@ -1,11 +1,11 @@
-import React from 'react';
 import { fireEvent, render, screen } from '@testing-library/react';
-import CoffeeTable from './table';
+import { afterEach, expect, test, vi } from 'vitest';
+import CoffeeTable from './table.jsx';
 
-afterEach(() => jest.restoreAllMocks());
+afterEach(() => vi.restoreAllMocks());
 
 test('sorting keeps separate locations for roasters with the same name', () => {
-  const consoleError = jest.spyOn(console, 'error').mockImplementation(() => {});
+  const consoleError = vi.spyOn(console, 'error').mockImplementation(() => {});
   const dataMapsProp = [
     {
       Roaster: 'Tellus Coffee',

@@ -1,40 +1,42 @@
-import React from 'react';
-import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
-import App from './App';
+import { fireEvent, render, screen, within } from '@testing-library/react';
+import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import App from './App.jsx';
 import bayAreaRoasters from './data/roasters-bayarea.json';
 import pnwRoasters from './data/roasters-pnw.json';
 
-jest.mock('./components/map.js', () => {
-  const React = require('react');
-  return function MockCoffeeMap({
-    allRoastersProp,
-    onMapRegionChangeProp,
-    regionRoastersProp,
-  }) {
-    return React.createElement(
-      React.Fragment,
-      null,
-      React.createElement(
-        'div',
-        { 'data-testid': 'map-marker-count' },
-        String(allRoastersProp.length)
-      ),
-      React.createElement(
-        'div',
-        { 'data-testid': 'map-view-count' },
-        String(regionRoastersProp.length)
-      ),
-      React.createElement(
-        'button',
-        { onClick: () => onMapRegionChangeProp('pnw') },
-        'Map shows PNW'
-      ),
-      React.createElement(
-        'button',
-        { onClick: () => onMapRegionChangeProp('bayarea') },
-        'Map shows Bay Area'
-      )
-    );
+vi.mock('./components/map.jsx', async () => {
+  const ReactModule = await import('react');
+  return {
+    default: function MockCoffeeMap({
+      allRoastersProp,
+      onMapRegionChangeProp,
+      regionRoastersProp,
+    }) {
+      return ReactModule.createElement(
+        ReactModule.Fragment,
+        null,
+        ReactModule.createElement(
+          'div',
+          { 'data-testid': 'map-marker-count' },
+          String(allRoastersProp.length)
+        ),
+        ReactModule.createElement(
+          'div',
+          { 'data-testid': 'map-view-count' },
+          String(regionRoastersProp.length)
+        ),
+        ReactModule.createElement(
+          'button',
+          { onClick: () => onMapRegionChangeProp('pnw') },
+          'Map shows PNW'
+        ),
+        ReactModule.createElement(
+          'button',
+          { onClick: () => onMapRegionChangeProp('bayarea') },
+          'Map shows Bay Area'
+        )
+      );
+    },
   };
 });
 
@@ -49,7 +51,6 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  cleanup();
   window.history.replaceState({}, '', originalUrl);
   document.title = originalTitle;
   if (originalGtag === undefined) {
@@ -123,7 +124,7 @@ test('updates the table and URL when the map viewport switches regions', () => {
 });
 
 test('tracks initial and region-change page views', () => {
-  const gtag = jest.fn();
+  const gtag = vi.fn();
   window.gtag = gtag;
   window.history.pushState({}, '', `${window.location.pathname}?region=pnw`);
 

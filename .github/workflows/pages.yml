@@ -25,7 +25,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 16.20.2
+          node-version: 24
 
       - uses: actions/setup-python@v5
         with:
@@ -59,7 +59,7 @@ jobs:
 
       - run: python3 -m unittest scripts.test_geocode_missing_cities
 
-      - run: yarn test --watchAll=false --runInBand
+      - run: yarn test
 
       - run: yarn build
 

@@ -1,7 +1,7 @@
-import React, { Component } from 'react';
+import { Component } from 'react';
 import './App.css';
 import Header from './components/header';
-import CoffeeMap from './components/map.js';
+import CoffeeMap from './components/map.jsx';
 import CoffeeTable from './components/table';
 import bayAreaRoasters from './data/roasters-bayarea.json';
 import pnwRoasters from './data/roasters-pnw.json';

@@ -1,21 +1,21 @@
-import React from 'react';
-import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
-import CoffeeMap from './map';
+import { act, fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, expect, test, vi } from 'vitest';
+import CoffeeMap from './map.jsx';
 
-jest.mock('../images/bean.svg', () => 'bean.svg');
-jest.mock('../images/bean_check.svg', () => 'bean_check.svg');
-jest.mock('react-leaflet', () => {
-  const React = require('react');
+vi.mock('../images/bean.svg', () => ({ default: 'bean.svg' }));
+vi.mock('../images/bean_check.svg', () => ({ default: 'bean_check.svg' }));
+vi.mock('react-leaflet', async () => {
+  const ReactModule = await import('react');
   const mockMap = {
-    on: jest.fn(),
-    off: jest.fn(),
-    setView: jest.fn(),
-    fitBounds: jest.fn(),
+    on: () => {},
+    off: () => {},
+    setView: () => {},
+    fitBounds: () => {},
     getBounds: () => ({ contains: () => true }),
   };
   return {
-    MapContainer: ({ children }) => React.createElement('div', null, children),
-    Marker: ({ children, eventHandlers, icon }) => React.createElement(
+    MapContainer: ({ children }) => ReactModule.createElement('div', null, children),
+    Marker: ({ children, eventHandlers, icon }) => ReactModule.createElement(
       'div',
       {
         'data-testid': 'marker',
@@ -30,7 +30,7 @@ jest.mock('react-leaflet', () => {
       children
     ),
     TileLayer: () => null,
-    Tooltip: ({ children, interactive }) => React.createElement(
+    Tooltip: ({ children, interactive }) => ReactModule.createElement(
       'div',
       { 'data-testid': 'tooltip', 'data-interactive': String(Boolean(interactive)) },
       children
@@ -39,10 +39,12 @@ jest.mock('react-leaflet', () => {
     useMap: () => mockMap,
   };
 });
-jest.mock('react-leaflet-markercluster', () => {
-  const React = require('react');
-  return function MockMarkerClusterGroup({ children }) {
-    return React.createElement('div', null, children);
+vi.mock('react-leaflet-markercluster', async () => {
+  const ReactModule = await import('react');
+  return {
+    default: function MockMarkerClusterGroup({ children }) {
+      return ReactModule.createElement('div', null, children);
+    },
   };
 });
 
@@ -63,20 +65,19 @@ function renderMap() {
       regionRoastersProp={[roaster]}
       cityCentersProp={{}}
       regionProp="pnw"
-      onMapRegionChangeProp={jest.fn()}
+      onMapRegionChangeProp={vi.fn()}
     />
   );
 }
 
 afterEach(() => {
-  cleanup();
   window.localStorage.clear();
-  jest.useRealTimers();
-  jest.restoreAllMocks();
+  vi.useRealTimers();
+  vi.restoreAllMocks();
 });
 
 test('keeps the tooltip open for 1.2 seconds after mouseout and while it is hovered', () => {
-  jest.useFakeTimers();
+  vi.useFakeTimers();
   renderMap();
 
   expect(screen.getByTestId('marker').getAttribute('data-icon-size')).toBe('36');
@@ -85,22 +86,22 @@ test('keeps the tooltip open for 1.2 seconds after mouseout and while it is hove
   expect(screen.getByTestId('tooltip').getAttribute('data-interactive')).toBe('false');
 
   fireEvent.mouseLeave(screen.getByTestId('marker'));
-  act(() => jest.advanceTimersByTime(1199));
+  act(() => vi.advanceTimersByTime(1199));
   expect(screen.getByTestId('tooltip')).toBeTruthy();
   const tooltipContent = screen.getByText('Brewed?').closest('.roaster-tooltip-content');
   fireEvent.mouseEnter(tooltipContent);
-  act(() => jest.advanceTimersByTime(3000));
+  act(() => vi.advanceTimersByTime(3000));
   expect(screen.getByTestId('tooltip')).toBeTruthy();
 
   fireEvent.mouseLeave(tooltipContent);
-  act(() => jest.advanceTimersByTime(1199));
+  act(() => vi.advanceTimersByTime(1199));
   expect(screen.getByTestId('tooltip')).toBeTruthy();
-  act(() => jest.advanceTimersByTime(1));
+  act(() => vi.advanceTimersByTime(1));
   expect(screen.queryByTestId('tooltip')).toBeNull();
 });
 
 test('stores brewed status, updates the bean icon, and closes without opening the roaster URL', () => {
-  const open = jest.spyOn(window, 'open').mockImplementation(() => null);
+  const open = vi.spyOn(window, 'open').mockImplementation(() => null);
   const { unmount } = renderMap();
 
   fireEvent.mouseEnter(screen.getByTestId('marker'));

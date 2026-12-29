@@ -1,3 +1,4 @@
+import { beforeEach, expect, test, vi } from 'vitest';
 import {
   getBrewedRoasterKey,
   loadBrewedRoasterKeys,
@@ -38,7 +39,7 @@ test('persists and restores brewed roaster keys from local storage', () => {
 });
 
 test('ignores malformed stored data with a warning', () => {
-  const warning = jest.spyOn(console, 'warn').mockImplementation(() => {});
+  const warning = vi.spyOn(console, 'warn').mockImplementation(() => {});
   window.localStorage.setItem('coffee-maps:brewed-roasters:v1', '{invalid');
 
   expect(loadBrewedRoasterKeys()).toEqual(new Set());
