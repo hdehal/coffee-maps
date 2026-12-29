@@ -5,23 +5,70 @@ on:
     branches: [master]
   workflow_dispatch:
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
+  geocode:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Geocode missing map coordinates
+        run: python3 scripts/geocode_missing_cities.py
+
+      - name: Commit generated map coordinates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/city-centers.json src/data/roasters-pnw.json
+          if git diff --cached --quiet; then
+            echo "Generated map coordinates are unchanged."
+          else
+            git commit -m "chore: cache geocoded map coordinates"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Upload generated map coordinates
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-map-coordinates
+          path: |
+            src/data/city-centers.json
+            src/data/roasters-pnw.json
+
   deploy:
+    needs: geocode
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Download generated map coordinates
+        uses: actions/download-artifact@v4
+        with:
+          name: generated-map-coordinates
+          path: generated-map-coordinates
+
+      - name: Use generated map coordinates
+        run: |
+          cp generated-map-coordinates/city-centers.json src/data/city-centers.json
+          cp generated-map-coordinates/roasters-pnw.json src/data/roasters-pnw.json
 
       - uses: actions/setup-node@v4
         with:
@@ -39,23 +86,6 @@ jobs:
       - run: yarn install --frozen-lockfile
 
       - uses: actions/configure-pages@v5
-
-      - name: Geocode missing map coordinates
-        id: geocode
-        run: python3 scripts/geocode_missing_cities.py
-
-      - name: Commit generated map coordinates
-        if: always() && steps.geocode.outcome != 'skipped'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/city-centers.json src/data/roasters-pnw.json
-          if git diff --cached --quiet; then
-            echo "Generated map coordinates are unchanged."
-          else
-            git commit -m "chore: cache geocoded map coordinates"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
-          fi
 
       - run: python3 -m unittest scripts.test_geocode_missing_cities
 
