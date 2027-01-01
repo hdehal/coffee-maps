@@ -977,8 +977,8 @@
     "City": "Portland",
     "State": "Oregon",
     "Street": null,
-    "lat": null,
-    "lng": null
+    "lat": 45.5202471,
+    "lng": -122.674194
   },
   {
     "Roaster": "Mikava",
@@ -986,7 +986,7 @@
     "City": "McMinnville",
     "State": "Oregon",
     "Street": null,
-    "lat": null,
-    "lng": null
+    "lat": 45.2100367,
+    "lng": -123.194463
   }
 ]
