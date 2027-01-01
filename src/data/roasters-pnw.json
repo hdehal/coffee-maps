@@ -970,5 +970,23 @@
     "Street": null,
     "lat": 45.6306954,
     "lng": -122.6744557
+  },
+  {
+    "Roaster": "Keia & Martyn's Coffee",
+    "URL": "https://keiaandmartynscoffee.com",
+    "City": "Portland",
+    "State": "Oregon",
+    "Street": null,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "Roaster": "Mikava",
+    "URL": "https://mikava.coffee",
+    "City": "McMinnville",
+    "State": "Oregon",
+    "Street": null,
+    "lat": null,
+    "lng": null
   }
 ]
